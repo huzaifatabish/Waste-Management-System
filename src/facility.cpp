@@ -96,6 +96,55 @@ static void addFacility() {
     printOK("Facility " + toStr(f.id) + " added. Capacity " + toStr(f.capacity) + " t, load 0.0 t.");
 }
 
+
+// Removes a facility from the array and rewrites facilities.txt.
+// Refused while the facility still holds waste or is referenced by collections/batches,
+// so no record is left pointing at a facility that no longer exists.
+static void deleteFacility() {
+    printTitle("Delete Facility");
+    if (facilityCount == 0) { printInfo("No facilities yet."); return; }
+
+    int id = readInt("Facility ID: ");
+    int idx = findFacilityById(id);
+    if (idx == -1) { printError("Facility " + toStr(id) + " not found."); return; }
+
+    Facility& f = facilities[idx];
+    printFacilityHeader();
+    printFacilityRow(f);
+
+    if (f.currentLoad > 0) {
+        printError("Facility still holds " + toStr(f.currentLoad) + " t of waste. Process it first.");
+        return;
+    }
+    int linkedCollections = 0;
+    for (int i = 0; i < collectionCount; i++) {
+        if (collections[i].allocatedFacilityId == id) linkedCollections++;
+    }
+    int linkedBatches = 0;
+    for (int i = 0; i < batchCount; i++) {
+        if (batches[i].facilityId == id) linkedBatches++;
+    }
+    if (linkedCollections > 0 || linkedBatches > 0) {
+        printError("Cannot delete: " + toStr(linkedCollections) + " collection(s) and " +
+                   toStr(linkedBatches) + " recycling batch(es) refer to this facility.");
+        return;
+    }
+
+    if (!readYesNo("Delete facility " + toStr(id) + " (" + f.name + ")?")) {
+        printInfo("Deletion cancelled.");
+        return;
+    }
+
+    string name = f.name;                            // f is overwritten by the shift below
+    for (int i = idx; i < facilityCount - 1; i++) {  // close the gap in the array
+        facilities[i] = facilities[i + 1];
+    }
+    facilityCount--;
+
+    if (saveFacilities()) printOK("Facility " + toStr(id) + " (" + name + ") deleted.");
+    else printError("Facility removed from memory, but saving facilities.txt failed.");
+}
+
 static void viewFacilities() {
     printTitle("All Facilities (" + toStr(facilityCount) + ")");
     if (facilityCount == 0) { printInfo("No facilities yet."); return; }
@@ -169,13 +218,15 @@ void facilityMenu() {
              << YELLOW << "  2" << RESET << ". View all facilities\n"
              << YELLOW << "  3" << RESET << ". Search facilities\n"
              << YELLOW << "  4" << RESET << ". Update facility\n"
+             << YELLOW << "  5" << RESET << ". Delete facility\n"
              << YELLOW << "  0" << RESET << ". Back\n";
-        choice = readIntRange("Enter choice: ", 0, 4);
+        choice = readIntRange("Enter choice: ", 0, 5);
         switch (choice) {
             case 1: addFacility(); break;
             case 2: viewFacilities(); break;
             case 3: searchFacilities(); break;
             case 4: updateFacility(); break;
+            case 5: deleteFacility(); break;
         }
     } while (choice != 0);
 }

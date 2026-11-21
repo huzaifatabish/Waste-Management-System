@@ -1,0 +1,5 @@
+
+  FACILITY CAPACITY AND USAGE  
+ID    Facility                  Type         Capacity     Load     Used  
+---------------------------------------------------------------------------------------------
+

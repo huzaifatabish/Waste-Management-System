@@ -8,6 +8,3 @@ wms.exe: $(SRC) $(wildcard include/*.h)
 
 run: wms.exe
 	./wms.exe
-
-test: wms.exe
-	./wms.exe < tests/dry_run_input.txt

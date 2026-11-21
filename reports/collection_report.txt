@@ -1,0 +1,8 @@
+
+  COLLECTION STATUS  
+Pending                    0           0.0 t
+Completed                  0           0.0 t
+Allocated to facility      0           0.0 t
+Completed, unallocated     0           0.0 t
+--------------------------------------------
+Collected tons by category:
