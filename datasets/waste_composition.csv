@@ -1,0 +1,245 @@
+city,country,region,population,total_tons_per_year,year,plastic_pct,paper_pct,glass_pct,metal_pct,organic_pct,ewaste_pct
+Kabul,Afghanistan,S. Asia,5000000,1168000.0,2021,10.48,4.62,2.55,0.44,52.17,
+Tirana,Albania,Eur. & Cent. Asia,860000,208980.0,2018,,,,,,
+Vlora,Albania,Eur. & Cent. Asia,250328,41923.0,2022,,,,,,
+Algiers,Algeria,Mid. East & N. Africa,3684211,1300000.0,2017,16.88,9.75,1.16,2.84,54.4,
+Mostaganem,Algeria,Mid. East & N. Africa,162418,48618.0,2010,,,,,,
+Pago Pago,American Samoa,E. Asia & Pacific,,33945.0,2010,12.8,26.4,3.4,7.9,19.6,
+Luanda,Angola,Sub-Saharan Africa,8000000,2500000.0,2021,15.02,6.73,1.07,0.97,30.29,0.64
+Córdoba,Argentina,L. Amer. & the Caribbean,1552976,701402.0,2020,11.0,9.2,4.3,1.0,33.0,0.1
+Rosario,Argentina,L. Amer. & the Caribbean,1030069,286631.0,2022,11.7,13.5,4.9,,58.4,
+Vanadzor,Armenia,Eur. & Cent. Asia,77100,21125.4,2024,12.71,5.59,3.87,1.73,46.22,0.26
+Yerevan,Armenia,Eur. & Cent. Asia,1081800,318000.0,2021,19.36,7.51,6.46,2.09,42.48,0.29
+Canberra,Australia,E. Asia & Pacific,452670,290000.0,2021,12.77,15.4,11.74,2.07,26.29,0.94
+Melbourne,Australia,E. Asia & Pacific,158127,41144.5,2022,13.25,25.0,8.75,0.75,37.5,
+Perth,Australia,E. Asia & Pacific,2182170,1108490.0,2020,8.2,15.2,6.8,3.5,46.0,1.9
+Vienna,Austria,Eur. & Cent. Asia,1961780,1112329.0,2023,7.28,29.34,7.87,2.56,32.65,
+Baku,Azerbaijan,Eur. & Cent. Asia,3000000,626000.0,2020,,,,,,
+Manama,Bahrain,Mid. East & N. Africa,,182500.0,2023,,,,,,
+Dhaka,Bangladesh,S. Asia,10278882,2740420.0,2019,12.4,4.15,0.9,,81.05,
+Minsk,Belarus,Eur. & Cent. Asia,1900000,594700.0,2019,11.0,9.5,6.5,0.75,40.0,
+Brussels,Belgium,Eur. & Cent. Asia,1266667,475000.0,2017,,,,,,
+Liege,Belgium,Eur. & Cent. Asia,195346,101579.9,2020,,,,,,
+Belize City,Belize,L. Amer. & the Caribbean,57169,19292.6,2019,17.0,6.0,6.0,3.0,42.63,
+San Pedro,Belize,L. Amer. & the Caribbean,19477,7665.0,2018,13.6,9.4,7.2,0.8,40.46,0.9
+Cotonou,Benin,Sub-Saharan Africa,686474,365000.0,2021,,,,,,
+Thimphu,Bhutan,S. Asia,117415,23287.0,2019,12.5,13.7,5.2,0.3,56.4,
+La Paz,Bolivia,L. Amer. & the Caribbean,956732,235879.0,2022,8.34,5.71,2.06,1.07,63.49,0.39
+Banja Luka,Bosnia and Herzegovina,Eur. & Cent. Asia,182157,59383.0,2016,11.54,25.92,3.91,7.62,31.14,
+Sarajevo,Bosnia and Herzegovina,Eur. & Cent. Asia,438443,202667.0,2014,14.0,17.0,2.5,,15.0,1.8
+Gaborone,Botswana,Sub-Saharan Africa,210000,53655.0,2011,15.0,30.0,5.0,6.0,25.0,
+Distrito Federal  Brasilia,Brazil,L. Amer. & the Caribbean,2982818,730174.4,2024,7.75,7.75,2.0,0.5,20.0,0.67
+Rio De Janeiro,Brazil,L. Amer. & the Caribbean,6211223,3133457.0,2022,15.4,15.6,4.3,1.3,45.0,
+Sao Paulo,Brazil,L. Amer. & the Caribbean,11451999,4119170.2,2022,10.0,16.0,1.0,,47.0,
+Burgas,Bulgaria,Eur. & Cent. Asia,205329,70729.6,2020,16.55,12.8,4.0,3.34,9.57,
+Sofia,Bulgaria,Eur. & Cent. Asia,1308412,627663.0,2020,13.2,23.32,5.0,11.0,9.0,
+Ouagadougou,Burkina Faso,Sub-Saharan Africa,2500000,775625.0,2020,19.54,12.22,4.85,2.77,32.19,
+Bujumbura,Burundi,Sub-Saharan Africa,800000,204400.0,2021,10.0,,5.0,,85.0,
+Phnom Penh,Cambodia,E. Asia & Pacific,2147000,1031909.5,2016,21.13,6.54,1.42,1.05,49.18,0.07
+Yaounde,Cameroon,Sub-Saharan Africa,1881876,281622.7,2013,8.05,3.22,3.91,1.61,77.0,
+Ottawa,Canada,N. Amer.,1000000,861000.0,2015,5.57,37.4,3.37,6.16,18.23,
+Toronto,Canada,N. Amer.,3110984,712300.0,2023,10.0,22.0,6.0,3.0,46.0,
+Vancouver,Canada,N. Amer.,2807469,1801113.0,2021,17.97,14.69,2.45,5.13,37.88,4.07
+Santiago De Chile,Chile,L. Amer. & the Caribbean,8271775,225935.0,2022,11.6,10.75,10.06,4.54,48.96,
+Beijing,China,E. Asia & Pacific,21858000,7406000.0,2022,18.89,15.61,3.71,0.88,53.32,
+Shanghai,China,E. Asia & Pacific,24750000,8901000.0,2022,17.56,11.88,3.57,1.08,60.4,
+Bogotá,Colombia,L. Amer. & the Caribbean,7968095,2667955.0,2023,9.7,11.1,3.9,86.0,56.0,0.1
+Cali,Colombia,L. Amer. & the Caribbean,2280522,562990.0,2023,10.24,4.68,2.32,0.83,52.25,
+Medellin,Colombia,L. Amer. & the Caribbean,2595300,678060.0,2023,10.9,7.5,5.6,1.3,53.7,0.7
+Moroni,Comoros,Sub-Saharan Africa,70000,16863.0,2021,12.0,3.0,2.0,3.0,63.0,
+Kinshasa,Congo  Dem. Rep.,Sub-Saharan Africa,12000000,2847000.0,2023,15.0,,2.0,7.0,65.0,
+Brazzaville,Congo  Rep.,Sub-Saharan Africa,1960000,372482.0,2019,10.0,7.0,6.0,3.0,32.0,
+Alajuela,Costa Rica,L. Amer. & the Caribbean,306206,99470.9,2018,13.6,7.85,0.0,1.1,51.1,2.4
+San José,Costa Rica,L. Amer. & the Caribbean,342188,142384.3,2018,17.7,20.62,2.9,2.11,48.79,0.0
+Abidjan,Côte d’Ivoire,Sub-Saharan Africa,5551934,1818795.0,2020,11.68,10.68,0.9,0.77,45.3,
+Split,Croatia,Eur. & Cent. Asia,176314,246396.0,2020,,,,,,
+Zagreb,Croatia,Eur. & Cent. Asia,790000,384240.6,2020,,,,,,
+Havana,Cuba,L. Amer. & the Caribbean,2138420,546366.3,2019,7.98,9.28,10.98,1.18,60.22,
+Nicosia,Cyprus,Eur. & Cent. Asia,326980,186843.0,2022,,,,,,
+Karlovy Vary,Czech Republic,Eur. & Cent. Asia,49043,15665.7,2023,11.1,17.6,11.3,25.3,24.4,
+Prague,Czechia,Eur. & Cent. Asia,1274562,338010.0,2021,,,,,,
+Copenhagen,Denmark,Eur. & Cent. Asia,602481,250000.0,2022,10.0,13.0,3.0,2.0,41.0,
+Djiibouti City,Djibouti,Mid. East & N. Africa,531499,125560.0,2014,6.0,2.0,13.0,3.0,37.0,
+Santo Domingo,Dominican Republic,L. Amer. & the Caribbean,2944550,730000.0,2015,8.9,8.8,5.1,1.55,57.7,
+Quito,Ecuador,L. Amer. & the Caribbean,2679722,735675.1,2023,10.37,6.39,1.76,1.19,63.41,0.36
+Cairo,Egypt  Arab Rep.,Mid. East & N. Africa,20000000,4965825.0,2019,21.0,4.0,0.5,0.3,64.0,
+San Salvador,El Salvador,L. Amer. & the Caribbean,316090,614144.3,2020,27.36,17.01,1.16,0.98,31.49,
+Tallinn,Estonia,Eur. & Cent. Asia,444456,234221.0,2019,15.1,25.7,9.3,2.8,27.5,1.43
+Tartummaa,Estonia,Eur. & Cent. Asia,98036,25681.3,2024,,,,,,
+Addis Ababa,Ethiopia,Sub-Saharan Africa,4793699,791320.0,2020,5.2,5.3,2.1,1.2,64.8,
+Suva,Fiji,E. Asia & Pacific,74481,16800.0,2019,8.57,15.56,3.17,3.25,36.38,
+Helsinki,Finland,Eur. & Cent. Asia,,733000.0,2022,14.0,11.0,3.0,3.0,40.0,1.0
+Oulu,Finland,Eur. & Cent. Asia,198570,76341.0,2015,31.4,20.4,1.5,1.9,26.6,0.7
+Riihimaki,Finland,Eur. & Cent. Asia,28521,8641.9,2021,15.8,14.2,1.6,2.3,47.5,0.4
+Angers-Loire Metropole,France,Eur. & Cent. Asia,301384,144321.0,2022,16.2,13.5,3.4,3.2,29.8,
+Paris,France,Eur. & Cent. Asia,2165423,1038973.0,2022,17.1,19.2,6.4,3.7,24.2,
+Libreville,Gabon,Sub-Saharan Africa,747259,219000.0,2019,,,,,,
+Banjul/Serakunda,Gambia  The,Sub-Saharan Africa,,365000.0,,,,,,,
+Tbilisi,Georgia,Eur. & Cent. Asia,,416515.3,2018,14.54,13.64,2.51,1.25,47.15,0.05
+Berlin,Germany,Eur. & Cent. Asia,3677472,1594174.0,2021,7.0,9.0,6.0,2.0,19.0,0.9
+Hamburg,Germany,Eur. & Cent. Asia,1875180,1427259.0,2022,6.5,7.5,5.8,2.5,33.2,
+Accra,Ghana,Sub-Saharan Africa,,900000.0,2020,16.15,8.75,,,53.91,
+Kumasi,Ghana,Sub-Saharan Africa,2000000,547500.0,2011,20.0,7.0,1.0,2.0,40.0,
+Athens,Greece,Eur. & Cent. Asia,664046,310660.0,2020,14.1,21.1,4.2,2.8,41.1,2.2
+Thessaloniki,Greece,Eur. & Cent. Asia,315196,130628.9,2015,13.9,22.2,4.3,3.9,44.3,
+Antigua Guatemala,Guatemala,L. Amer. & the Caribbean,45098,9218.0,2011,12.0,10.0,2.2,2.8,49.3,
+Guatemala City,Guatemala,L. Amer. & the Caribbean,1142188,424130.0,2015,,,,,,
+Jutiapa,Guatemala,L. Amer. & the Caribbean,157773,18615.0,2017,11.81,12.51,3.41,,42.91,
+Conakry,Guinea,Sub-Saharan Africa,3000000,620000.0,2019,20.0,8.0,4.0,5.0,44.0,
+Port Au Prince,Haiti,L. Amer. & the Caribbean,3500000,900000.0,2017,,,,,,
+San Pedro Sula,Honduras,L. Amer. & the Caribbean,874561,289685.9,2013,15.01,12.28,9.25,10.09,21.05,
+Tegucigalpa,Honduras,L. Amer. & the Caribbean,1207640,292000.0,2013,18.5,26.0,1.6,1.0,46.8,
+Budapest,Hungary,Eur. & Cent. Asia,1714286,600000.0,2022,12.0,10.0,5.0,2.0,30.0,
+Debrecen,Hungary,Eur. & Cent. Asia,,69477.7,2022,9.97,16.51,4.93,4.72,13.77,
+Ahmedabad,India,S. Asia,7180000,1496500.0,2023,7.0,23.0,2.0,2.0,35.0,
+Bengaluru,India,S. Asia,8443675,2007500.0,2022,12.0,13.0,3.0,1.0,53.0,2.0
+Delhi,India,S. Asia,16787941,4139830.0,2022,9.22,8.13,1.01,0.5,47.43,
+Mumbai,India,S. Asia,12442373,2263000.0,2022,3.24,3.28,,,72.6,
+Pune,India,S. Asia,3120000,824170.0,2021,7.53,7.87,1.35,0.45,75.98,0.12
+Jakarta,Indonesia,E. Asia & Pacific,10560000,3141650.2,2023,22.95,17.24,1.48,1.08,49.87,
+Tehran,Iran  Islamic Rep.,Mid. East & N. Africa,12420000,3323294.3,2022,7.2,9.6,1.6,2.5,71.2,
+Baghdad,Iraq,Mid. East & N. Africa,6810449,3231558.1,2023,,14.5,,,46.0,
+Jerusalem,Israel,Mid. East & N. Africa,956536.61875427805,559000.0,2021,,,,,,
+Tel Aviv,Israel,Mid. East & N. Africa,1481400,1303113.5,2021,,,,,,
+Milano,Italy,Eur. & Cent. Asia,3219391,1465194.2,2022,,,,,,
+Parma,Italy,Eur. & Cent. Asia,196764,110619.4,2022,,,,,,
+Rome,Italy,Eur. & Cent. Asia,,1592358.0,2022,9.0,33.0,10.0,,34.0,
+Tokyo,Japan,E. Asia & Pacific,9571491,3043932.0,2022,19.11,44.02,3.09,2.01,16.99,0.6
+Toyama,Japan,E. Asia & Pacific,413938,152939.0,2022,18.38,32.12,1.61,2.22,29.53,
+Yokohama,Japan,E. Asia & Pacific,,1093017.0,2022,13.89,33.84,1.99,2.27,29.74,
+Astana,Kazakhstan,Eur. & Cent. Asia,1354556,230133.0,2023,,,,,,
+Atyrau,Kazakhstan,Eur. & Cent. Asia,693079,113147.0,2023,16.8,25.0,5.7,3.4,33.6,
+Eldoret,Kenya,Sub-Saharan Africa,,219000.0,2015,9.8,4.4,5.8,4.8,25.3,
+Nairobi,Kenya,Sub-Saharan Africa,4397072,1126025.0,2019,10.0,10.0,5.0,1.0,51.0,
+South Tarawa,Kiribati,E. Asia & Pacific,,5859.2,2014,6.18,11.65,1.17,6.01,65.35,0.02
+Seoul,Korea  Rep.,E. Asia & Pacific,9667669,3983524.1,2022,24.04,13.88,2.36,1.99,23.99,0.51
+Gjilan,Kosovo,Eur. & Cent. Asia,90178,35155.9,2019,,,,,,
+Osh,Kyrgyz Republic,Eur. & Cent. Asia,,415200.0,2022,,,,,,
+Vientiane,Lao PDR,E. Asia & Pacific,,205896.5,2020,6.1,2.8,1.1,9.3,16.9,
+Riga,Latvia,Eur. & Cent. Asia,850353,238098.8,2022,,,,,,
+Monrovia,Liberia,Sub-Saharan Africa,854520,155278.0,2016,11.0,7.0,1.0,1.0,45.0,
+Tripoli,Libya,Mid. East & N. Africa,2200000,529980.0,2012,18.6,15.3,3.5,6.7,36.3,
+Kaunas,Lithuania,Eur. & Cent. Asia,,233878.0,2018,21.35,7.1,4.22,1.35,31.13,
+Vilnius,Lithuania,Eur. & Cent. Asia,,314732.0,2018,11.83,7.37,6.25,1.74,33.59,
+Antananarivo,Madagascar,Sub-Saharan Africa,3650331,438000.0,2023,,5.0,1.0,2.0,56.0,
+Blantyre,Malawi,Sub-Saharan Africa,,158775.0,2022,6.0,9.0,2.0,1.0,70.0,
+Lilongwe,Malawi,Sub-Saharan Africa,1100000,240900.0,2021,,,,,,
+Kuala Lumpur,Malaysia,E. Asia & Pacific,1770000,1000000.0,2020,22.0,19.0,4.0,1.0,41.0,
+Male,Maldives,S. Asia,285179,228633.0,2023,0.3,3.14,0.02,0.18,24.43,
+Bamako,Mali,Sub-Saharan Africa,2903096,296696.4,2017,10.0,4.0,,,36.0,
+Majuro,Marshall Islands,E. Asia & Pacific,27797,1025.3,2019,15.82,20.54,3.21,9.58,33.99,
+Nouakchott,Mauritania,Sub-Saharan Africa,,211758.5,2012,,,,,,
+Guadalajara,Mexico,L. Amer. & the Caribbean,1385629,580495.0,2022,7.96,4.45,5.9,1.95,47.57,0.84
+Mexico City,Mexico,L. Amer. & the Caribbean,11582047,4527460.0,2022,13.2,10.7,2.5,2.3,46.8,
+Monterrey,Mexico,L. Amer. & the Caribbean,1149605,354235.0,2022,,,,,,
+Pohnpei,Micronesia  Fed. Sts.,E. Asia & Pacific,36196,16790.0,2022,15.8,10.2,1.9,8.1,29.4,
+Chisinau,Moldova,Eur. & Cent. Asia,771600,366124.2,2013,11.42,10.13,5.6,2.23,52.47,
+Soldanesti,Moldova,Eur. & Cent. Asia,7416,1542.9,2013,13.1,5.2,3.6,0.7,,
+Ulaanbaatar,Mongolia,E. Asia & Pacific,1300000,1100000.0,2016,19.0,18.0,,,27.0,
+Kotor,Montenegro,Eur. & Cent. Asia,,14216.0,2021,11.63,18.36,5.2,2.5,34.94,0.16
+Podgorica,Montenegro,Eur. & Cent. Asia,191637,85100.0,2021,14.7,19.92,5.52,0.66,36.84,0.04
+Maputo,Mozambique,Sub-Saharan Africa,,401500.0,2018,10.0,12.0,,,68.0,
+Mandalay,Myanmar,E. Asia & Pacific,1580907,548179.5,2019,14.0,6.0,2.0,1.0,64.0,
+Yangon,Myanmar,E. Asia & Pacific,5331800,1167664.2,2019,19.7,8.9,5.93,2.15,44.33,
+Windhoek,Namibia,Sub-Saharan Africa,,84520.0,2023,11.0,15.0,14.0,4.0,15.0,
+Kathmandu,Nepal,S. Asia,1621640,381425.0,2022,9.16,8.15,3.75,1.72,70.87,
+Amsterdam,Netherlands,Eur. & Cent. Asia,,321000.0,2018,10.03,16.25,9.07,2.58,27.54,0.45
+Eindhoven,Netherlands,Eur. & Cent. Asia,,104905.0,2022,14.0,8.0,3.0,2.0,39.0,1.0
+Auckland,New Zealand,E. Asia & Pacific,1695200,447225.4,2022,8.89,17.79,11.58,3.72,38.09,
+Wellington,New Zealand,E. Asia & Pacific,543500,294240.0,2021,10.22,10.74,6.18,2.69,26.93,
+Managua,Nicaragua,L. Amer. & the Caribbean,1401276,468660.0,2010,,,,,,
+Puerto Cabezas,Nicaragua,L. Amer. & the Caribbean,66169,14198.5,2012,,,,,,
+Niamey,Niger,Sub-Saharan Africa,1164000,165695.4,2017,7.69,4.26,2.91,4.52,11.58,
+Ibadan,Nigeria,Sub-Saharan Africa,3163138,635000.0,2012,4.0,6.6,0.6,2.5,76.0,
+Kano,Nigeria,Sub-Saharan Africa,8206892,2980660.0,2020,22.6,16.34,3.2,3.12,37.7,
+Lagos,Nigeria,Sub-Saharan Africa,14368331,4142385.0,2021,31.0,7.0,3.0,2.0,34.0,
+Kratovo,North Macedonia,Eur. & Cent. Asia,7545,1518.0,2012,4.6,3.1,1.8,0.1,7.6,
+Skopje,North Macedonia,Eur. & Cent. Asia,705298,222358.0,2023,,,,,,
+Saipan,Northern Mariana Islands,E. Asia & Pacific,43385,32205.7,2022,17.6,28.7,4.8,5.9,15.6,
+Bergen,Norway,Eur. & Cent. Asia,,152000.0,2014,8.0,18.0,4.0,5.0,20.0,5.0
+Oslo,Norway,Eur. & Cent. Asia,,240000.0,2019,8.68,7.29,4.73,0.16,28.07,0.62
+Muscat,Oman,Mid. East & N. Africa,1401456,848052.7,2022,33.0,3.0,3.0,2.0,19.0,
+Karachi,Pakistan,S. Asia,17648600,5110000.0,2020,8.0,8.0,5.6,1.1,26.1,
+Lahore,Pakistan,S. Asia,14407100,2520325.0,2023,10.67,2.53,0.78,0.09,61.31,0.08
+Koror,Palau,E. Asia & Pacific,17614,1369.0,2010,8.0,6.0,6.0,5.0,44.0,
+Colón,Panama,L. Amer. & the Caribbean,131979,30348.6,2001,,,,,,
+Panama City,Panama,L. Amer. & the Caribbean,1045569,522836.8,2015,19.0,15.0,2.0,4.0,39.0,1.0
+San Miguelito,Panama,L. Amer. & the Caribbean,390346,143627.5,2015,13.49,19.69,3.29,5.59,37.49,
+Port Moresby,Papua New Guinea,E. Asia & Pacific,207283,116800.0,2018,11.0,22.0,6.0,14.0,35.0,
+Asuncion,Paraguay,L. Amer. & the Caribbean,522287,232574.4,2019,12.12,7.25,2.84,0.81,36.33,1.58
+Ciudad Del Este,Paraguay,L. Amer. & the Caribbean,,149184.9,2017,10.3,11.5,1.8,1.6,57.1,
+San Lorenzo,Paraguay,L. Amer. & the Caribbean,283939,111306.9,2017,12.0,6.0,4.0,2.0,20.0,
+Lima,Peru,L. Amer. & the Caribbean,266467,228428.6,2023,10.76,9.27,1.63,1.88,57.58,
+Cebu,Philippines,E. Asia & Pacific,922611,118545.4,2021,15.0,4.0,1.0,1.0,67.0,
+Manila,Philippines,E. Asia & Pacific,,4441634.0,2020,17.75,,,,42.79,
+Kraków,Poland,Eur. & Cent. Asia,707973,368100.0,2020,,,,,,
+Warsaw,Poland,Eur. & Cent. Asia,517000,214503.3,2021,,,,,,
+Guimarães,Portugal,Eur. & Cent. Asia,,63000.0,2016,12.33,11.08,5.18,2.0,37.42,
+Lisbon,Portugal,Eur. & Cent. Asia,549000,310000.0,2022,11.6,11.9,3.3,2.2,49.7,
+Bucharest,Romania,Eur. & Cent. Asia,1944451,1062073.0,2018,15.0,16.0,5.2,1.4,38.4,
+Cluj-Napoca,Romania,Eur. & Cent. Asia,324576,237958.3,2013,12.0,6.0,2.0,2.0,67.0,0.0
+Kemerovo,Russian Federation,Eur. & Cent. Asia,,166903.0,2015,13.0,29.0,2.0,2.0,45.0,
+Moscow,Russian Federation,Eur. & Cent. Asia,,7918136.0,2015,16.2,24.3,11.4,2.0,24.7,
+St.petersburg,Russian Federation,Eur. & Cent. Asia,,3076000.0,2018,13.7,11.6,11.1,1.5,31.1,
+Kigali,Rwanda,Sub-Saharan Africa,,324473.8,2018,3.7,6.6,1.1,1.6,75.3,
+Upolu (Apia),Samoa,E. Asia & Pacific,124408,15257.0,2020,25.0,23.0,3.0,11.0,24.0,
+Jeddah,Saudi Arabia,Mid. East & N. Africa,3500000,1825000.0,2023,5.0,16.1,4.2,2.9,55.4,
+Riyadh,Saudi Arabia,Mid. East & N. Africa,7000000,3500000.0,2023,13.0,11.6,3.0,1.3,57.2,0.4
+Dakar,Senegal,Sub-Saharan Africa,,979842.0,2021,9.8,5.88,1.96,0.98,35.29,
+Belgrade,Serbia,Eur. & Cent. Asia,1690193,641813.0,2018,10.0,15.64,4.77,1.27,32.7,
+Novi Sad,Serbia,Eur. & Cent. Asia,341625,217285.0,2023,12.73,11.47,5.44,1.38,37.62,
+Freetown,Sierra Leone,Sub-Saharan Africa,1467543,310615.0,2023,13.0,,3.0,2.0,78.0,
+Bratislava,Slovak Republic,Eur. & Cent. Asia,440845,214480.1,2020,,,,,,
+Trnava,Slovak Republic,Eur. & Cent. Asia,,37852.6,2023,,,,,,
+Ljubljana,Slovenia,Eur. & Cent. Asia,395328,98534.0,2020,,,,,,
+Honiara,Solomon Islands,E. Asia & Pacific,82485,11191.0,2019,16.4,6.1,6.5,10.5,47.2,
+Cape Town,South Africa,Sub-Saharan Africa,4004793,1233674.0,2023,14.3,13.2,3.8,2.0,20.4,0.3
+Johannesburg,South Africa,Sub-Saharan Africa,5599732,1438294.0,2021,19.0,12.0,9.0,5.0,34.0,
+Juba,South Sudan,Sub-Saharan Africa,403000,146000.0,2019,21.0,13.0,4.0,5.0,22.4,0.48
+Madrid,Spain,Eur. & Cent. Asia,3339931,1304935.0,2023,4.67,14.85,5.77,0.51,18.82,1.1
+Pamplona,Spain,Eur. & Cent. Asia,,145128.0,2022,9.3,14.9,9.8,2.6,34.6,
+Colombo,Sri Lanka,S. Asia,651383,365000.0,2017,13.0,12.0,4.0,5.0,48.0,
+Borås,Sweden,Eur. & Cent. Asia,,40117.0,2023,,,,,,
+Stockholm,Sweden,Eur. & Cent. Asia,993297,429799.0,2020,,,,,,
+Damascus,Syrian Arab Republic,Mid. East & N. Africa,,1551250.0,2021,,,,,,
+Dushanbe,Tajikistan,Eur. & Cent. Asia,,257000.0,2014,,,,,,
+Khujand,Tajikistan,Eur. & Cent. Asia,160000,51974.0,2010,10.0,25.0,,5.0,4.5,
+Dar Es Salaam,Tanzania,Sub-Saharan Africa,4300000,2193000.0,2016,15.94,7.97,1.98,5.37,38.85,
+Bangkok,Thailand,E. Asia & Pacific,,4650000.0,2023,14.88,12.09,6.63,3.54,42.68,
+Dili,Timor-Leste,E. Asia & Pacific,294000,69350.0,2015,18.0,22.0,2.0,1.0,12.0,
+Lome,Togo,Sub-Saharan Africa,1933700,305340.0,2017,10.0,7.62,1.43,1.43,12.86,
+Nuku'alofa,Tonga,E. Asia & Pacific,36000,10000.0,2012,,,,,,
+Vava'u,Tonga,E. Asia & Pacific,14936,2555.0,2011,19.3,14.9,5.6,12.2,34.8,
+Sfax,Tunisia,Mid. East & N. Africa,300000,74500.0,2013,,,,,,
+Sousse,Tunisia,Mid. East & N. Africa,248988,107675.0,2022,15.2,7.0,1.5,3.0,57.0,
+Tunis,Tunisia,Mid. East & N. Africa,2260000,700000.0,2019,,,,,,
+Istanbul,Türkiye,Eur. & Cent. Asia,15907951,6552701.1,2022,12.0,7.0,5.0,1.0,48.0,
+Sakarya,Türkiye,Eur. & Cent. Asia,1029650,117547.9,2019,15.9,8.68,4.39,1.4,47.02,
+Ashgabat,Turkmenistan,Eur. & Cent. Asia,,164000.0,2012,3.0,7.0,4.0,3.0,19.0,
+Funafuti,Tuvalu,E. Asia & Pacific,6716,1095.0,2019,13.93,9.98,6.67,12.62,28.56,1.79
+Kampala,Uganda,Sub-Saharan Africa,1680600,801803.3,2017,6.0,2.0,,,43.0,
+Kiev,Ukraine,Eur. & Cent. Asia,,1280960.4,2023,21.5,13.5,9.5,1.4,44.0,
+Pavlograd,Ukraine,Eur. & Cent. Asia,,53738.3,2018,12.6,11.5,10.5,0.6,20.6,
+Abu Dhabi,United Arab Emirates,Mid. East & N. Africa,3789860,1829990.8,2022,12.0,6.0,9.0,8.0,49.0,
+Dubai,United Arab Emirates,Mid. East & N. Africa,3655000,3649741.0,2023,22.0,24.0,4.0,2.0,36.0,
+Bristol,United Kingdom,Eur. & Cent. Asia,471117,193572.0,2022,11.92,18.74,9.29,3.15,31.39,0.62
+London,United Kingdom,Eur. & Cent. Asia,8855333,3469000.0,2022,,,,,,
+Ann Arbor,United States,N. Amer.,119875,74189.0,2023,,,,,,
+Seattle,United States,N. Amer.,762500,759357.0,2022,16.7,19.7,4.5,4.3,20.7,0.8
+Washington DC,United States,N. Amer.,671803,629824.6,2022,12.6,31.1,3.1,4.75,13.75,
+Montevideo,Uruguay,L. Amer. & the Caribbean,1319108,558224.0,2022,15.87,19.05,5.73,2.06,40.95,
+Tashkent,Uzbekistan,Eur. & Cent. Asia,,744280.0,2022,11.0,7.0,3.0,1.0,59.0,
+Port Vila,Vanuatu,E. Asia & Pacific,40210,27375.0,2014,19.0,5.0,2.0,8.0,36.0,
+Caracas,Venezuela  RB,L. Amer. & the Caribbean,3220540,1787940.0,2010,,,,,50.0,
+Hanoi,Viet Nam,E. Asia & Pacific,,2555000.0,2019,3.0,2.7,0.5,0.9,51.9,
+Ho Chi Minh City,Viet Nam,E. Asia & Pacific,7980000,3228425.0,2017,10.9,6.4,2.6,5.5,59.2,
+Gaza city,West Bank and Gaza,Mid. East & N. Africa,622148,158958.8,2019,13.9,7.6,1.96,2.27,56.6,
+Sana'a,Yemen  Rep.,Mid. East & N. Africa,2300000,401500.0,2012,6.0,6.0,6.0,5.0,64.0,
+Lusaka,Zambia,Sub-Saharan Africa,3000000,547500.0,2022,7.0,3.0,2.0,1.0,39.0,
+Ndola,Zambia,Sub-Saharan Africa,484222,100740.0,2015,7.0,7.0,,,37.0,
+Harare,Zimbabwe,Sub-Saharan Africa,2427231,255500.0,2023,15.61,25.22,3.44,3.56,31.33,4.11
+Guayaquil,Ecuador,L. Amer. & the Caribbean,2674939,1768373.8,2022,23.45,13.01,2.35,0.85,51.71,
+Arequipa,Peru,L. Amer. & the Caribbean,54362,27479.7,2023,15.95,12.54,4.16,2.39,42.2,
+Pokhara,Nepal,S. Asia,515000,66430.0,2019,19.0,6.0,4.0,2.0,65.0,
+Santa Ana,El Salvador,L. Amer. & the Caribbean,253515,86981.0,,19.35,5.44,6.68,1.08,50.47,
+Valparaíso,Chile,L. Amer. & the Caribbean,318638,133471.0,,,,,,,

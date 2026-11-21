@@ -1,0 +1,68 @@
+// common.h - shared contract for every module.
+// Structures, the Category enum, array limits and the global record arrays.
+// RULE: nobody changes this file without telling the whole group.
+#ifndef COMMON_H
+#define COMMON_H
+
+#include <string>
+using namespace std;
+
+// ---------- Waste categories ----------
+enum Category { PLASTIC, PAPER, GLASS, METAL, ORGANIC, EWASTE, OTHER, NUM_CATEGORIES };
+
+// ---------- Array limits ----------
+const int MAX_WASTE       = 1500;   // the World Bank dataset alone has 993 rows
+const int MAX_COLLECTIONS = 500;
+const int MAX_FACILITIES  = 100;
+const int MAX_BATCHES     = 500;
+
+// ---------- Record structures ----------
+struct WasteRecord {
+    int id;
+    string city;
+    string zone;          // for imported data this holds the country
+    Category category;
+    double quantity;      // tons
+};
+
+struct CollectionRecord {
+    int id;
+    string city;
+    string zone;
+    Category category;
+    double quantity;          // tons collected
+    string team;
+    bool completed;           // false = PENDING, true = COMPLETED
+    int allocatedFacilityId;  // -1 = not allocated yet
+};
+
+struct Facility {
+    int id;
+    string name;
+    string type;              // Recycling, Composting, Sorting, Landfill
+    string city;
+    bool supports[NUM_CATEGORIES];
+    double capacity;          // tons it can hold
+    double currentLoad;       // tons currently allocated and not yet processed
+};
+
+struct RecyclingBatch {
+    int batchId;
+    int facilityId;
+    Category category;
+    double received;
+    double processed;
+    double recovered;         // remaining = received - processed (computed, not stored)
+};
+
+// ---------- Global arrays (defined once in globals.cpp) ----------
+extern WasteRecord      wastes[MAX_WASTE];
+extern int              wasteCount;
+extern CollectionRecord collections[MAX_COLLECTIONS];
+extern int              collectionCount;
+extern Facility         facilities[MAX_FACILITIES];
+extern int              facilityCount;
+extern RecyclingBatch   batches[MAX_BATCHES];
+extern int              batchCount;
+
+#endif

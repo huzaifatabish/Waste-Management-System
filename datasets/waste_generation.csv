@@ -1,0 +1,994 @@
+city,country,category,quantity_tons
+Kabul,Afghanistan,Plastic,122406.4
+Kabul,Afghanistan,Paper,53961.6
+Kabul,Afghanistan,Glass,29784.0
+Kabul,Afghanistan,Metal,5139.2
+Kabul,Afghanistan,Organic,609345.6
+Algiers,Algeria,Plastic,219439.9
+Algiers,Algeria,Paper,126750.3
+Algiers,Algeria,Glass,15079.6
+Algiers,Algeria,Metal,36920.4
+Algiers,Algeria,Organic,707199.5
+Pago Pago,American Samoa,Plastic,4345.0
+Pago Pago,American Samoa,Paper,8961.5
+Pago Pago,American Samoa,Glass,1154.1
+Pago Pago,American Samoa,Metal,2681.7
+Pago Pago,American Samoa,Organic,6653.2
+Luanda,Angola,Plastic,375500.0
+Luanda,Angola,Paper,168250.0
+Luanda,Angola,Glass,26750.0
+Luanda,Angola,Metal,24250.0
+Luanda,Angola,Organic,757250.0
+Luanda,Angola,E-waste,16000.0
+Córdoba,Argentina,Plastic,77154.2
+Córdoba,Argentina,Paper,64529.0
+Córdoba,Argentina,Glass,30160.3
+Córdoba,Argentina,Metal,7014.0
+Córdoba,Argentina,Organic,231462.7
+Córdoba,Argentina,E-waste,701.4
+Rosario,Argentina,Plastic,33535.8
+Rosario,Argentina,Paper,38695.2
+Rosario,Argentina,Glass,14044.9
+Rosario,Argentina,Organic,167392.5
+Vanadzor,Armenia,Plastic,2685.0
+Vanadzor,Armenia,Paper,1180.9
+Vanadzor,Armenia,Glass,817.6
+Vanadzor,Armenia,Metal,365.5
+Vanadzor,Armenia,Organic,9764.2
+Vanadzor,Armenia,E-waste,54.9
+Yerevan,Armenia,Plastic,61564.8
+Yerevan,Armenia,Paper,23881.8
+Yerevan,Armenia,Glass,20542.8
+Yerevan,Armenia,Metal,6646.2
+Yerevan,Armenia,Organic,135086.4
+Yerevan,Armenia,E-waste,922.2
+Canberra,Australia,Plastic,37033.0
+Canberra,Australia,Paper,44660.0
+Canberra,Australia,Glass,34046.0
+Canberra,Australia,Metal,6003.0
+Canberra,Australia,Organic,76241.0
+Canberra,Australia,E-waste,2726.0
+Melbourne,Australia,Plastic,5451.7
+Melbourne,Australia,Paper,10286.1
+Melbourne,Australia,Glass,3600.1
+Melbourne,Australia,Metal,308.6
+Melbourne,Australia,Organic,15429.2
+Perth,Australia,Plastic,90896.2
+Perth,Australia,Paper,168490.5
+Perth,Australia,Glass,75377.3
+Perth,Australia,Metal,38797.2
+Perth,Australia,Organic,509905.4
+Perth,Australia,E-waste,21061.3
+Vienna,Austria,Plastic,80998.7
+Vienna,Austria,Paper,326385.3
+Vienna,Austria,Glass,87575.3
+Vienna,Austria,Metal,28450.1
+Vienna,Austria,Organic,363193.8
+Dhaka,Bangladesh,Plastic,339812.1
+Dhaka,Bangladesh,Paper,113727.4
+Dhaka,Bangladesh,Glass,24663.8
+Dhaka,Bangladesh,Organic,2221110.4
+Minsk,Belarus,Plastic,65417.0
+Minsk,Belarus,Paper,56496.5
+Minsk,Belarus,Glass,38655.5
+Minsk,Belarus,Metal,4460.2
+Minsk,Belarus,Organic,237880.0
+Belize City,Belize,Plastic,3279.7
+Belize City,Belize,Paper,1157.6
+Belize City,Belize,Glass,1157.6
+Belize City,Belize,Metal,578.8
+Belize City,Belize,Organic,8224.4
+San Pedro,Belize,Plastic,1042.4
+San Pedro,Belize,Paper,720.5
+San Pedro,Belize,Glass,551.9
+San Pedro,Belize,Metal,61.3
+San Pedro,Belize,Organic,3101.3
+San Pedro,Belize,E-waste,69.0
+Thimphu,Bhutan,Plastic,2910.9
+Thimphu,Bhutan,Paper,3190.3
+Thimphu,Bhutan,Glass,1210.9
+Thimphu,Bhutan,Metal,69.9
+Thimphu,Bhutan,Organic,13133.9
+La Paz,Bolivia,Plastic,19672.3
+La Paz,Bolivia,Paper,13468.7
+La Paz,Bolivia,Glass,4859.1
+La Paz,Bolivia,Metal,2523.9
+La Paz,Bolivia,Organic,149759.6
+La Paz,Bolivia,E-waste,919.9
+Banja Luka,Bosnia and Herzegovina,Plastic,6852.8
+Banja Luka,Bosnia and Herzegovina,Paper,15392.1
+Banja Luka,Bosnia and Herzegovina,Glass,2321.9
+Banja Luka,Bosnia and Herzegovina,Metal,4525.0
+Banja Luka,Bosnia and Herzegovina,Organic,18491.9
+Sarajevo,Bosnia and Herzegovina,Plastic,28373.4
+Sarajevo,Bosnia and Herzegovina,Paper,34453.4
+Sarajevo,Bosnia and Herzegovina,Glass,5066.7
+Sarajevo,Bosnia and Herzegovina,Organic,30400.0
+Sarajevo,Bosnia and Herzegovina,E-waste,3648.0
+Gaborone,Botswana,Plastic,8048.2
+Gaborone,Botswana,Paper,16096.5
+Gaborone,Botswana,Glass,2682.8
+Gaborone,Botswana,Metal,3219.3
+Gaborone,Botswana,Organic,13413.8
+Distrito Federal  Brasilia,Brazil,Plastic,56588.5
+Distrito Federal  Brasilia,Brazil,Paper,56588.5
+Distrito Federal  Brasilia,Brazil,Glass,14603.5
+Distrito Federal  Brasilia,Brazil,Metal,3650.9
+Distrito Federal  Brasilia,Brazil,Organic,146034.9
+Distrito Federal  Brasilia,Brazil,E-waste,4892.2
+Rio De Janeiro,Brazil,Plastic,482552.4
+Rio De Janeiro,Brazil,Paper,488819.3
+Rio De Janeiro,Brazil,Glass,134738.7
+Rio De Janeiro,Brazil,Metal,40734.9
+Rio De Janeiro,Brazil,Organic,1410055.7
+Sao Paulo,Brazil,Plastic,411917.0
+Sao Paulo,Brazil,Paper,659067.2
+Sao Paulo,Brazil,Glass,41191.7
+Sao Paulo,Brazil,Organic,1936010.0
+Burgas,Bulgaria,Plastic,11705.8
+Burgas,Bulgaria,Paper,9053.4
+Burgas,Bulgaria,Glass,2829.2
+Burgas,Bulgaria,Metal,2362.4
+Burgas,Bulgaria,Organic,6768.8
+Sofia,Bulgaria,Plastic,82851.5
+Sofia,Bulgaria,Paper,146371.0
+Sofia,Bulgaria,Glass,31383.2
+Sofia,Bulgaria,Metal,69042.9
+Sofia,Bulgaria,Organic,56489.7
+Ouagadougou,Burkina Faso,Plastic,151557.1
+Ouagadougou,Burkina Faso,Paper,94781.4
+Ouagadougou,Burkina Faso,Glass,37617.8
+Ouagadougou,Burkina Faso,Metal,21484.8
+Ouagadougou,Burkina Faso,Organic,249673.7
+Bujumbura,Burundi,Plastic,20440.0
+Bujumbura,Burundi,Glass,10220.0
+Bujumbura,Burundi,Organic,173740.0
+Phnom Penh,Cambodia,Plastic,218042.5
+Phnom Penh,Cambodia,Paper,67486.9
+Phnom Penh,Cambodia,Glass,14653.1
+Phnom Penh,Cambodia,Metal,10835.0
+Phnom Penh,Cambodia,Organic,507493.1
+Phnom Penh,Cambodia,E-waste,722.3
+Yaounde,Cameroon,Plastic,22670.6
+Yaounde,Cameroon,Paper,9068.3
+Yaounde,Cameroon,Glass,11011.4
+Yaounde,Cameroon,Metal,4534.1
+Yaounde,Cameroon,Organic,216849.5
+Ottawa,Canada,Plastic,47957.7
+Ottawa,Canada,Paper,322014.0
+Ottawa,Canada,Glass,29015.7
+Ottawa,Canada,Metal,53037.6
+Ottawa,Canada,Organic,156960.3
+Toronto,Canada,Plastic,71230.0
+Toronto,Canada,Paper,156706.0
+Toronto,Canada,Glass,42738.0
+Toronto,Canada,Metal,21369.0
+Toronto,Canada,Organic,327658.0
+Vancouver,Canada,Plastic,323660.0
+Vancouver,Canada,Paper,264583.5
+Vancouver,Canada,Glass,44127.3
+Vancouver,Canada,Metal,92397.1
+Vancouver,Canada,Organic,682261.6
+Vancouver,Canada,E-waste,73305.3
+Santiago De Chile,Chile,Plastic,26207.4
+Santiago De Chile,Chile,Paper,24284.3
+Santiago De Chile,Chile,Glass,22732.4
+Santiago De Chile,Chile,Metal,10250.0
+Santiago De Chile,Chile,Organic,110608.3
+Beijing,China,Plastic,1398993.4
+Beijing,China,Paper,1156076.6
+Beijing,China,Glass,274762.6
+Beijing,China,Metal,65172.8
+Beijing,China,Organic,3948879.2
+Shanghai,China,Plastic,1563015.6
+Shanghai,China,Paper,1057438.8
+Shanghai,China,Glass,317765.7
+Shanghai,China,Metal,96130.8
+Shanghai,China,Organic,5376204.0
+Bogotá,Colombia,Plastic,258791.6
+Bogotá,Colombia,Paper,296143.0
+Bogotá,Colombia,Glass,104050.2
+Bogotá,Colombia,Metal,2294441.3
+Bogotá,Colombia,Organic,1494054.8
+Bogotá,Colombia,E-waste,2668.0
+Cali,Colombia,Plastic,57650.2
+Cali,Colombia,Paper,26347.9
+Cali,Colombia,Glass,13061.4
+Cali,Colombia,Metal,4672.8
+Cali,Colombia,Organic,294162.3
+Medellin,Colombia,Plastic,73908.5
+Medellin,Colombia,Paper,50854.5
+Medellin,Colombia,Glass,37971.4
+Medellin,Colombia,Metal,8814.8
+Medellin,Colombia,Organic,364118.2
+Medellin,Colombia,E-waste,4746.4
+Moroni,Comoros,Plastic,2023.6
+Moroni,Comoros,Paper,505.9
+Moroni,Comoros,Glass,337.3
+Moroni,Comoros,Metal,505.9
+Moroni,Comoros,Organic,10623.7
+Kinshasa,Congo  Dem. Rep.,Plastic,427050.0
+Kinshasa,Congo  Dem. Rep.,Glass,56940.0
+Kinshasa,Congo  Dem. Rep.,Metal,199290.0
+Kinshasa,Congo  Dem. Rep.,Organic,1850550.0
+Brazzaville,Congo  Rep.,Plastic,37248.2
+Brazzaville,Congo  Rep.,Paper,26073.7
+Brazzaville,Congo  Rep.,Glass,22348.9
+Brazzaville,Congo  Rep.,Metal,11174.5
+Brazzaville,Congo  Rep.,Organic,119194.2
+Alajuela,Costa Rica,Plastic,13528.0
+Alajuela,Costa Rica,Paper,7808.5
+Alajuela,Costa Rica,Metal,1094.2
+Alajuela,Costa Rica,Organic,50829.6
+Alajuela,Costa Rica,E-waste,2387.3
+San José,Costa Rica,Plastic,25202.0
+San José,Costa Rica,Paper,29359.6
+San José,Costa Rica,Glass,4129.1
+San José,Costa Rica,Metal,3004.3
+San José,Costa Rica,Organic,69469.3
+Abidjan,Côte d’Ivoire,Plastic,212435.3
+Abidjan,Côte d’Ivoire,Paper,194247.3
+Abidjan,Côte d’Ivoire,Glass,16369.2
+Abidjan,Côte d’Ivoire,Metal,14004.7
+Abidjan,Côte d’Ivoire,Organic,823914.1
+Havana,Cuba,Plastic,43618.2
+Havana,Cuba,Paper,50721.0
+Havana,Cuba,Glass,60009.2
+Havana,Cuba,Metal,6465.3
+Havana,Cuba,Organic,329040.0
+Karlovy Vary,Czech Republic,Plastic,1738.9
+Karlovy Vary,Czech Republic,Paper,2757.2
+Karlovy Vary,Czech Republic,Glass,1770.2
+Karlovy Vary,Czech Republic,Metal,3963.4
+Karlovy Vary,Czech Republic,Organic,3822.4
+Copenhagen,Denmark,Plastic,25000.0
+Copenhagen,Denmark,Paper,32500.0
+Copenhagen,Denmark,Glass,7500.0
+Copenhagen,Denmark,Metal,5000.0
+Copenhagen,Denmark,Organic,102500.0
+Djiibouti City,Djibouti,Plastic,7533.6
+Djiibouti City,Djibouti,Paper,2511.2
+Djiibouti City,Djibouti,Glass,16322.8
+Djiibouti City,Djibouti,Metal,3766.8
+Djiibouti City,Djibouti,Organic,46457.2
+Santo Domingo,Dominican Republic,Plastic,64970.0
+Santo Domingo,Dominican Republic,Paper,64240.0
+Santo Domingo,Dominican Republic,Glass,37230.0
+Santo Domingo,Dominican Republic,Metal,11315.0
+Santo Domingo,Dominican Republic,Organic,421210.0
+Quito,Ecuador,Plastic,76289.5
+Quito,Ecuador,Paper,47009.6
+Quito,Ecuador,Glass,12947.9
+Quito,Ecuador,Metal,8754.5
+Quito,Ecuador,Organic,466491.6
+Quito,Ecuador,E-waste,2648.4
+Cairo,Egypt  Arab Rep.,Plastic,1042823.2
+Cairo,Egypt  Arab Rep.,Paper,198633.0
+Cairo,Egypt  Arab Rep.,Glass,24829.1
+Cairo,Egypt  Arab Rep.,Metal,14897.5
+Cairo,Egypt  Arab Rep.,Organic,3178128.0
+San Salvador,El Salvador,Plastic,168029.9
+San Salvador,El Salvador,Paper,104466.0
+San Salvador,El Salvador,Glass,7124.1
+San Salvador,El Salvador,Metal,6018.6
+San Salvador,El Salvador,Organic,193394.1
+Tallinn,Estonia,Plastic,35367.4
+Tallinn,Estonia,Paper,60194.8
+Tallinn,Estonia,Glass,21782.6
+Tallinn,Estonia,Metal,6558.2
+Tallinn,Estonia,Organic,64410.8
+Tallinn,Estonia,E-waste,3349.4
+Addis Ababa,Ethiopia,Plastic,41148.6
+Addis Ababa,Ethiopia,Paper,41940.0
+Addis Ababa,Ethiopia,Glass,16617.7
+Addis Ababa,Ethiopia,Metal,9495.8
+Addis Ababa,Ethiopia,Organic,512775.4
+Suva,Fiji,Plastic,1439.8
+Suva,Fiji,Paper,2614.1
+Suva,Fiji,Glass,532.6
+Suva,Fiji,Metal,546.0
+Suva,Fiji,Organic,6111.8
+Helsinki,Finland,Plastic,102620.0
+Helsinki,Finland,Paper,80630.0
+Helsinki,Finland,Glass,21990.0
+Helsinki,Finland,Metal,21990.0
+Helsinki,Finland,Organic,293200.0
+Helsinki,Finland,E-waste,7330.0
+Oulu,Finland,Plastic,23971.1
+Oulu,Finland,Paper,15573.6
+Oulu,Finland,Glass,1145.1
+Oulu,Finland,Metal,1450.5
+Oulu,Finland,Organic,20306.7
+Oulu,Finland,E-waste,534.4
+Riihimaki,Finland,Plastic,1365.4
+Riihimaki,Finland,Paper,1227.1
+Riihimaki,Finland,Glass,138.3
+Riihimaki,Finland,Metal,198.8
+Riihimaki,Finland,Organic,4104.9
+Riihimaki,Finland,E-waste,34.6
+Angers-Loire Metropole,France,Plastic,23380.0
+Angers-Loire Metropole,France,Paper,19483.3
+Angers-Loire Metropole,France,Glass,4906.9
+Angers-Loire Metropole,France,Metal,4618.3
+Angers-Loire Metropole,France,Organic,43007.7
+Paris,France,Plastic,177664.4
+Paris,France,Paper,199482.8
+Paris,France,Glass,66494.3
+Paris,France,Metal,38442.0
+Paris,France,Organic,251431.5
+Tbilisi,Georgia,Plastic,60561.3
+Tbilisi,Georgia,Paper,56812.7
+Tbilisi,Georgia,Glass,10454.5
+Tbilisi,Georgia,Metal,5206.4
+Tbilisi,Georgia,Organic,196387.0
+Tbilisi,Georgia,E-waste,208.3
+Berlin,Germany,Plastic,111592.2
+Berlin,Germany,Paper,143475.7
+Berlin,Germany,Glass,95650.4
+Berlin,Germany,Metal,31883.5
+Berlin,Germany,Organic,302893.1
+Berlin,Germany,E-waste,14347.6
+Hamburg,Germany,Plastic,92771.8
+Hamburg,Germany,Paper,107044.4
+Hamburg,Germany,Glass,82781.0
+Hamburg,Germany,Metal,35681.5
+Hamburg,Germany,Organic,473850.0
+Accra,Ghana,Plastic,145350.0
+Accra,Ghana,Paper,78750.0
+Accra,Ghana,Organic,485190.0
+Kumasi,Ghana,Plastic,109500.0
+Kumasi,Ghana,Paper,38325.0
+Kumasi,Ghana,Glass,5475.0
+Kumasi,Ghana,Metal,10950.0
+Kumasi,Ghana,Organic,219000.0
+Athens,Greece,Plastic,43803.1
+Athens,Greece,Paper,65549.3
+Athens,Greece,Glass,13047.7
+Athens,Greece,Metal,8698.5
+Athens,Greece,Organic,127681.3
+Athens,Greece,E-waste,6834.5
+Thessaloniki,Greece,Plastic,18157.4
+Thessaloniki,Greece,Paper,28999.6
+Thessaloniki,Greece,Glass,5617.0
+Thessaloniki,Greece,Metal,5094.5
+Thessaloniki,Greece,Organic,57868.6
+Antigua Guatemala,Guatemala,Plastic,1106.2
+Antigua Guatemala,Guatemala,Paper,921.8
+Antigua Guatemala,Guatemala,Glass,202.8
+Antigua Guatemala,Guatemala,Metal,258.1
+Antigua Guatemala,Guatemala,Organic,4544.5
+Jutiapa,Guatemala,Plastic,2198.9
+Jutiapa,Guatemala,Paper,2329.2
+Jutiapa,Guatemala,Glass,635.2
+Jutiapa,Guatemala,Organic,7988.2
+Conakry,Guinea,Plastic,124000.0
+Conakry,Guinea,Paper,49600.0
+Conakry,Guinea,Glass,24800.0
+Conakry,Guinea,Metal,31000.0
+Conakry,Guinea,Organic,272800.0
+San Pedro Sula,Honduras,Plastic,43481.9
+San Pedro Sula,Honduras,Paper,35573.4
+San Pedro Sula,Honduras,Glass,26795.9
+San Pedro Sula,Honduras,Metal,29229.3
+San Pedro Sula,Honduras,Organic,60978.9
+Tegucigalpa,Honduras,Plastic,54020.0
+Tegucigalpa,Honduras,Paper,75920.0
+Tegucigalpa,Honduras,Glass,4672.0
+Tegucigalpa,Honduras,Metal,2920.0
+Tegucigalpa,Honduras,Organic,136656.0
+Budapest,Hungary,Plastic,72000.0
+Budapest,Hungary,Paper,60000.0
+Budapest,Hungary,Glass,30000.0
+Budapest,Hungary,Metal,12000.0
+Budapest,Hungary,Organic,180000.0
+Debrecen,Hungary,Plastic,6923.7
+Debrecen,Hungary,Paper,11467.6
+Debrecen,Hungary,Glass,3423.9
+Debrecen,Hungary,Metal,3280.9
+Debrecen,Hungary,Organic,9564.4
+Ahmedabad,India,Plastic,104755.0
+Ahmedabad,India,Paper,344195.0
+Ahmedabad,India,Glass,29930.0
+Ahmedabad,India,Metal,29930.0
+Ahmedabad,India,Organic,523775.0
+Bengaluru,India,Plastic,240900.0
+Bengaluru,India,Paper,260975.0
+Bengaluru,India,Glass,60225.0
+Bengaluru,India,Metal,20075.0
+Bengaluru,India,Organic,1063975.0
+Bengaluru,India,E-waste,40150.0
+Delhi,India,Plastic,381692.3
+Delhi,India,Paper,336568.2
+Delhi,India,Glass,41812.3
+Delhi,India,Metal,20699.2
+Delhi,India,Organic,1963521.4
+Mumbai,India,Plastic,73321.2
+Mumbai,India,Paper,74226.4
+Mumbai,India,Organic,1642938.0
+Pune,India,Plastic,62060.0
+Pune,India,Paper,64862.2
+Pune,India,Glass,11126.3
+Pune,India,Metal,3708.8
+Pune,India,Organic,626204.4
+Pune,India,E-waste,989.0
+Jakarta,Indonesia,Plastic,721008.7
+Jakarta,Indonesia,Paper,541620.5
+Jakarta,Indonesia,Glass,46496.4
+Jakarta,Indonesia,Metal,33929.8
+Jakarta,Indonesia,Organic,1566740.9
+Tehran,Iran  Islamic Rep.,Plastic,239277.2
+Tehran,Iran  Islamic Rep.,Paper,319036.3
+Tehran,Iran  Islamic Rep.,Glass,53172.7
+Tehran,Iran  Islamic Rep.,Metal,83082.4
+Tehran,Iran  Islamic Rep.,Organic,2366185.5
+Baghdad,Iraq,Paper,468575.9
+Baghdad,Iraq,Organic,1486516.7
+Rome,Italy,Plastic,143312.2
+Rome,Italy,Paper,525478.1
+Rome,Italy,Glass,159235.8
+Rome,Italy,Organic,541401.7
+Tokyo,Japan,Plastic,581643.7
+Tokyo,Japan,Paper,1339954.1
+Tokyo,Japan,Glass,93999.7
+Tokyo,Japan,Metal,61076.5
+Tokyo,Japan,Organic,517063.6
+Tokyo,Japan,E-waste,18251.4
+Toyama,Japan,Plastic,28115.5
+Toyama,Japan,Paper,49126.4
+Toyama,Japan,Glass,2455.7
+Toyama,Japan,Metal,3398.1
+Toyama,Japan,Organic,45164.6
+Yokohama,Japan,Plastic,151835.1
+Yokohama,Japan,Paper,369870.2
+Yokohama,Japan,Glass,21710.0
+Yokohama,Japan,Metal,24856.0
+Yokohama,Japan,Organic,325113.7
+Atyrau,Kazakhstan,Plastic,19008.7
+Atyrau,Kazakhstan,Paper,28286.8
+Atyrau,Kazakhstan,Glass,6449.4
+Atyrau,Kazakhstan,Metal,3847.0
+Atyrau,Kazakhstan,Organic,38017.4
+Eldoret,Kenya,Plastic,21462.0
+Eldoret,Kenya,Paper,9636.0
+Eldoret,Kenya,Glass,12702.0
+Eldoret,Kenya,Metal,10512.0
+Eldoret,Kenya,Organic,55407.0
+Nairobi,Kenya,Plastic,112602.5
+Nairobi,Kenya,Paper,112602.5
+Nairobi,Kenya,Glass,56301.2
+Nairobi,Kenya,Metal,11260.2
+Nairobi,Kenya,Organic,574272.8
+South Tarawa,Kiribati,Plastic,362.1
+South Tarawa,Kiribati,Paper,682.6
+South Tarawa,Kiribati,Glass,68.6
+South Tarawa,Kiribati,Metal,352.1
+South Tarawa,Kiribati,Organic,3829.0
+South Tarawa,Kiribati,E-waste,1.2
+Seoul,Korea  Rep.,Plastic,957746.7
+Seoul,Korea  Rep.,Paper,553004.8
+Seoul,Korea  Rep.,Glass,93911.6
+Seoul,Korea  Rep.,Metal,79304.0
+Seoul,Korea  Rep.,Organic,955559.8
+Seoul,Korea  Rep.,E-waste,20120.8
+Vientiane,Lao PDR,Plastic,12559.7
+Vientiane,Lao PDR,Paper,5765.1
+Vientiane,Lao PDR,Glass,2264.9
+Vientiane,Lao PDR,Metal,19148.4
+Vientiane,Lao PDR,Organic,34796.5
+Monrovia,Liberia,Plastic,17080.6
+Monrovia,Liberia,Paper,10869.5
+Monrovia,Liberia,Glass,1552.8
+Monrovia,Liberia,Metal,1552.8
+Monrovia,Liberia,Organic,69875.1
+Tripoli,Libya,Plastic,98576.3
+Tripoli,Libya,Paper,81086.9
+Tripoli,Libya,Glass,18549.3
+Tripoli,Libya,Metal,35508.7
+Tripoli,Libya,Organic,192382.7
+Kaunas,Lithuania,Plastic,49933.0
+Kaunas,Lithuania,Paper,16605.3
+Kaunas,Lithuania,Glass,9869.7
+Kaunas,Lithuania,Metal,3157.4
+Kaunas,Lithuania,Organic,72806.2
+Vilnius,Lithuania,Plastic,37232.8
+Vilnius,Lithuania,Paper,23195.7
+Vilnius,Lithuania,Glass,19670.8
+Vilnius,Lithuania,Metal,5476.3
+Vilnius,Lithuania,Organic,105718.5
+Antananarivo,Madagascar,Paper,21900.0
+Antananarivo,Madagascar,Glass,4380.0
+Antananarivo,Madagascar,Metal,8760.0
+Antananarivo,Madagascar,Organic,245280.0
+Blantyre,Malawi,Plastic,9526.5
+Blantyre,Malawi,Paper,14289.8
+Blantyre,Malawi,Glass,3175.5
+Blantyre,Malawi,Metal,1587.8
+Blantyre,Malawi,Organic,111142.5
+Kuala Lumpur,Malaysia,Plastic,220000.0
+Kuala Lumpur,Malaysia,Paper,190000.0
+Kuala Lumpur,Malaysia,Glass,40000.0
+Kuala Lumpur,Malaysia,Metal,10000.0
+Kuala Lumpur,Malaysia,Organic,410000.0
+Male,Maldives,Plastic,685.9
+Male,Maldives,Paper,7179.1
+Male,Maldives,Glass,45.7
+Male,Maldives,Metal,411.5
+Male,Maldives,Organic,55855.0
+Bamako,Mali,Plastic,29669.6
+Bamako,Mali,Paper,11867.9
+Bamako,Mali,Organic,106810.7
+Majuro,Marshall Islands,Plastic,162.2
+Majuro,Marshall Islands,Paper,210.6
+Majuro,Marshall Islands,Glass,32.9
+Majuro,Marshall Islands,Metal,98.2
+Majuro,Marshall Islands,Organic,348.5
+Guadalajara,Mexico,Plastic,46207.4
+Guadalajara,Mexico,Paper,25832.0
+Guadalajara,Mexico,Glass,34249.2
+Guadalajara,Mexico,Metal,11319.7
+Guadalajara,Mexico,Organic,276141.5
+Guadalajara,Mexico,E-waste,4876.2
+Mexico City,Mexico,Plastic,597624.7
+Mexico City,Mexico,Paper,484438.2
+Mexico City,Mexico,Glass,113186.5
+Mexico City,Mexico,Metal,104131.6
+Mexico City,Mexico,Organic,2118851.3
+Pohnpei,Micronesia  Fed. Sts.,Plastic,2652.8
+Pohnpei,Micronesia  Fed. Sts.,Paper,1712.6
+Pohnpei,Micronesia  Fed. Sts.,Glass,319.0
+Pohnpei,Micronesia  Fed. Sts.,Metal,1360.0
+Pohnpei,Micronesia  Fed. Sts.,Organic,4936.3
+Chisinau,Moldova,Plastic,41811.4
+Chisinau,Moldova,Paper,37088.4
+Chisinau,Moldova,Glass,20503.0
+Chisinau,Moldova,Metal,8164.6
+Chisinau,Moldova,Organic,192105.4
+Soldanesti,Moldova,Plastic,202.1
+Soldanesti,Moldova,Paper,80.2
+Soldanesti,Moldova,Glass,55.5
+Soldanesti,Moldova,Metal,10.8
+Ulaanbaatar,Mongolia,Plastic,209000.0
+Ulaanbaatar,Mongolia,Paper,198000.0
+Ulaanbaatar,Mongolia,Organic,297000.0
+Kotor,Montenegro,Plastic,1653.7
+Kotor,Montenegro,Paper,2609.4
+Kotor,Montenegro,Glass,738.7
+Kotor,Montenegro,Metal,355.4
+Kotor,Montenegro,Organic,4967.2
+Kotor,Montenegro,E-waste,22.3
+Podgorica,Montenegro,Plastic,12510.4
+Podgorica,Montenegro,Paper,16956.0
+Podgorica,Montenegro,Glass,4697.9
+Podgorica,Montenegro,Metal,561.7
+Podgorica,Montenegro,Organic,31350.2
+Podgorica,Montenegro,E-waste,31.2
+Maputo,Mozambique,Plastic,40150.0
+Maputo,Mozambique,Paper,48180.0
+Maputo,Mozambique,Organic,273020.0
+Mandalay,Myanmar,Plastic,76745.1
+Mandalay,Myanmar,Paper,32890.8
+Mandalay,Myanmar,Glass,10963.6
+Mandalay,Myanmar,Metal,5481.8
+Mandalay,Myanmar,Organic,350834.9
+Yangon,Myanmar,Plastic,230029.8
+Yangon,Myanmar,Paper,103922.1
+Yangon,Myanmar,Glass,69242.5
+Yangon,Myanmar,Metal,25104.8
+Yangon,Myanmar,Organic,517625.5
+Windhoek,Namibia,Plastic,9297.2
+Windhoek,Namibia,Paper,12678.0
+Windhoek,Namibia,Glass,11832.8
+Windhoek,Namibia,Metal,3380.8
+Windhoek,Namibia,Organic,12678.0
+Kathmandu,Nepal,Plastic,34938.5
+Kathmandu,Nepal,Paper,31086.1
+Kathmandu,Nepal,Glass,14303.4
+Kathmandu,Nepal,Metal,6560.5
+Kathmandu,Nepal,Organic,270315.9
+Amsterdam,Netherlands,Plastic,32197.2
+Amsterdam,Netherlands,Paper,52152.2
+Amsterdam,Netherlands,Glass,29114.9
+Amsterdam,Netherlands,Metal,8294.0
+Amsterdam,Netherlands,Organic,88387.5
+Amsterdam,Netherlands,E-waste,1454.2
+Eindhoven,Netherlands,Plastic,14686.7
+Eindhoven,Netherlands,Paper,8392.4
+Eindhoven,Netherlands,Glass,3147.2
+Eindhoven,Netherlands,Metal,2098.1
+Eindhoven,Netherlands,Organic,40913.0
+Eindhoven,Netherlands,E-waste,1049.0
+Auckland,New Zealand,Plastic,39747.7
+Auckland,New Zealand,Paper,79566.7
+Auckland,New Zealand,Glass,51801.2
+Auckland,New Zealand,Metal,16656.9
+Auckland,New Zealand,Organic,170353.2
+Wellington,New Zealand,Plastic,30071.4
+Wellington,New Zealand,Paper,31615.9
+Wellington,New Zealand,Glass,18191.6
+Wellington,New Zealand,Metal,7916.7
+Wellington,New Zealand,Organic,79251.4
+Niamey,Niger,Plastic,12742.0
+Niamey,Niger,Paper,7058.6
+Niamey,Niger,Glass,4821.7
+Niamey,Niger,Metal,7489.4
+Niamey,Niger,Organic,19187.5
+Ibadan,Nigeria,Plastic,25400.0
+Ibadan,Nigeria,Paper,41910.0
+Ibadan,Nigeria,Glass,3810.0
+Ibadan,Nigeria,Metal,15875.0
+Ibadan,Nigeria,Organic,482600.0
+Kano,Nigeria,Plastic,673629.2
+Kano,Nigeria,Paper,487039.8
+Kano,Nigeria,Glass,95381.1
+Kano,Nigeria,Metal,92996.6
+Kano,Nigeria,Organic,1123708.8
+Lagos,Nigeria,Plastic,1284139.4
+Lagos,Nigeria,Paper,289967.0
+Lagos,Nigeria,Glass,124271.5
+Lagos,Nigeria,Metal,82847.7
+Lagos,Nigeria,Organic,1408410.9
+Kratovo,North Macedonia,Plastic,69.8
+Kratovo,North Macedonia,Paper,47.1
+Kratovo,North Macedonia,Glass,27.3
+Kratovo,North Macedonia,Metal,1.5
+Kratovo,North Macedonia,Organic,115.4
+Saipan,Northern Mariana Islands,Plastic,5668.2
+Saipan,Northern Mariana Islands,Paper,9243.0
+Saipan,Northern Mariana Islands,Glass,1545.9
+Saipan,Northern Mariana Islands,Metal,1900.1
+Saipan,Northern Mariana Islands,Organic,5024.1
+Bergen,Norway,Plastic,12160.0
+Bergen,Norway,Paper,27360.0
+Bergen,Norway,Glass,6080.0
+Bergen,Norway,Metal,7600.0
+Bergen,Norway,Organic,30400.0
+Bergen,Norway,E-waste,7600.0
+Oslo,Norway,Plastic,20832.0
+Oslo,Norway,Paper,17496.0
+Oslo,Norway,Glass,11352.0
+Oslo,Norway,Metal,384.0
+Oslo,Norway,Organic,67368.0
+Oslo,Norway,E-waste,1488.0
+Muscat,Oman,Plastic,279857.4
+Muscat,Oman,Paper,25441.6
+Muscat,Oman,Glass,25441.6
+Muscat,Oman,Metal,16961.1
+Muscat,Oman,Organic,161130.0
+Karachi,Pakistan,Plastic,408800.0
+Karachi,Pakistan,Paper,408800.0
+Karachi,Pakistan,Glass,286160.0
+Karachi,Pakistan,Metal,56210.0
+Karachi,Pakistan,Organic,1333710.0
+Lahore,Pakistan,Plastic,268918.7
+Lahore,Pakistan,Paper,63764.2
+Lahore,Pakistan,Glass,19658.5
+Lahore,Pakistan,Metal,2268.3
+Lahore,Pakistan,Organic,1545211.3
+Lahore,Pakistan,E-waste,2016.3
+Koror,Palau,Plastic,109.5
+Koror,Palau,Paper,82.1
+Koror,Palau,Glass,82.1
+Koror,Palau,Metal,68.5
+Koror,Palau,Organic,602.4
+Panama City,Panama,Plastic,99339.0
+Panama City,Panama,Paper,78425.5
+Panama City,Panama,Glass,10456.7
+Panama City,Panama,Metal,20913.5
+Panama City,Panama,Organic,203906.3
+Panama City,Panama,E-waste,5228.4
+San Miguelito,Panama,Plastic,19371.8
+San Miguelito,Panama,Paper,28276.7
+San Miguelito,Panama,Glass,4721.8
+San Miguelito,Panama,Metal,8025.2
+San Miguelito,Panama,Organic,53842.4
+Port Moresby,Papua New Guinea,Plastic,12848.0
+Port Moresby,Papua New Guinea,Paper,25696.0
+Port Moresby,Papua New Guinea,Glass,7008.0
+Port Moresby,Papua New Guinea,Metal,16352.0
+Port Moresby,Papua New Guinea,Organic,40880.0
+Asuncion,Paraguay,Plastic,28188.0
+Asuncion,Paraguay,Paper,16861.6
+Asuncion,Paraguay,Glass,6605.1
+Asuncion,Paraguay,Metal,1883.9
+Asuncion,Paraguay,Organic,84494.3
+Asuncion,Paraguay,E-waste,3674.7
+Ciudad Del Este,Paraguay,Plastic,15366.0
+Ciudad Del Este,Paraguay,Paper,17156.3
+Ciudad Del Este,Paraguay,Glass,2685.3
+Ciudad Del Este,Paraguay,Metal,2387.0
+Ciudad Del Este,Paraguay,Organic,85184.6
+San Lorenzo,Paraguay,Plastic,13356.8
+San Lorenzo,Paraguay,Paper,6678.4
+San Lorenzo,Paraguay,Glass,4452.3
+San Lorenzo,Paraguay,Metal,2226.1
+San Lorenzo,Paraguay,Organic,22261.4
+Lima,Peru,Plastic,24578.9
+Lima,Peru,Paper,21175.3
+Lima,Peru,Glass,3723.4
+Lima,Peru,Metal,4294.5
+Lima,Peru,Organic,131529.2
+Cebu,Philippines,Plastic,17781.8
+Cebu,Philippines,Paper,4741.8
+Cebu,Philippines,Glass,1185.5
+Cebu,Philippines,Metal,1185.5
+Cebu,Philippines,Organic,79425.4
+Manila,Philippines,Plastic,788390.0
+Manila,Philippines,Organic,1900575.2
+Guimarães,Portugal,Plastic,7767.9
+Guimarães,Portugal,Paper,6980.4
+Guimarães,Portugal,Glass,3263.4
+Guimarães,Portugal,Metal,1260.0
+Guimarães,Portugal,Organic,23574.6
+Lisbon,Portugal,Plastic,35960.0
+Lisbon,Portugal,Paper,36890.0
+Lisbon,Portugal,Glass,10230.0
+Lisbon,Portugal,Metal,6820.0
+Lisbon,Portugal,Organic,154070.0
+Bucharest,Romania,Plastic,159310.9
+Bucharest,Romania,Paper,169931.7
+Bucharest,Romania,Glass,55227.8
+Bucharest,Romania,Metal,14869.0
+Bucharest,Romania,Organic,407836.0
+Cluj-Napoca,Romania,Plastic,28555.0
+Cluj-Napoca,Romania,Paper,14277.5
+Cluj-Napoca,Romania,Glass,4759.2
+Cluj-Napoca,Romania,Metal,4759.2
+Cluj-Napoca,Romania,Organic,159432.0
+Kemerovo,Russian Federation,Plastic,21697.4
+Kemerovo,Russian Federation,Paper,48401.9
+Kemerovo,Russian Federation,Glass,3338.1
+Kemerovo,Russian Federation,Metal,3338.1
+Kemerovo,Russian Federation,Organic,75106.4
+Moscow,Russian Federation,Plastic,1282738.0
+Moscow,Russian Federation,Paper,1924107.0
+Moscow,Russian Federation,Glass,902667.5
+Moscow,Russian Federation,Metal,158362.7
+Moscow,Russian Federation,Organic,1955779.6
+St.petersburg,Russian Federation,Plastic,421412.0
+St.petersburg,Russian Federation,Paper,356816.0
+St.petersburg,Russian Federation,Glass,341436.0
+St.petersburg,Russian Federation,Metal,46140.0
+St.petersburg,Russian Federation,Organic,956636.0
+Kigali,Rwanda,Plastic,12005.5
+Kigali,Rwanda,Paper,21415.3
+Kigali,Rwanda,Glass,3569.2
+Kigali,Rwanda,Metal,5191.6
+Kigali,Rwanda,Organic,244328.7
+Upolu (Apia),Samoa,Plastic,3814.2
+Upolu (Apia),Samoa,Paper,3509.1
+Upolu (Apia),Samoa,Glass,457.7
+Upolu (Apia),Samoa,Metal,1678.3
+Upolu (Apia),Samoa,Organic,3661.7
+Jeddah,Saudi Arabia,Plastic,91250.0
+Jeddah,Saudi Arabia,Paper,293825.0
+Jeddah,Saudi Arabia,Glass,76650.0
+Jeddah,Saudi Arabia,Metal,52925.0
+Jeddah,Saudi Arabia,Organic,1011050.0
+Riyadh,Saudi Arabia,Plastic,455000.0
+Riyadh,Saudi Arabia,Paper,406000.0
+Riyadh,Saudi Arabia,Glass,105000.0
+Riyadh,Saudi Arabia,Metal,45500.0
+Riyadh,Saudi Arabia,Organic,2002000.0
+Riyadh,Saudi Arabia,E-waste,14000.0
+Dakar,Senegal,Plastic,96062.9
+Dakar,Senegal,Paper,57637.8
+Dakar,Senegal,Glass,19212.6
+Dakar,Senegal,Metal,9606.3
+Dakar,Senegal,Organic,345826.6
+Belgrade,Serbia,Plastic,64181.3
+Belgrade,Serbia,Paper,100379.6
+Belgrade,Serbia,Glass,30614.5
+Belgrade,Serbia,Metal,8151.0
+Belgrade,Serbia,Organic,209872.9
+Novi Sad,Serbia,Plastic,27660.4
+Novi Sad,Serbia,Paper,24922.6
+Novi Sad,Serbia,Glass,11820.3
+Novi Sad,Serbia,Metal,2998.5
+Novi Sad,Serbia,Organic,81742.6
+Freetown,Sierra Leone,Plastic,40380.0
+Freetown,Sierra Leone,Glass,9318.4
+Freetown,Sierra Leone,Metal,6212.3
+Freetown,Sierra Leone,Organic,242279.7
+Honiara,Solomon Islands,Plastic,1835.3
+Honiara,Solomon Islands,Paper,682.7
+Honiara,Solomon Islands,Glass,727.4
+Honiara,Solomon Islands,Metal,1175.1
+Honiara,Solomon Islands,Organic,5282.2
+Cape Town,South Africa,Plastic,176415.4
+Cape Town,South Africa,Paper,162845.0
+Cape Town,South Africa,Glass,46879.6
+Cape Town,South Africa,Metal,24673.5
+Cape Town,South Africa,Organic,251669.5
+Cape Town,South Africa,E-waste,3701.0
+Johannesburg,South Africa,Plastic,273275.9
+Johannesburg,South Africa,Paper,172595.3
+Johannesburg,South Africa,Glass,129446.5
+Johannesburg,South Africa,Metal,71914.7
+Johannesburg,South Africa,Organic,489020.0
+Juba,South Sudan,Plastic,30660.0
+Juba,South Sudan,Paper,18980.0
+Juba,South Sudan,Glass,5840.0
+Juba,South Sudan,Metal,7300.0
+Juba,South Sudan,Organic,32704.0
+Juba,South Sudan,E-waste,700.8
+Madrid,Spain,Plastic,60940.5
+Madrid,Spain,Paper,193782.8
+Madrid,Spain,Glass,75294.7
+Madrid,Spain,Metal,6655.2
+Madrid,Spain,Organic,245588.8
+Madrid,Spain,E-waste,14354.3
+Pamplona,Spain,Plastic,13496.9
+Pamplona,Spain,Paper,21624.1
+Pamplona,Spain,Glass,14222.5
+Pamplona,Spain,Metal,3773.3
+Pamplona,Spain,Organic,50214.3
+Colombo,Sri Lanka,Plastic,47450.0
+Colombo,Sri Lanka,Paper,43800.0
+Colombo,Sri Lanka,Glass,14600.0
+Colombo,Sri Lanka,Metal,18250.0
+Colombo,Sri Lanka,Organic,175200.0
+Khujand,Tajikistan,Plastic,5197.4
+Khujand,Tajikistan,Paper,12993.5
+Khujand,Tajikistan,Metal,2598.7
+Khujand,Tajikistan,Organic,2338.8
+Dar Es Salaam,Tanzania,Plastic,349471.3
+Dar Es Salaam,Tanzania,Paper,174735.6
+Dar Es Salaam,Tanzania,Glass,43345.3
+Dar Es Salaam,Tanzania,Metal,117845.0
+Dar Es Salaam,Tanzania,Organic,852005.6
+Bangkok,Thailand,Plastic,691920.0
+Bangkok,Thailand,Paper,562185.0
+Bangkok,Thailand,Glass,308295.0
+Bangkok,Thailand,Metal,164610.0
+Bangkok,Thailand,Organic,1984620.0
+Dili,Timor-Leste,Plastic,12483.0
+Dili,Timor-Leste,Paper,15257.0
+Dili,Timor-Leste,Glass,1387.0
+Dili,Timor-Leste,Metal,693.5
+Dili,Timor-Leste,Organic,8322.0
+Lome,Togo,Plastic,30534.0
+Lome,Togo,Paper,23264.0
+Lome,Togo,Glass,4362.0
+Lome,Togo,Metal,4362.0
+Lome,Togo,Organic,39258.0
+Vava'u,Tonga,Plastic,493.1
+Vava'u,Tonga,Paper,380.7
+Vava'u,Tonga,Glass,143.1
+Vava'u,Tonga,Metal,311.7
+Vava'u,Tonga,Organic,889.1
+Sousse,Tunisia,Plastic,16366.6
+Sousse,Tunisia,Paper,7537.3
+Sousse,Tunisia,Glass,1615.1
+Sousse,Tunisia,Metal,3230.2
+Sousse,Tunisia,Organic,61374.7
+Istanbul,Türkiye,Plastic,786324.1
+Istanbul,Türkiye,Paper,458689.1
+Istanbul,Türkiye,Glass,327635.1
+Istanbul,Türkiye,Metal,65527.0
+Istanbul,Türkiye,Organic,3145296.5
+Sakarya,Türkiye,Plastic,18684.2
+Sakarya,Türkiye,Paper,10203.2
+Sakarya,Türkiye,Glass,5160.4
+Sakarya,Türkiye,Metal,1645.7
+Sakarya,Türkiye,Organic,55276.9
+Ashgabat,Turkmenistan,Plastic,4920.0
+Ashgabat,Turkmenistan,Paper,11480.0
+Ashgabat,Turkmenistan,Glass,6560.0
+Ashgabat,Turkmenistan,Metal,4920.0
+Ashgabat,Turkmenistan,Organic,31160.0
+Funafuti,Tuvalu,Plastic,152.5
+Funafuti,Tuvalu,Paper,109.3
+Funafuti,Tuvalu,Glass,73.0
+Funafuti,Tuvalu,Metal,138.2
+Funafuti,Tuvalu,Organic,312.7
+Funafuti,Tuvalu,E-waste,19.6
+Kampala,Uganda,Plastic,48108.2
+Kampala,Uganda,Paper,16036.1
+Kampala,Uganda,Organic,344775.4
+Kiev,Ukraine,Plastic,275406.5
+Kiev,Ukraine,Paper,172929.7
+Kiev,Ukraine,Glass,121691.2
+Kiev,Ukraine,Metal,17933.4
+Kiev,Ukraine,Organic,563622.6
+Pavlograd,Ukraine,Plastic,6771.0
+Pavlograd,Ukraine,Paper,6179.9
+Pavlograd,Ukraine,Glass,5642.5
+Pavlograd,Ukraine,Metal,322.4
+Pavlograd,Ukraine,Organic,11070.1
+Abu Dhabi,United Arab Emirates,Plastic,219598.9
+Abu Dhabi,United Arab Emirates,Paper,109799.4
+Abu Dhabi,United Arab Emirates,Glass,164699.2
+Abu Dhabi,United Arab Emirates,Metal,146399.3
+Abu Dhabi,United Arab Emirates,Organic,896695.5
+Dubai,United Arab Emirates,Plastic,802943.0
+Dubai,United Arab Emirates,Paper,875937.8
+Dubai,United Arab Emirates,Glass,145989.6
+Dubai,United Arab Emirates,Metal,72994.8
+Dubai,United Arab Emirates,Organic,1313906.8
+Bristol,United Kingdom,Plastic,23073.8
+Bristol,United Kingdom,Paper,36275.4
+Bristol,United Kingdom,Glass,17982.8
+Bristol,United Kingdom,Metal,6097.5
+Bristol,United Kingdom,Organic,60762.3
+Bristol,United Kingdom,E-waste,1200.1
+Seattle,United States,Plastic,126812.6
+Seattle,United States,Paper,149593.3
+Seattle,United States,Glass,34171.1
+Seattle,United States,Metal,32652.4
+Seattle,United States,Organic,157186.9
+Seattle,United States,E-waste,6074.9
+Washington DC,United States,Plastic,79357.9
+Washington DC,United States,Paper,195875.5
+Washington DC,United States,Glass,19524.6
+Washington DC,United States,Metal,29916.7
+Washington DC,United States,Organic,86600.9
+Montevideo,Uruguay,Plastic,88590.1
+Montevideo,Uruguay,Paper,106341.7
+Montevideo,Uruguay,Glass,31986.2
+Montevideo,Uruguay,Metal,11499.4
+Montevideo,Uruguay,Organic,228592.7
+Tashkent,Uzbekistan,Plastic,81870.8
+Tashkent,Uzbekistan,Paper,52099.6
+Tashkent,Uzbekistan,Glass,22328.4
+Tashkent,Uzbekistan,Metal,7442.8
+Tashkent,Uzbekistan,Organic,439125.2
+Port Vila,Vanuatu,Plastic,5201.2
+Port Vila,Vanuatu,Paper,1368.8
+Port Vila,Vanuatu,Glass,547.5
+Port Vila,Vanuatu,Metal,2190.0
+Port Vila,Vanuatu,Organic,9855.0
+Caracas,Venezuela  RB,Organic,893970.0
+Hanoi,Viet Nam,Plastic,76650.0
+Hanoi,Viet Nam,Paper,68985.0
+Hanoi,Viet Nam,Glass,12775.0
+Hanoi,Viet Nam,Metal,22995.0
+Hanoi,Viet Nam,Organic,1326045.0
+Ho Chi Minh City,Viet Nam,Plastic,351898.3
+Ho Chi Minh City,Viet Nam,Paper,206619.2
+Ho Chi Minh City,Viet Nam,Glass,83939.1
+Ho Chi Minh City,Viet Nam,Metal,177563.4
+Ho Chi Minh City,Viet Nam,Organic,1911227.6
+Gaza city,West Bank and Gaza,Plastic,22095.3
+Gaza city,West Bank and Gaza,Paper,12080.9
+Gaza city,West Bank and Gaza,Glass,3115.6
+Gaza city,West Bank and Gaza,Metal,3608.4
+Gaza city,West Bank and Gaza,Organic,89970.7
+Sana'a,Yemen  Rep.,Plastic,24090.0
+Sana'a,Yemen  Rep.,Paper,24090.0
+Sana'a,Yemen  Rep.,Glass,24090.0
+Sana'a,Yemen  Rep.,Metal,20075.0
+Sana'a,Yemen  Rep.,Organic,256960.0
+Lusaka,Zambia,Plastic,38325.0
+Lusaka,Zambia,Paper,16425.0
+Lusaka,Zambia,Glass,10950.0
+Lusaka,Zambia,Metal,5475.0
+Lusaka,Zambia,Organic,213525.0
+Ndola,Zambia,Plastic,7051.8
+Ndola,Zambia,Paper,7051.8
+Ndola,Zambia,Organic,37273.8
+Harare,Zimbabwe,Plastic,39883.5
+Harare,Zimbabwe,Paper,64437.1
+Harare,Zimbabwe,Glass,8789.2
+Harare,Zimbabwe,Metal,9095.8
+Harare,Zimbabwe,Organic,80048.2
+Harare,Zimbabwe,E-waste,10501.0
+Guayaquil,Ecuador,Plastic,414683.6
+Guayaquil,Ecuador,Paper,230065.4
+Guayaquil,Ecuador,Glass,41556.8
+Guayaquil,Ecuador,Metal,15031.2
+Guayaquil,Ecuador,Organic,914426.1
+Arequipa,Peru,Plastic,4383.0
+Arequipa,Peru,Paper,3446.0
+Arequipa,Peru,Glass,1143.2
+Arequipa,Peru,Metal,656.8
+Arequipa,Peru,Organic,11596.4
+Pokhara,Nepal,Plastic,12621.7
+Pokhara,Nepal,Paper,3985.8
+Pokhara,Nepal,Glass,2657.2
+Pokhara,Nepal,Metal,1328.6
+Pokhara,Nepal,Organic,43179.5
+Santa Ana,El Salvador,Plastic,16830.8
+Santa Ana,El Salvador,Paper,4731.8
+Santa Ana,El Salvador,Glass,5810.3
+Santa Ana,El Salvador,Metal,939.4
+Santa Ana,El Salvador,Organic,43899.3

@@ -1,0 +1,993 @@
+1,Kabul,Afghanistan,0,122406.40
+2,Kabul,Afghanistan,1,53961.60
+3,Kabul,Afghanistan,2,29784.00
+4,Kabul,Afghanistan,3,5139.20
+5,Kabul,Afghanistan,4,609345.60
+6,Algiers,Algeria,0,219439.90
+7,Algiers,Algeria,1,126750.30
+8,Algiers,Algeria,2,15079.60
+9,Algiers,Algeria,3,36920.40
+10,Algiers,Algeria,4,707199.50
+11,Pago Pago,American Samoa,0,4345.00
+12,Pago Pago,American Samoa,1,8961.50
+13,Pago Pago,American Samoa,2,1154.10
+14,Pago Pago,American Samoa,3,2681.70
+15,Pago Pago,American Samoa,4,6653.20
+16,Luanda,Angola,0,375500.00
+17,Luanda,Angola,1,168250.00
+18,Luanda,Angola,2,26750.00
+19,Luanda,Angola,3,24250.00
+20,Luanda,Angola,4,757250.00
+21,Luanda,Angola,5,16000.00
+22,Córdoba,Argentina,0,77154.20
+23,Córdoba,Argentina,1,64529.00
+24,Córdoba,Argentina,2,30160.30
+25,Córdoba,Argentina,3,7014.00
+26,Córdoba,Argentina,4,231462.70
+27,Córdoba,Argentina,5,701.40
+28,Rosario,Argentina,0,33535.80
+29,Rosario,Argentina,1,38695.20
+30,Rosario,Argentina,2,14044.90
+31,Rosario,Argentina,4,167392.50
+32,Vanadzor,Armenia,0,2685.00
+33,Vanadzor,Armenia,1,1180.90
+34,Vanadzor,Armenia,2,817.60
+35,Vanadzor,Armenia,3,365.50
+36,Vanadzor,Armenia,4,9764.20
+37,Vanadzor,Armenia,5,54.90
+38,Yerevan,Armenia,0,61564.80
+39,Yerevan,Armenia,1,23881.80
+40,Yerevan,Armenia,2,20542.80
+41,Yerevan,Armenia,3,6646.20
+42,Yerevan,Armenia,4,135086.40
+43,Yerevan,Armenia,5,922.20
+44,Canberra,Australia,0,37033.00
+45,Canberra,Australia,1,44660.00
+46,Canberra,Australia,2,34046.00
+47,Canberra,Australia,3,6003.00
+48,Canberra,Australia,4,76241.00
+49,Canberra,Australia,5,2726.00
+50,Melbourne,Australia,0,5451.70
+51,Melbourne,Australia,1,10286.10
+52,Melbourne,Australia,2,3600.10
+53,Melbourne,Australia,3,308.60
+54,Melbourne,Australia,4,15429.20
+55,Perth,Australia,0,90896.20
+56,Perth,Australia,1,168490.50
+57,Perth,Australia,2,75377.30
+58,Perth,Australia,3,38797.20
+59,Perth,Australia,4,509905.40
+60,Perth,Australia,5,21061.30
+61,Vienna,Austria,0,80998.70
+62,Vienna,Austria,1,326385.30
+63,Vienna,Austria,2,87575.30
+64,Vienna,Austria,3,28450.10
+65,Vienna,Austria,4,363193.80
+66,Dhaka,Bangladesh,0,339812.10
+67,Dhaka,Bangladesh,1,113727.40
+68,Dhaka,Bangladesh,2,24663.80
+69,Dhaka,Bangladesh,4,2221110.40
+70,Minsk,Belarus,0,65417.00
+71,Minsk,Belarus,1,56496.50
+72,Minsk,Belarus,2,38655.50
+73,Minsk,Belarus,3,4460.20
+74,Minsk,Belarus,4,237880.00
+75,Belize City,Belize,0,3279.70
+76,Belize City,Belize,1,1157.60
+77,Belize City,Belize,2,1157.60
+78,Belize City,Belize,3,578.80
+79,Belize City,Belize,4,8224.40
+80,San Pedro,Belize,0,1042.40
+81,San Pedro,Belize,1,720.50
+82,San Pedro,Belize,2,551.90
+83,San Pedro,Belize,3,61.30
+84,San Pedro,Belize,4,3101.30
+85,San Pedro,Belize,5,69.00
+86,Thimphu,Bhutan,0,2910.90
+87,Thimphu,Bhutan,1,3190.30
+88,Thimphu,Bhutan,2,1210.90
+89,Thimphu,Bhutan,3,69.90
+90,Thimphu,Bhutan,4,13133.90
+91,La Paz,Bolivia,0,19672.30
+92,La Paz,Bolivia,1,13468.70
+93,La Paz,Bolivia,2,4859.10
+94,La Paz,Bolivia,3,2523.90
+95,La Paz,Bolivia,4,149759.60
+96,La Paz,Bolivia,5,919.90
+97,Banja Luka,Bosnia and Herzegovina,0,6852.80
+98,Banja Luka,Bosnia and Herzegovina,1,15392.10
+99,Banja Luka,Bosnia and Herzegovina,2,2321.90
+100,Banja Luka,Bosnia and Herzegovina,3,4525.00
+101,Banja Luka,Bosnia and Herzegovina,4,18491.90
+102,Sarajevo,Bosnia and Herzegovina,0,28373.40
+103,Sarajevo,Bosnia and Herzegovina,1,34453.40
+104,Sarajevo,Bosnia and Herzegovina,2,5066.70
+105,Sarajevo,Bosnia and Herzegovina,4,30400.00
+106,Sarajevo,Bosnia and Herzegovina,5,3648.00
+107,Gaborone,Botswana,0,8048.20
+108,Gaborone,Botswana,1,16096.50
+109,Gaborone,Botswana,2,2682.80
+110,Gaborone,Botswana,3,3219.30
+111,Gaborone,Botswana,4,13413.80
+112,Distrito Federal  Brasilia,Brazil,0,56588.50
+113,Distrito Federal  Brasilia,Brazil,1,56588.50
+114,Distrito Federal  Brasilia,Brazil,2,14603.50
+115,Distrito Federal  Brasilia,Brazil,3,3650.90
+116,Distrito Federal  Brasilia,Brazil,4,146034.90
+117,Distrito Federal  Brasilia,Brazil,5,4892.20
+118,Rio De Janeiro,Brazil,0,482552.40
+119,Rio De Janeiro,Brazil,1,488819.30
+120,Rio De Janeiro,Brazil,2,134738.70
+121,Rio De Janeiro,Brazil,3,40734.90
+122,Rio De Janeiro,Brazil,4,1410055.70
+123,Sao Paulo,Brazil,0,411917.00
+124,Sao Paulo,Brazil,1,659067.20
+125,Sao Paulo,Brazil,2,41191.70
+126,Sao Paulo,Brazil,4,1936010.00
+127,Burgas,Bulgaria,0,11705.80
+128,Burgas,Bulgaria,1,9053.40
+129,Burgas,Bulgaria,2,2829.20
+130,Burgas,Bulgaria,3,2362.40
+131,Burgas,Bulgaria,4,6768.80
+132,Sofia,Bulgaria,0,82851.50
+133,Sofia,Bulgaria,1,146371.00
+134,Sofia,Bulgaria,2,31383.20
+135,Sofia,Bulgaria,3,69042.90
+136,Sofia,Bulgaria,4,56489.70
+137,Ouagadougou,Burkina Faso,0,151557.10
+138,Ouagadougou,Burkina Faso,1,94781.40
+139,Ouagadougou,Burkina Faso,2,37617.80
+140,Ouagadougou,Burkina Faso,3,21484.80
+141,Ouagadougou,Burkina Faso,4,249673.70
+142,Bujumbura,Burundi,0,20440.00
+143,Bujumbura,Burundi,2,10220.00
+144,Bujumbura,Burundi,4,173740.00
+145,Phnom Penh,Cambodia,0,218042.50
+146,Phnom Penh,Cambodia,1,67486.90
+147,Phnom Penh,Cambodia,2,14653.10
+148,Phnom Penh,Cambodia,3,10835.00
+149,Phnom Penh,Cambodia,4,507493.10
+150,Phnom Penh,Cambodia,5,722.30
+151,Yaounde,Cameroon,0,22670.60
+152,Yaounde,Cameroon,1,9068.30
+153,Yaounde,Cameroon,2,11011.40
+154,Yaounde,Cameroon,3,4534.10
+155,Yaounde,Cameroon,4,216849.50
+156,Ottawa,Canada,0,47957.70
+157,Ottawa,Canada,1,322014.00
+158,Ottawa,Canada,2,29015.70
+159,Ottawa,Canada,3,53037.60
+160,Ottawa,Canada,4,156960.30
+161,Toronto,Canada,0,71230.00
+162,Toronto,Canada,1,156706.00
+163,Toronto,Canada,2,42738.00
+164,Toronto,Canada,3,21369.00
+165,Toronto,Canada,4,327658.00
+166,Vancouver,Canada,0,323660.00
+167,Vancouver,Canada,1,264583.50
+168,Vancouver,Canada,2,44127.30
+169,Vancouver,Canada,3,92397.10
+170,Vancouver,Canada,4,682261.60
+171,Vancouver,Canada,5,73305.30
+172,Santiago De Chile,Chile,0,26207.40
+173,Santiago De Chile,Chile,1,24284.30
+174,Santiago De Chile,Chile,2,22732.40
+175,Santiago De Chile,Chile,3,10250.00
+176,Santiago De Chile,Chile,4,110608.30
+177,Beijing,China,0,1398993.40
+178,Beijing,China,1,1156076.60
+179,Beijing,China,2,274762.60
+180,Beijing,China,3,65172.80
+181,Beijing,China,4,3948879.20
+182,Shanghai,China,0,1563015.60
+183,Shanghai,China,1,1057438.80
+184,Shanghai,China,2,317765.70
+185,Shanghai,China,3,96130.80
+186,Shanghai,China,4,5376204.00
+187,Bogotá,Colombia,0,258791.60
+188,Bogotá,Colombia,1,296143.00
+189,Bogotá,Colombia,2,104050.20
+190,Bogotá,Colombia,3,2294441.30
+191,Bogotá,Colombia,4,1494054.80
+192,Bogotá,Colombia,5,2668.00
+193,Cali,Colombia,0,57650.20
+194,Cali,Colombia,1,26347.90
+195,Cali,Colombia,2,13061.40
+196,Cali,Colombia,3,4672.80
+197,Cali,Colombia,4,294162.30
+198,Medellin,Colombia,0,73908.50
+199,Medellin,Colombia,1,50854.50
+200,Medellin,Colombia,2,37971.40
+201,Medellin,Colombia,3,8814.80
+202,Medellin,Colombia,4,364118.20
+203,Medellin,Colombia,5,4746.40
+204,Moroni,Comoros,0,2023.60
+205,Moroni,Comoros,1,505.90
+206,Moroni,Comoros,2,337.30
+207,Moroni,Comoros,3,505.90
+208,Moroni,Comoros,4,10623.70
+209,Kinshasa,Congo  Dem. Rep.,0,427050.00
+210,Kinshasa,Congo  Dem. Rep.,2,56940.00
+211,Kinshasa,Congo  Dem. Rep.,3,199290.00
+212,Kinshasa,Congo  Dem. Rep.,4,1850550.00
+213,Brazzaville,Congo  Rep.,0,37248.20
+214,Brazzaville,Congo  Rep.,1,26073.70
+215,Brazzaville,Congo  Rep.,2,22348.90
+216,Brazzaville,Congo  Rep.,3,11174.50
+217,Brazzaville,Congo  Rep.,4,119194.20
+218,Alajuela,Costa Rica,0,13528.00
+219,Alajuela,Costa Rica,1,7808.50
+220,Alajuela,Costa Rica,3,1094.20
+221,Alajuela,Costa Rica,4,50829.60
+222,Alajuela,Costa Rica,5,2387.30
+223,San José,Costa Rica,0,25202.00
+224,San José,Costa Rica,1,29359.60
+225,San José,Costa Rica,2,4129.10
+226,San José,Costa Rica,3,3004.30
+227,San José,Costa Rica,4,69469.30
+228,Abidjan,Côte d’Ivoire,0,212435.30
+229,Abidjan,Côte d’Ivoire,1,194247.30
+230,Abidjan,Côte d’Ivoire,2,16369.20
+231,Abidjan,Côte d’Ivoire,3,14004.70
+232,Abidjan,Côte d’Ivoire,4,823914.10
+233,Havana,Cuba,0,43618.20
+234,Havana,Cuba,1,50721.00
+235,Havana,Cuba,2,60009.20
+236,Havana,Cuba,3,6465.30
+237,Havana,Cuba,4,329040.00
+238,Karlovy Vary,Czech Republic,0,1738.90
+239,Karlovy Vary,Czech Republic,1,2757.20
+240,Karlovy Vary,Czech Republic,2,1770.20
+241,Karlovy Vary,Czech Republic,3,3963.40
+242,Karlovy Vary,Czech Republic,4,3822.40
+243,Copenhagen,Denmark,0,25000.00
+244,Copenhagen,Denmark,1,32500.00
+245,Copenhagen,Denmark,2,7500.00
+246,Copenhagen,Denmark,3,5000.00
+247,Copenhagen,Denmark,4,102500.00
+248,Djiibouti City,Djibouti,0,7533.60
+249,Djiibouti City,Djibouti,1,2511.20
+250,Djiibouti City,Djibouti,2,16322.80
+251,Djiibouti City,Djibouti,3,3766.80
+252,Djiibouti City,Djibouti,4,46457.20
+253,Santo Domingo,Dominican Republic,0,64970.00
+254,Santo Domingo,Dominican Republic,1,64240.00
+255,Santo Domingo,Dominican Republic,2,37230.00
+256,Santo Domingo,Dominican Republic,3,11315.00
+257,Santo Domingo,Dominican Republic,4,421210.00
+258,Quito,Ecuador,0,76289.50
+259,Quito,Ecuador,1,47009.60
+260,Quito,Ecuador,2,12947.90
+261,Quito,Ecuador,3,8754.50
+262,Quito,Ecuador,4,466491.60
+263,Quito,Ecuador,5,2648.40
+264,Cairo,Egypt  Arab Rep.,0,1042823.20
+265,Cairo,Egypt  Arab Rep.,1,198633.00
+266,Cairo,Egypt  Arab Rep.,2,24829.10
+267,Cairo,Egypt  Arab Rep.,3,14897.50
+268,Cairo,Egypt  Arab Rep.,4,3178128.00
+269,San Salvador,El Salvador,0,168029.90
+270,San Salvador,El Salvador,1,104466.00
+271,San Salvador,El Salvador,2,7124.10
+272,San Salvador,El Salvador,3,6018.60
+273,San Salvador,El Salvador,4,193394.10
+274,Tallinn,Estonia,0,35367.40
+275,Tallinn,Estonia,1,60194.80
+276,Tallinn,Estonia,2,21782.60
+277,Tallinn,Estonia,3,6558.20
+278,Tallinn,Estonia,4,64410.80
+279,Tallinn,Estonia,5,3349.40
+280,Addis Ababa,Ethiopia,0,41148.60
+281,Addis Ababa,Ethiopia,1,41940.00
+282,Addis Ababa,Ethiopia,2,16617.70
+283,Addis Ababa,Ethiopia,3,9495.80
+284,Addis Ababa,Ethiopia,4,512775.40
+285,Suva,Fiji,0,1439.80
+286,Suva,Fiji,1,2614.10
+287,Suva,Fiji,2,532.60
+288,Suva,Fiji,3,546.00
+289,Suva,Fiji,4,6111.80
+290,Helsinki,Finland,0,102620.00
+291,Helsinki,Finland,1,80630.00
+292,Helsinki,Finland,2,21990.00
+293,Helsinki,Finland,3,21990.00
+294,Helsinki,Finland,4,293200.00
+295,Helsinki,Finland,5,7330.00
+296,Oulu,Finland,0,23971.10
+297,Oulu,Finland,1,15573.60
+298,Oulu,Finland,2,1145.10
+299,Oulu,Finland,3,1450.50
+300,Oulu,Finland,4,20306.70
+301,Oulu,Finland,5,534.40
+302,Riihimaki,Finland,0,1365.40
+303,Riihimaki,Finland,1,1227.10
+304,Riihimaki,Finland,2,138.30
+305,Riihimaki,Finland,3,198.80
+306,Riihimaki,Finland,4,4104.90
+307,Riihimaki,Finland,5,34.60
+308,Angers-Loire Metropole,France,0,23380.00
+309,Angers-Loire Metropole,France,1,19483.30
+310,Angers-Loire Metropole,France,2,4906.90
+311,Angers-Loire Metropole,France,3,4618.30
+312,Angers-Loire Metropole,France,4,43007.70
+313,Paris,France,0,177664.40
+314,Paris,France,1,199482.80
+315,Paris,France,2,66494.30
+316,Paris,France,3,38442.00
+317,Paris,France,4,251431.50
+318,Tbilisi,Georgia,0,60561.30
+319,Tbilisi,Georgia,1,56812.70
+320,Tbilisi,Georgia,2,10454.50
+321,Tbilisi,Georgia,3,5206.40
+322,Tbilisi,Georgia,4,196387.00
+323,Tbilisi,Georgia,5,208.30
+324,Berlin,Germany,0,111592.20
+325,Berlin,Germany,1,143475.70
+326,Berlin,Germany,2,95650.40
+327,Berlin,Germany,3,31883.50
+328,Berlin,Germany,4,302893.10
+329,Berlin,Germany,5,14347.60
+330,Hamburg,Germany,0,92771.80
+331,Hamburg,Germany,1,107044.40
+332,Hamburg,Germany,2,82781.00
+333,Hamburg,Germany,3,35681.50
+334,Hamburg,Germany,4,473850.00
+335,Accra,Ghana,0,145350.00
+336,Accra,Ghana,1,78750.00
+337,Accra,Ghana,4,485190.00
+338,Kumasi,Ghana,0,109500.00
+339,Kumasi,Ghana,1,38325.00
+340,Kumasi,Ghana,2,5475.00
+341,Kumasi,Ghana,3,10950.00
+342,Kumasi,Ghana,4,219000.00
+343,Athens,Greece,0,43803.10
+344,Athens,Greece,1,65549.30
+345,Athens,Greece,2,13047.70
+346,Athens,Greece,3,8698.50
+347,Athens,Greece,4,127681.30
+348,Athens,Greece,5,6834.50
+349,Thessaloniki,Greece,0,18157.40
+350,Thessaloniki,Greece,1,28999.60
+351,Thessaloniki,Greece,2,5617.00
+352,Thessaloniki,Greece,3,5094.50
+353,Thessaloniki,Greece,4,57868.60
+354,Antigua Guatemala,Guatemala,0,1106.20
+355,Antigua Guatemala,Guatemala,1,921.80
+356,Antigua Guatemala,Guatemala,2,202.80
+357,Antigua Guatemala,Guatemala,3,258.10
+358,Antigua Guatemala,Guatemala,4,4544.50
+359,Jutiapa,Guatemala,0,2198.90
+360,Jutiapa,Guatemala,1,2329.20
+361,Jutiapa,Guatemala,2,635.20
+362,Jutiapa,Guatemala,4,7988.20
+363,Conakry,Guinea,0,124000.00
+364,Conakry,Guinea,1,49600.00
+365,Conakry,Guinea,2,24800.00
+366,Conakry,Guinea,3,31000.00
+367,Conakry,Guinea,4,272800.00
+368,San Pedro Sula,Honduras,0,43481.90
+369,San Pedro Sula,Honduras,1,35573.40
+370,San Pedro Sula,Honduras,2,26795.90
+371,San Pedro Sula,Honduras,3,29229.30
+372,San Pedro Sula,Honduras,4,60978.90
+373,Tegucigalpa,Honduras,0,54020.00
+374,Tegucigalpa,Honduras,1,75920.00
+375,Tegucigalpa,Honduras,2,4672.00
+376,Tegucigalpa,Honduras,3,2920.00
+377,Tegucigalpa,Honduras,4,136656.00
+378,Budapest,Hungary,0,72000.00
+379,Budapest,Hungary,1,60000.00
+380,Budapest,Hungary,2,30000.00
+381,Budapest,Hungary,3,12000.00
+382,Budapest,Hungary,4,180000.00
+383,Debrecen,Hungary,0,6923.70
+384,Debrecen,Hungary,1,11467.60
+385,Debrecen,Hungary,2,3423.90
+386,Debrecen,Hungary,3,3280.90
+387,Debrecen,Hungary,4,9564.40
+388,Ahmedabad,India,0,104755.00
+389,Ahmedabad,India,1,344195.00
+390,Ahmedabad,India,2,29930.00
+391,Ahmedabad,India,3,29930.00
+392,Ahmedabad,India,4,523775.00
+393,Bengaluru,India,0,240900.00
+394,Bengaluru,India,1,260975.00
+395,Bengaluru,India,2,60225.00
+396,Bengaluru,India,3,20075.00
+397,Bengaluru,India,4,1063975.00
+398,Bengaluru,India,5,40150.00
+399,Delhi,India,0,381692.30
+400,Delhi,India,1,336568.20
+401,Delhi,India,2,41812.30
+402,Delhi,India,3,20699.20
+403,Delhi,India,4,1963521.40
+404,Mumbai,India,0,73321.20
+405,Mumbai,India,1,74226.40
+406,Mumbai,India,4,1642938.00
+407,Pune,India,0,62060.00
+408,Pune,India,1,64862.20
+409,Pune,India,2,11126.30
+410,Pune,India,3,3708.80
+411,Pune,India,4,626204.40
+412,Pune,India,5,989.00
+413,Jakarta,Indonesia,0,721008.70
+414,Jakarta,Indonesia,1,541620.50
+415,Jakarta,Indonesia,2,46496.40
+416,Jakarta,Indonesia,3,33929.80
+417,Jakarta,Indonesia,4,1566740.90
+418,Tehran,Iran  Islamic Rep.,0,239277.20
+419,Tehran,Iran  Islamic Rep.,1,319036.30
+420,Tehran,Iran  Islamic Rep.,2,53172.70
+421,Tehran,Iran  Islamic Rep.,3,83082.40
+422,Tehran,Iran  Islamic Rep.,4,2366185.50
+423,Baghdad,Iraq,1,468575.90
+424,Baghdad,Iraq,4,1486516.70
+425,Rome,Italy,0,143312.20
+426,Rome,Italy,1,525478.10
+427,Rome,Italy,2,159235.80
+428,Rome,Italy,4,541401.70
+429,Tokyo,Japan,0,581643.70
+430,Tokyo,Japan,1,1339954.10
+431,Tokyo,Japan,2,93999.70
+432,Tokyo,Japan,3,61076.50
+433,Tokyo,Japan,4,517063.60
+434,Tokyo,Japan,5,18251.40
+435,Toyama,Japan,0,28115.50
+436,Toyama,Japan,1,49126.40
+437,Toyama,Japan,2,2455.70
+438,Toyama,Japan,3,3398.10
+439,Toyama,Japan,4,45164.60
+440,Yokohama,Japan,0,151835.10
+441,Yokohama,Japan,1,369870.20
+442,Yokohama,Japan,2,21710.00
+443,Yokohama,Japan,3,24856.00
+444,Yokohama,Japan,4,325113.70
+445,Atyrau,Kazakhstan,0,19008.70
+446,Atyrau,Kazakhstan,1,28286.80
+447,Atyrau,Kazakhstan,2,6449.40
+448,Atyrau,Kazakhstan,3,3847.00
+449,Atyrau,Kazakhstan,4,38017.40
+450,Eldoret,Kenya,0,21462.00
+451,Eldoret,Kenya,1,9636.00
+452,Eldoret,Kenya,2,12702.00
+453,Eldoret,Kenya,3,10512.00
+454,Eldoret,Kenya,4,55407.00
+455,Nairobi,Kenya,0,112602.50
+456,Nairobi,Kenya,1,112602.50
+457,Nairobi,Kenya,2,56301.20
+458,Nairobi,Kenya,3,11260.20
+459,Nairobi,Kenya,4,574272.80
+460,South Tarawa,Kiribati,0,362.10
+461,South Tarawa,Kiribati,1,682.60
+462,South Tarawa,Kiribati,2,68.60
+463,South Tarawa,Kiribati,3,352.10
+464,South Tarawa,Kiribati,4,3829.00
+465,South Tarawa,Kiribati,5,1.20
+466,Seoul,Korea  Rep.,0,957746.70
+467,Seoul,Korea  Rep.,1,553004.80
+468,Seoul,Korea  Rep.,2,93911.60
+469,Seoul,Korea  Rep.,3,79304.00
+470,Seoul,Korea  Rep.,4,955559.80
+471,Seoul,Korea  Rep.,5,20120.80
+472,Vientiane,Lao PDR,0,12559.70
+473,Vientiane,Lao PDR,1,5765.10
+474,Vientiane,Lao PDR,2,2264.90
+475,Vientiane,Lao PDR,3,19148.40
+476,Vientiane,Lao PDR,4,34796.50
+477,Monrovia,Liberia,0,17080.60
+478,Monrovia,Liberia,1,10869.50
+479,Monrovia,Liberia,2,1552.80
+480,Monrovia,Liberia,3,1552.80
+481,Monrovia,Liberia,4,69875.10
+482,Tripoli,Libya,0,98576.30
+483,Tripoli,Libya,1,81086.90
+484,Tripoli,Libya,2,18549.30
+485,Tripoli,Libya,3,35508.70
+486,Tripoli,Libya,4,192382.70
+487,Kaunas,Lithuania,0,49933.00
+488,Kaunas,Lithuania,1,16605.30
+489,Kaunas,Lithuania,2,9869.70
+490,Kaunas,Lithuania,3,3157.40
+491,Kaunas,Lithuania,4,72806.20
+492,Vilnius,Lithuania,0,37232.80
+493,Vilnius,Lithuania,1,23195.70
+494,Vilnius,Lithuania,2,19670.80
+495,Vilnius,Lithuania,3,5476.30
+496,Vilnius,Lithuania,4,105718.50
+497,Antananarivo,Madagascar,1,21900.00
+498,Antananarivo,Madagascar,2,4380.00
+499,Antananarivo,Madagascar,3,8760.00
+500,Antananarivo,Madagascar,4,245280.00
+501,Blantyre,Malawi,0,9526.50
+502,Blantyre,Malawi,1,14289.80
+503,Blantyre,Malawi,2,3175.50
+504,Blantyre,Malawi,3,1587.80
+505,Blantyre,Malawi,4,111142.50
+506,Kuala Lumpur,Malaysia,0,220000.00
+507,Kuala Lumpur,Malaysia,1,190000.00
+508,Kuala Lumpur,Malaysia,2,40000.00
+509,Kuala Lumpur,Malaysia,3,10000.00
+510,Kuala Lumpur,Malaysia,4,410000.00
+511,Male,Maldives,0,685.90
+512,Male,Maldives,1,7179.10
+513,Male,Maldives,2,45.70
+514,Male,Maldives,3,411.50
+515,Male,Maldives,4,55855.00
+516,Bamako,Mali,0,29669.60
+517,Bamako,Mali,1,11867.90
+518,Bamako,Mali,4,106810.70
+519,Majuro,Marshall Islands,0,162.20
+520,Majuro,Marshall Islands,1,210.60
+521,Majuro,Marshall Islands,2,32.90
+522,Majuro,Marshall Islands,3,98.20
+523,Majuro,Marshall Islands,4,348.50
+524,Guadalajara,Mexico,0,46207.40
+525,Guadalajara,Mexico,1,25832.00
+526,Guadalajara,Mexico,2,34249.20
+527,Guadalajara,Mexico,3,11319.70
+528,Guadalajara,Mexico,4,276141.50
+529,Guadalajara,Mexico,5,4876.20
+530,Mexico City,Mexico,0,597624.70
+531,Mexico City,Mexico,1,484438.20
+532,Mexico City,Mexico,2,113186.50
+533,Mexico City,Mexico,3,104131.60
+534,Mexico City,Mexico,4,2118851.30
+535,Pohnpei,Micronesia  Fed. Sts.,0,2652.80
+536,Pohnpei,Micronesia  Fed. Sts.,1,1712.60
+537,Pohnpei,Micronesia  Fed. Sts.,2,319.00
+538,Pohnpei,Micronesia  Fed. Sts.,3,1360.00
+539,Pohnpei,Micronesia  Fed. Sts.,4,4936.30
+540,Chisinau,Moldova,0,41811.40
+541,Chisinau,Moldova,1,37088.40
+542,Chisinau,Moldova,2,20503.00
+543,Chisinau,Moldova,3,8164.60
+544,Chisinau,Moldova,4,192105.40
+545,Soldanesti,Moldova,0,202.10
+546,Soldanesti,Moldova,1,80.20
+547,Soldanesti,Moldova,2,55.50
+548,Soldanesti,Moldova,3,10.80
+549,Ulaanbaatar,Mongolia,0,209000.00
+550,Ulaanbaatar,Mongolia,1,198000.00
+551,Ulaanbaatar,Mongolia,4,297000.00
+552,Kotor,Montenegro,0,1653.70
+553,Kotor,Montenegro,1,2609.40
+554,Kotor,Montenegro,2,738.70
+555,Kotor,Montenegro,3,355.40
+556,Kotor,Montenegro,4,4967.20
+557,Kotor,Montenegro,5,22.30
+558,Podgorica,Montenegro,0,12510.40
+559,Podgorica,Montenegro,1,16956.00
+560,Podgorica,Montenegro,2,4697.90
+561,Podgorica,Montenegro,3,561.70
+562,Podgorica,Montenegro,4,31350.20
+563,Podgorica,Montenegro,5,31.20
+564,Maputo,Mozambique,0,40150.00
+565,Maputo,Mozambique,1,48180.00
+566,Maputo,Mozambique,4,273020.00
+567,Mandalay,Myanmar,0,76745.10
+568,Mandalay,Myanmar,1,32890.80
+569,Mandalay,Myanmar,2,10963.60
+570,Mandalay,Myanmar,3,5481.80
+571,Mandalay,Myanmar,4,350834.90
+572,Yangon,Myanmar,0,230029.80
+573,Yangon,Myanmar,1,103922.10
+574,Yangon,Myanmar,2,69242.50
+575,Yangon,Myanmar,3,25104.80
+576,Yangon,Myanmar,4,517625.50
+577,Windhoek,Namibia,0,9297.20
+578,Windhoek,Namibia,1,12678.00
+579,Windhoek,Namibia,2,11832.80
+580,Windhoek,Namibia,3,3380.80
+581,Windhoek,Namibia,4,12678.00
+582,Kathmandu,Nepal,0,34938.50
+583,Kathmandu,Nepal,1,31086.10
+584,Kathmandu,Nepal,2,14303.40
+585,Kathmandu,Nepal,3,6560.50
+586,Kathmandu,Nepal,4,270315.90
+587,Amsterdam,Netherlands,0,32197.20
+588,Amsterdam,Netherlands,1,52152.20
+589,Amsterdam,Netherlands,2,29114.90
+590,Amsterdam,Netherlands,3,8294.00
+591,Amsterdam,Netherlands,4,88387.50
+592,Amsterdam,Netherlands,5,1454.20
+593,Eindhoven,Netherlands,0,14686.70
+594,Eindhoven,Netherlands,1,8392.40
+595,Eindhoven,Netherlands,2,3147.20
+596,Eindhoven,Netherlands,3,2098.10
+597,Eindhoven,Netherlands,4,40913.00
+598,Eindhoven,Netherlands,5,1049.00
+599,Auckland,New Zealand,0,39747.70
+600,Auckland,New Zealand,1,79566.70
+601,Auckland,New Zealand,2,51801.20
+602,Auckland,New Zealand,3,16656.90
+603,Auckland,New Zealand,4,170353.20
+604,Wellington,New Zealand,0,30071.40
+605,Wellington,New Zealand,1,31615.90
+606,Wellington,New Zealand,2,18191.60
+607,Wellington,New Zealand,3,7916.70
+608,Wellington,New Zealand,4,79251.40
+609,Niamey,Niger,0,12742.00
+610,Niamey,Niger,1,7058.60
+611,Niamey,Niger,2,4821.70
+612,Niamey,Niger,3,7489.40
+613,Niamey,Niger,4,19187.50
+614,Ibadan,Nigeria,0,25400.00
+615,Ibadan,Nigeria,1,41910.00
+616,Ibadan,Nigeria,2,3810.00
+617,Ibadan,Nigeria,3,15875.00
+618,Ibadan,Nigeria,4,482600.00
+619,Kano,Nigeria,0,673629.20
+620,Kano,Nigeria,1,487039.80
+621,Kano,Nigeria,2,95381.10
+622,Kano,Nigeria,3,92996.60
+623,Kano,Nigeria,4,1123708.80
+624,Lagos,Nigeria,0,1284139.40
+625,Lagos,Nigeria,1,289967.00
+626,Lagos,Nigeria,2,124271.50
+627,Lagos,Nigeria,3,82847.70
+628,Lagos,Nigeria,4,1408410.90
+629,Kratovo,North Macedonia,0,69.80
+630,Kratovo,North Macedonia,1,47.10
+631,Kratovo,North Macedonia,2,27.30
+632,Kratovo,North Macedonia,3,1.50
+633,Kratovo,North Macedonia,4,115.40
+634,Saipan,Northern Mariana Islands,0,5668.20
+635,Saipan,Northern Mariana Islands,1,9243.00
+636,Saipan,Northern Mariana Islands,2,1545.90
+637,Saipan,Northern Mariana Islands,3,1900.10
+638,Saipan,Northern Mariana Islands,4,5024.10
+639,Bergen,Norway,0,12160.00
+640,Bergen,Norway,1,27360.00
+641,Bergen,Norway,2,6080.00
+642,Bergen,Norway,3,7600.00
+643,Bergen,Norway,4,30400.00
+644,Bergen,Norway,5,7600.00
+645,Oslo,Norway,0,20832.00
+646,Oslo,Norway,1,17496.00
+647,Oslo,Norway,2,11352.00
+648,Oslo,Norway,3,384.00
+649,Oslo,Norway,4,67368.00
+650,Oslo,Norway,5,1488.00
+651,Muscat,Oman,0,279857.40
+652,Muscat,Oman,1,25441.60
+653,Muscat,Oman,2,25441.60
+654,Muscat,Oman,3,16961.10
+655,Muscat,Oman,4,161130.00
+656,Karachi,Pakistan,0,408800.00
+657,Karachi,Pakistan,1,408800.00
+658,Karachi,Pakistan,2,286160.00
+659,Karachi,Pakistan,3,56210.00
+660,Karachi,Pakistan,4,1333710.00
+661,Lahore,Pakistan,0,268918.70
+662,Lahore,Pakistan,1,63764.20
+663,Lahore,Pakistan,2,19658.50
+664,Lahore,Pakistan,3,2268.30
+665,Lahore,Pakistan,4,1545211.30
+666,Lahore,Pakistan,5,2016.30
+667,Koror,Palau,0,109.50
+668,Koror,Palau,1,82.10
+669,Koror,Palau,2,82.10
+670,Koror,Palau,3,68.50
+671,Koror,Palau,4,602.40
+672,Panama City,Panama,0,99339.00
+673,Panama City,Panama,1,78425.50
+674,Panama City,Panama,2,10456.70
+675,Panama City,Panama,3,20913.50
+676,Panama City,Panama,4,203906.30
+677,Panama City,Panama,5,5228.40
+678,San Miguelito,Panama,0,19371.80
+679,San Miguelito,Panama,1,28276.70
+680,San Miguelito,Panama,2,4721.80
+681,San Miguelito,Panama,3,8025.20
+682,San Miguelito,Panama,4,53842.40
+683,Port Moresby,Papua New Guinea,0,12848.00
+684,Port Moresby,Papua New Guinea,1,25696.00
+685,Port Moresby,Papua New Guinea,2,7008.00
+686,Port Moresby,Papua New Guinea,3,16352.00
+687,Port Moresby,Papua New Guinea,4,40880.00
+688,Asuncion,Paraguay,0,28188.00
+689,Asuncion,Paraguay,1,16861.60
+690,Asuncion,Paraguay,2,6605.10
+691,Asuncion,Paraguay,3,1883.90
+692,Asuncion,Paraguay,4,84494.30
+693,Asuncion,Paraguay,5,3674.70
+694,Ciudad Del Este,Paraguay,0,15366.00
+695,Ciudad Del Este,Paraguay,1,17156.30
+696,Ciudad Del Este,Paraguay,2,2685.30
+697,Ciudad Del Este,Paraguay,3,2387.00
+698,Ciudad Del Este,Paraguay,4,85184.60
+699,San Lorenzo,Paraguay,0,13356.80
+700,San Lorenzo,Paraguay,1,6678.40
+701,San Lorenzo,Paraguay,2,4452.30
+702,San Lorenzo,Paraguay,3,2226.10
+703,San Lorenzo,Paraguay,4,22261.40
+704,Lima,Peru,0,24578.90
+705,Lima,Peru,1,21175.30
+706,Lima,Peru,2,3723.40
+707,Lima,Peru,3,4294.50
+708,Lima,Peru,4,131529.20
+709,Cebu,Philippines,0,17781.80
+710,Cebu,Philippines,1,4741.80
+711,Cebu,Philippines,2,1185.50
+712,Cebu,Philippines,3,1185.50
+713,Cebu,Philippines,4,79425.40
+714,Manila,Philippines,0,788390.00
+715,Manila,Philippines,4,1900575.20
+716,Guimarães,Portugal,0,7767.90
+717,Guimarães,Portugal,1,6980.40
+718,Guimarães,Portugal,2,3263.40
+719,Guimarães,Portugal,3,1260.00
+720,Guimarães,Portugal,4,23574.60
+721,Lisbon,Portugal,0,35960.00
+722,Lisbon,Portugal,1,36890.00
+723,Lisbon,Portugal,2,10230.00
+724,Lisbon,Portugal,3,6820.00
+725,Lisbon,Portugal,4,154070.00
+726,Bucharest,Romania,0,159310.90
+727,Bucharest,Romania,1,169931.70
+728,Bucharest,Romania,2,55227.80
+729,Bucharest,Romania,3,14869.00
+730,Bucharest,Romania,4,407836.00
+731,Cluj-Napoca,Romania,0,28555.00
+732,Cluj-Napoca,Romania,1,14277.50
+733,Cluj-Napoca,Romania,2,4759.20
+734,Cluj-Napoca,Romania,3,4759.20
+735,Cluj-Napoca,Romania,4,159432.00
+736,Kemerovo,Russian Federation,0,21697.40
+737,Kemerovo,Russian Federation,1,48401.90
+738,Kemerovo,Russian Federation,2,3338.10
+739,Kemerovo,Russian Federation,3,3338.10
+740,Kemerovo,Russian Federation,4,75106.40
+741,Moscow,Russian Federation,0,1282738.00
+742,Moscow,Russian Federation,1,1924107.00
+743,Moscow,Russian Federation,2,902667.50
+744,Moscow,Russian Federation,3,158362.70
+745,Moscow,Russian Federation,4,1955779.60
+746,St.petersburg,Russian Federation,0,421412.00
+747,St.petersburg,Russian Federation,1,356816.00
+748,St.petersburg,Russian Federation,2,341436.00
+749,St.petersburg,Russian Federation,3,46140.00
+750,St.petersburg,Russian Federation,4,956636.00
+751,Kigali,Rwanda,0,12005.50
+752,Kigali,Rwanda,1,21415.30
+753,Kigali,Rwanda,2,3569.20
+754,Kigali,Rwanda,3,5191.60
+755,Kigali,Rwanda,4,244328.70
+756,Upolu (Apia),Samoa,0,3814.20
+757,Upolu (Apia),Samoa,1,3509.10
+758,Upolu (Apia),Samoa,2,457.70
+759,Upolu (Apia),Samoa,3,1678.30
+760,Upolu (Apia),Samoa,4,3661.70
+761,Jeddah,Saudi Arabia,0,91250.00
+762,Jeddah,Saudi Arabia,1,293825.00
+763,Jeddah,Saudi Arabia,2,76650.00
+764,Jeddah,Saudi Arabia,3,52925.00
+765,Jeddah,Saudi Arabia,4,1011050.00
+766,Riyadh,Saudi Arabia,0,455000.00
+767,Riyadh,Saudi Arabia,1,406000.00
+768,Riyadh,Saudi Arabia,2,105000.00
+769,Riyadh,Saudi Arabia,3,45500.00
+770,Riyadh,Saudi Arabia,4,2002000.00
+771,Riyadh,Saudi Arabia,5,14000.00
+772,Dakar,Senegal,0,96062.90
+773,Dakar,Senegal,1,57637.80
+774,Dakar,Senegal,2,19212.60
+775,Dakar,Senegal,3,9606.30
+776,Dakar,Senegal,4,345826.60
+777,Belgrade,Serbia,0,64181.30
+778,Belgrade,Serbia,1,100379.60
+779,Belgrade,Serbia,2,30614.50
+780,Belgrade,Serbia,3,8151.00
+781,Belgrade,Serbia,4,209872.90
+782,Novi Sad,Serbia,0,27660.40
+783,Novi Sad,Serbia,1,24922.60
+784,Novi Sad,Serbia,2,11820.30
+785,Novi Sad,Serbia,3,2998.50
+786,Novi Sad,Serbia,4,81742.60
+787,Freetown,Sierra Leone,0,40380.00
+788,Freetown,Sierra Leone,2,9318.40
+789,Freetown,Sierra Leone,3,6212.30
+790,Freetown,Sierra Leone,4,242279.70
+791,Honiara,Solomon Islands,0,1835.30
+792,Honiara,Solomon Islands,1,682.70
+793,Honiara,Solomon Islands,2,727.40
+794,Honiara,Solomon Islands,3,1175.10
+795,Honiara,Solomon Islands,4,5282.20
+796,Cape Town,South Africa,0,176415.40
+797,Cape Town,South Africa,1,162845.00
+798,Cape Town,South Africa,2,46879.60
+799,Cape Town,South Africa,3,24673.50
+800,Cape Town,South Africa,4,251669.50
+801,Cape Town,South Africa,5,3701.00
+802,Johannesburg,South Africa,0,273275.90
+803,Johannesburg,South Africa,1,172595.30
+804,Johannesburg,South Africa,2,129446.50
+805,Johannesburg,South Africa,3,71914.70
+806,Johannesburg,South Africa,4,489020.00
+807,Juba,South Sudan,0,30660.00
+808,Juba,South Sudan,1,18980.00
+809,Juba,South Sudan,2,5840.00
+810,Juba,South Sudan,3,7300.00
+811,Juba,South Sudan,4,32704.00
+812,Juba,South Sudan,5,700.80
+813,Madrid,Spain,0,60940.50
+814,Madrid,Spain,1,193782.80
+815,Madrid,Spain,2,75294.70
+816,Madrid,Spain,3,6655.20
+817,Madrid,Spain,4,245588.80
+818,Madrid,Spain,5,14354.30
+819,Pamplona,Spain,0,13496.90
+820,Pamplona,Spain,1,21624.10
+821,Pamplona,Spain,2,14222.50
+822,Pamplona,Spain,3,3773.30
+823,Pamplona,Spain,4,50214.30
+824,Colombo,Sri Lanka,0,47450.00
+825,Colombo,Sri Lanka,1,43800.00
+826,Colombo,Sri Lanka,2,14600.00
+827,Colombo,Sri Lanka,3,18250.00
+828,Colombo,Sri Lanka,4,175200.00
+829,Khujand,Tajikistan,0,5197.40
+830,Khujand,Tajikistan,1,12993.50
+831,Khujand,Tajikistan,3,2598.70
+832,Khujand,Tajikistan,4,2338.80
+833,Dar Es Salaam,Tanzania,0,349471.30
+834,Dar Es Salaam,Tanzania,1,174735.60
+835,Dar Es Salaam,Tanzania,2,43345.30
+836,Dar Es Salaam,Tanzania,3,117845.00
+837,Dar Es Salaam,Tanzania,4,852005.60
+838,Bangkok,Thailand,0,691920.00
+839,Bangkok,Thailand,1,562185.00
+840,Bangkok,Thailand,2,308295.00
+841,Bangkok,Thailand,3,164610.00
+842,Bangkok,Thailand,4,1984620.00
+843,Dili,Timor-Leste,0,12483.00
+844,Dili,Timor-Leste,1,15257.00
+845,Dili,Timor-Leste,2,1387.00
+846,Dili,Timor-Leste,3,693.50
+847,Dili,Timor-Leste,4,8322.00
+848,Lome,Togo,0,30534.00
+849,Lome,Togo,1,23264.00
+850,Lome,Togo,2,4362.00
+851,Lome,Togo,3,4362.00
+852,Lome,Togo,4,39258.00
+853,Vava'u,Tonga,0,493.10
+854,Vava'u,Tonga,1,380.70
+855,Vava'u,Tonga,2,143.10
+856,Vava'u,Tonga,3,311.70
+857,Vava'u,Tonga,4,889.10
+858,Sousse,Tunisia,0,16366.60
+859,Sousse,Tunisia,1,7537.30
+860,Sousse,Tunisia,2,1615.10
+861,Sousse,Tunisia,3,3230.20
+862,Sousse,Tunisia,4,61374.70
+863,Istanbul,Türkiye,0,786324.10
+864,Istanbul,Türkiye,1,458689.10
+865,Istanbul,Türkiye,2,327635.10
+866,Istanbul,Türkiye,3,65527.00
+867,Istanbul,Türkiye,4,3145296.50
+868,Sakarya,Türkiye,0,18684.20
+869,Sakarya,Türkiye,1,10203.20
+870,Sakarya,Türkiye,2,5160.40
+871,Sakarya,Türkiye,3,1645.70
+872,Sakarya,Türkiye,4,55276.90
+873,Ashgabat,Turkmenistan,0,4920.00
+874,Ashgabat,Turkmenistan,1,11480.00
+875,Ashgabat,Turkmenistan,2,6560.00
+876,Ashgabat,Turkmenistan,3,4920.00
+877,Ashgabat,Turkmenistan,4,31160.00
+878,Funafuti,Tuvalu,0,152.50
+879,Funafuti,Tuvalu,1,109.30
+880,Funafuti,Tuvalu,2,73.00
+881,Funafuti,Tuvalu,3,138.20
+882,Funafuti,Tuvalu,4,312.70
+883,Funafuti,Tuvalu,5,19.60
+884,Kampala,Uganda,0,48108.20
+885,Kampala,Uganda,1,16036.10
+886,Kampala,Uganda,4,344775.40
+887,Kiev,Ukraine,0,275406.50
+888,Kiev,Ukraine,1,172929.70
+889,Kiev,Ukraine,2,121691.20
+890,Kiev,Ukraine,3,17933.40
+891,Kiev,Ukraine,4,563622.60
+892,Pavlograd,Ukraine,0,6771.00
+893,Pavlograd,Ukraine,1,6179.90
+894,Pavlograd,Ukraine,2,5642.50
+895,Pavlograd,Ukraine,3,322.40
+896,Pavlograd,Ukraine,4,11070.10
+897,Abu Dhabi,United Arab Emirates,0,219598.90
+898,Abu Dhabi,United Arab Emirates,1,109799.40
+899,Abu Dhabi,United Arab Emirates,2,164699.20
+900,Abu Dhabi,United Arab Emirates,3,146399.30
+901,Abu Dhabi,United Arab Emirates,4,896695.50
+902,Dubai,United Arab Emirates,0,802943.00
+903,Dubai,United Arab Emirates,1,875937.80
+904,Dubai,United Arab Emirates,2,145989.60
+905,Dubai,United Arab Emirates,3,72994.80
+906,Dubai,United Arab Emirates,4,1313906.80
+907,Bristol,United Kingdom,0,23073.80
+908,Bristol,United Kingdom,1,36275.40
+909,Bristol,United Kingdom,2,17982.80
+910,Bristol,United Kingdom,3,6097.50
+911,Bristol,United Kingdom,4,60762.30
+912,Bristol,United Kingdom,5,1200.10
+913,Seattle,United States,0,126812.60
+914,Seattle,United States,1,149593.30
+915,Seattle,United States,2,34171.10
+916,Seattle,United States,3,32652.40
+917,Seattle,United States,4,157186.90
+918,Seattle,United States,5,6074.90
+919,Washington DC,United States,0,79357.90
+920,Washington DC,United States,1,195875.50
+921,Washington DC,United States,2,19524.60
+922,Washington DC,United States,3,29916.70
+923,Washington DC,United States,4,86600.90
+924,Montevideo,Uruguay,0,88590.10
+925,Montevideo,Uruguay,1,106341.70
+926,Montevideo,Uruguay,2,31986.20
+927,Montevideo,Uruguay,3,11499.40
+928,Montevideo,Uruguay,4,228592.70
+929,Tashkent,Uzbekistan,0,81870.80
+930,Tashkent,Uzbekistan,1,52099.60
+931,Tashkent,Uzbekistan,2,22328.40
+932,Tashkent,Uzbekistan,3,7442.80
+933,Tashkent,Uzbekistan,4,439125.20
+934,Port Vila,Vanuatu,0,5201.20
+935,Port Vila,Vanuatu,1,1368.80
+936,Port Vila,Vanuatu,2,547.50
+937,Port Vila,Vanuatu,3,2190.00
+938,Port Vila,Vanuatu,4,9855.00
+939,Caracas,Venezuela  RB,4,893970.00
+940,Hanoi,Viet Nam,0,76650.00
+941,Hanoi,Viet Nam,1,68985.00
+942,Hanoi,Viet Nam,2,12775.00
+943,Hanoi,Viet Nam,3,22995.00
+944,Hanoi,Viet Nam,4,1326045.00
+945,Ho Chi Minh City,Viet Nam,0,351898.30
+946,Ho Chi Minh City,Viet Nam,1,206619.20
+947,Ho Chi Minh City,Viet Nam,2,83939.10
+948,Ho Chi Minh City,Viet Nam,3,177563.40
+949,Ho Chi Minh City,Viet Nam,4,1911227.60
+950,Gaza city,West Bank and Gaza,0,22095.30
+951,Gaza city,West Bank and Gaza,1,12080.90
+952,Gaza city,West Bank and Gaza,2,3115.60
+953,Gaza city,West Bank and Gaza,3,3608.40
+954,Gaza city,West Bank and Gaza,4,89970.70
+955,Sana'a,Yemen  Rep.,0,24090.00
+956,Sana'a,Yemen  Rep.,1,24090.00
+957,Sana'a,Yemen  Rep.,2,24090.00
+958,Sana'a,Yemen  Rep.,3,20075.00
+959,Sana'a,Yemen  Rep.,4,256960.00
+960,Lusaka,Zambia,0,38325.00
+961,Lusaka,Zambia,1,16425.00
+962,Lusaka,Zambia,2,10950.00
+963,Lusaka,Zambia,3,5475.00
+964,Lusaka,Zambia,4,213525.00
+965,Ndola,Zambia,0,7051.80
+966,Ndola,Zambia,1,7051.80
+967,Ndola,Zambia,4,37273.80
+968,Harare,Zimbabwe,0,39883.50
+969,Harare,Zimbabwe,1,64437.10
+970,Harare,Zimbabwe,2,8789.20
+971,Harare,Zimbabwe,3,9095.80
+972,Harare,Zimbabwe,4,80048.20
+973,Harare,Zimbabwe,5,10501.00
+974,Guayaquil,Ecuador,0,414683.60
+975,Guayaquil,Ecuador,1,230065.40
+976,Guayaquil,Ecuador,2,41556.80
+977,Guayaquil,Ecuador,3,15031.20
+978,Guayaquil,Ecuador,4,914426.10
+979,Arequipa,Peru,0,4383.00
+980,Arequipa,Peru,1,3446.00
+981,Arequipa,Peru,2,1143.20
+982,Arequipa,Peru,3,656.80
+983,Arequipa,Peru,4,11596.40
+984,Pokhara,Nepal,0,12621.70
+985,Pokhara,Nepal,1,3985.80
+986,Pokhara,Nepal,2,2657.20
+987,Pokhara,Nepal,3,1328.60
+988,Pokhara,Nepal,4,43179.50
+989,Santa Ana,El Salvador,0,16830.80
+990,Santa Ana,El Salvador,1,4731.80
+991,Santa Ana,El Salvador,2,5810.30
+992,Santa Ana,El Salvador,3,939.40
+993,Santa Ana,El Salvador,4,43899.30
