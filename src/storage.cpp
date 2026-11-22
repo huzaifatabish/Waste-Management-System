@@ -22,7 +22,8 @@ static void loadWastes() {
         if (trim(line).empty()) continue;
         if (wasteCount >= MAX_WASTE) { printWarn("Waste storage full, extra lines ignored."); break; }
         try {
-            if (splitCSV(line, f, MAX_FIELDS) != 5) throw invalid_argument("wrong field count");
+            if (splitCSV(line, f, MAX_FIELDS) != 5)
+             throw invalid_argument("wrong field count");
             WasteRecord w;
             w.id = toInt(f[0]);
             w.city = f[1];
