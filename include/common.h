@@ -9,7 +9,7 @@ using namespace std;
 
 // ---------- Waste categories ----------
 enum Category { PLASTIC, PAPER, GLASS, METAL, ORGANIC, EWASTE, OTHER, NUM_CATEGORIES };
-
+//An enumeration is a user-defined type that lets us create a fixed set of named values.
 // ---------- Array limits ----------
 const int MAX_WASTE       = 1500;   // the World Bank dataset alone has 993 rows
 const int MAX_COLLECTIONS = 500;
