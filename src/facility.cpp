@@ -19,9 +19,9 @@ int findFacilityById(int id) {
 
 static string supportedList(const Facility& f) {
     string list;
-    for (int c = 0; c < NUM_CATEGORIES; c++) {
+    for (int c = 0; c < NUM_CATEGORIES; c++) { //NUM_CATEGORIES wasa already 7
         if (f.supports[c]) {
-            if (!list.empty()) list += " ";
+            if (!list.empty()) list += " ";//if the list already contains a category, add a space before adding the next one.
             list += categoryColor(c) + categoryName(c).substr(0, 3) + RESET;
         }
     }
@@ -61,7 +61,7 @@ static string readFacilityType() {
     cout << "  ";
     for (int t = 0; t < NUM_TYPES; t++) cout << YELLOW << (t + 1) << RESET << "-" << FACILITY_TYPES[t] << "  ";
     cout << "\n";
-    return FACILITY_TYPES[readIntRange("Type (1-4): ", 1, NUM_TYPES) - 1];
+    return FACILITY_TYPES[readIntRange("Type (1-4): ", 1, NUM_TYPES) - 1]; //this line is for chooing the type
 }
 
 static void addFacility() {
