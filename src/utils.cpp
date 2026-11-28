@@ -1,17 +1,17 @@
 // utils.cpp - input validation, conversions, string helpers and colored messages.
 #include <iostream>
-#include <sstream>
+#include <sstream> //It allows us to convert between numbers and strings.
 #include <iomanip>
-#include <stdexcept>
-#include <cstdlib>
-#include <cctype>
+#include <stdexcept> //Provides standard exception classes,like invalid_argument.
+#include <cstdlib> //Provides general-purpose functions.(like exit(0); the terminates the entire program)
+#include <cctype> //Provides character-handling functions.(like isspace(),checks if a character is whitespace and tolower())
 #include "common.h"
 #include "colors.h"
 #include "utils.h"
 #include "storage.h"
 
-#ifdef _WIN32
-#include <windows.h>
+#ifdef _WIN32 //If this program is being compiled for Windows, include the following code.
+#include <windows.h> //It provides Windows-specific tools.
 #endif
 
 // ======================= Colors =======================
@@ -83,7 +83,7 @@ int splitCSV(const string& line, string fields[], int maxFields) {
 int toInt(const string& text) {
     stringstream ss(trim(text));
     int value;
-    char extra;
+    char extra; //It is used to check whether unexpected characters remain after reading the integer.(for this case 125abc)
     if (!(ss >> value) || (ss >> extra)) {
         throw invalid_argument("not a whole number: '" + text + "'");
     }
@@ -102,8 +102,8 @@ double toDouble(const string& text) {
 
 string toStr(int value) {
     stringstream ss;
-    ss << value;
-    return ss.str();
+    ss << value; //Inserts the integer into the stringstream.
+    return ss.str(); //str() extracts the contents of the stringstream as a string.
 }
 
 string toStr(double value, int decimals) {
@@ -123,10 +123,12 @@ void printError(const string& msg) { cout << RED    << "[ERROR] " << RESET << ms
 void printWarn(const string& msg)  { cout << YELLOW << "[WARN] "  << RESET << msg << "\n"; }
 void printInfo(const string& msg)  { cout << BLUE   << "[INFO] "  << RESET << msg << "\n"; }
 
+//Prints a horizontal separator line using a specified character and length.
 void printLine(int length, char ch) {
     cout << GRAY << string(length, ch) << RESET << "\n";
 }
 
+//Creates a text-based progress bar based on a percentage.
 string bar(double percent, int width) {
     if (percent < 0) percent = 0;
     if (percent > 100) percent = 100;
@@ -134,6 +136,7 @@ string bar(double percent, int width) {
     return string(filled, '#') + string(width - filled, '.');
 }
 
+//Returns a colour code based on the supplied percentage.
 string percentColor(double percent) {
     if (percent >= 90) return RED;
     if (percent >= 70) return YELLOW;
@@ -173,6 +176,7 @@ int parseCategory(const string& name) {
 
 // ======================= Safe input =======================
 
+//In the prototype of this function(utils.h), We decalre allowEmpty as by default = false.
 string readLine(const string& prompt, bool allowEmpty) {
     string text;
     while (true) {
@@ -194,7 +198,7 @@ int readInt(const string& prompt) {
     while (true) {
         string text = readLine(prompt);
         try {
-            return toInt(text);
+            return toInt(text); //toInt() throws the exception.
         } catch (invalid_argument&) {
             printError("Please enter a whole number.");
         }
