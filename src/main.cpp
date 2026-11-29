@@ -21,10 +21,12 @@ static void printBanner() {
          << GRAY << "     Data: World Bank, What a Waste 3.0 (CC BY 4.0)\n" << RESET;
 }
 
+//This function displays a short summary of the records currently loaded in the program.
+//For example: Records: 25 waste | 4 collections (2 pending) | 3 facilities | 2 batches
 static void printStatusBar() {
     int pending = 0;
     for (int i = 0; i < collectionCount; i++) {
-        if (!collections[i].completed) pending++;
+        if (!collections[i].completed) pending++; //Accesses the completed field of the current collection record.
     }
     cout << GRAY << "  Records: " << RESET
          << CYAN << wasteCount << RESET << " waste | "
