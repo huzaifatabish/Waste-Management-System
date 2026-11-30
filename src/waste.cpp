@@ -37,7 +37,10 @@ void printWasteRow(const WasteRecord& w) {
          << right << setw(14) << fixed << setprecision(1) << w.quantity << "\n";
 }
 
+// Pagination:  
+//It is the process of dividing content into separate pages
 // Asks after every PAGE_SIZE rows. Returns false if the user wants to stop.
+
 static bool nextPage(int shown) {
     if (shown > 0 && shown % PAGE_SIZE == 0) {
         string answer = readLine("-- Enter for more, q to stop -- ", true);
@@ -149,7 +152,7 @@ static void deleteWaste() {
     if (!readYesNo(RED + "Delete this record?" + RESET)) { printInfo("Not deleted."); return; }
 
     int id = wastes[idx].id;
-    for (int i = idx; i < wasteCount - 1; i++) {    // shift the rest left to close the gap
+    for (int i = idx; i < wasteCount - 1; i++) {  // Shift the remaining records to the left
         wastes[i] = wastes[i + 1];
     }
     wasteCount--;
