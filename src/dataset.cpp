@@ -162,6 +162,18 @@ static void datasetSummary() {
     cout << GRAY << "  Source: World Bank, What a Waste 3.0 Global Database (CC BY 4.0)" << RESET << "\n";
 }
 
+// ---------- 6. Clear records/waste_records.txt (the CSV files are never touched) ----------
+static void clearWasteRecords() {
+    printTitle("Clear Waste Records");
+    if (wasteCount == 0) { printInfo("records/waste_records.txt is already empty."); return; }
+    cout << YELLOW << "This deletes all " << wasteCount << " records from " << WASTE_FILE << ".\n"
+         << "The CSV files in datasets/ are NOT changed, so you can import them again later.\n" << RESET;
+    if (!readYesNo(RED + "Clear all waste records?" + RESET)) { printInfo("Nothing cleared."); return; }
+    int removed = wasteCount;
+    wasteCount = 0;
+    if (saveWastes()) printOK("Cleared " + toStr(removed) + " waste records. Dataset CSV files untouched.");
+}
+
 void datasetMenu() {
     int choice;
     do {
@@ -171,14 +183,16 @@ void datasetMenu() {
              << YELLOW << "  3" << RESET << ". City waste composition (dataset)\n"
              << YELLOW << "  4" << RESET << ". Country recycling statistics (dataset)\n"
              << YELLOW << "  5" << RESET << ". Dataset file summary\n"
+             << YELLOW << "  6" << RESET << ". Clear waste records (.txt only, CSV kept)\n"
              << YELLOW << "  0" << RESET << ". Back\n";
-        choice = readIntRange("Enter choice: ", 0, 5);
+        choice = readIntRange("Enter choice: ", 0, 6);
         switch (choice) {
             case 1: importWasteGeneration(); break;
             case 2: viewAllWaste(); break;
             case 3: viewCityComposition(); break;
             case 4: viewCountryRecycling(); break;
             case 5: datasetSummary(); break;
+            case 6: clearWasteRecords(); break;
         }
     } while (choice != 0);
 }

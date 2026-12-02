@@ -284,6 +284,13 @@ def delete_waste(wid):
     return {"message": "Record %d deleted." % wid}
 
 
+def clear_wastes():
+    # Empties records/waste_records.txt only - the CSV files in datasets/ are never touched.
+    n = len(load_wastes())
+    save_wastes([])
+    return {"message": "Cleared %d waste records. Dataset CSV files untouched." % n}
+
+
 def add_collection(body):
     cs = load_collections()
     if len(cs) >= MAX_COLLECTIONS:
@@ -439,6 +446,7 @@ def all_data():
 # ======================= HTTP =======================
 
 ROUTES = [
+    ("DELETE", r"^/api/waste$",                     lambda m, b: clear_wastes()),
     ("POST",   r"^/api/waste$",                     lambda m, b: add_waste(b)),
     ("PUT",    r"^/api/waste/(\d+)$",               lambda m, b: update_waste(int(m.group(1)), b)),
     ("DELETE", r"^/api/waste/(\d+)$",               lambda m, b: delete_waste(int(m.group(1)))),
