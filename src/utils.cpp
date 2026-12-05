@@ -14,7 +14,7 @@
 #include <windows.h> //It provides Windows-specific tools.
 #endif
 
-// ======================= Colors =======================
+// Colors
 
 // Windows consoles ignore ANSI color codes by default, so this turns that support on once at startup.
 void enableColors() {
@@ -28,7 +28,7 @@ void enableColors() {
 #endif
 }
 
-// ======================= String helpers =======================
+// String helpers 
 
 // Removes spaces/tabs from both ends, so " Karachi " and "Karachi" are treated the same.
 string trim(const string& text) {
@@ -84,9 +84,7 @@ int splitCSV(const string& line, string fields[], int maxFields) {
     return count;
 }
 
-// ======================= Conversions =======================
-// (Written by hand because MinGW GCC 6.3 has no std::stoi / std::stof / std::to_string.)
-
+//  Conversions 
 // Converts text to an int, throwing invalid_argument if it isn't a clean whole number.
 // Throwing lets the caller decide what to do: ask the user again, or skip a bad file line.
 int toInt(const string& text) {
@@ -124,7 +122,7 @@ string toStr(double value, int decimals) {
     return ss.str();
 }
 
-// ======================= Colored messages =======================
+//  Colored messages 
 
 // Prints a highlighted heading bar, used at the top of every menu and screen.
 void printTitle(const string& title) {
@@ -157,7 +155,7 @@ string percentColor(double percent) {
     return GREEN;
 }
 
-// ======================= Categories =======================
+//  Categories 
 
 // Converts a category number (the enum value stored in files) into its readable name.
 string categoryName(int category) {
@@ -191,7 +189,7 @@ int parseCategory(const string& name) {
     return -1;
 }
 
-// ======================= Safe input =======================
+//  Safe input 
 
 // All keyboard input goes through here: it re-asks on empty input and removes commas,
 // so bad text never reaches the records. allowEmpty defaults to false (set in utils.h).

@@ -123,7 +123,7 @@ static void showCompatible() {
 // so it is never loaded into an array.
 static void viewAllocationLog() {
     printTitle("Allocation History");
-    ifstream in(ALLOCATION_FILE.c_str());  // ifstream opens a file for reading; c_str() gives the char* form it needs
+    ifstream in(ALLOCATION_FILE.c_str());  // c_str() gives the char* form it needs
     if (!in.is_open()) { printInfo("No allocations yet."); return; }
     string line, f[10];
     int rows = 0;

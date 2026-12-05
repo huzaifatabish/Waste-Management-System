@@ -1,4 +1,4 @@
-// allocation.h - public functions of allocation.cpp (Member 2)
+// allocation.h - public functions of allocation.cpp
 #ifndef ALLOCATION_H
 #define ALLOCATION_H
 

@@ -27,7 +27,7 @@ static void printBanner() {  // static: this function is only visible inside thi
 static void printStatusBar() {
     int pending = 0;
     for (int i = 0; i < collectionCount; i++) {
-        if (!collections[i].completed) pending++; //Accesses the completed field of the current collection record.
+        if (!collections[i].completed) pending++; // Accesses the completed field of the current collection record.
     }
     cout << GRAY << "  Records: " << RESET
          << CYAN << wasteCount << RESET << " waste | "

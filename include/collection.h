@@ -1,4 +1,4 @@
-// collection.h - public functions of collection.cpp (Member 2)
+// collection.h - public functions of collection.cpp 
 #ifndef COLLECTION_H
 #define COLLECTION_H
 

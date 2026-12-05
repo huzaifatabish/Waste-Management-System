@@ -29,7 +29,7 @@ static void runReport(const string& file, void (*body)(ostream&, bool)) {  // vo
     printOK("Saved to " + file);
 }
 
-// ---------- grouping helper: total waste per city or per zone ----------
+// grouping helper: total waste per city or per zone 
 static string groupNames[MAX_WASTE];  // static here = shared by this file's functions only
 static double groupTotals[MAX_WASTE];
 static int    groupCount = 0;

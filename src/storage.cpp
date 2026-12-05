@@ -11,8 +11,7 @@
 
 const int MAX_FIELDS = 20;  // more than the widest line needs (facilities have 13 fields)
 
-// ======================= Loading =======================
-
+//Loading
 // Reads waste_records.txt into wastes[]. Badly formatted lines are skipped and counted
 // instead of crashing the program.
 static void loadWastes() {
@@ -140,7 +139,7 @@ void loadAll() {
               toStr(facilityCount) + " facilities, " + toStr(batchCount) + " batches from records/");
 }
 
-// ======================= Saving =======================
+// Saving 
 
 // Opens a file for writing with 2-decimal number format. Prints a clear error if it fails,
 // which usually means the program was started from the wrong folder.

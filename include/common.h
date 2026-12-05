@@ -1,22 +1,20 @@
 // common.h - shared contract for every module.
-// Structures, the Category enum, array limits and the global record arrays.
-// RULE: nobody changes this file without telling the whole group.
 #ifndef COMMON_H  // include guard: stops this header being included twice
 #define COMMON_H
 
 #include <string>
 using namespace std;
 
-// ---------- Waste categories ----------
+//  Waste categories 
 enum Category { PLASTIC, PAPER, GLASS, METAL, ORGANIC, EWASTE, OTHER, NUM_CATEGORIES };  // NUM_CATEGORIES is last, so it equals the count (7)
 //An enumeration is a user-defined type that lets us create a fixed set of named values.
-// ---------- Array limits ----------
+// Array limits 
 const int MAX_WASTE       = 1500;   // the World Bank dataset alone has 993 rows
 const int MAX_COLLECTIONS = 500;
 const int MAX_FACILITIES  = 100;
 const int MAX_BATCHES     = 500;
 
-// ---------- Record structures ----------
+// Record structures 
 struct WasteRecord {
     int id;
     string city;
@@ -55,7 +53,7 @@ struct RecyclingBatch {
     double recovered;         // remaining = received - processed (computed, not stored)
 };
 
-// ---------- Global arrays (defined once in globals.cpp) ----------
+// Global arrays (defined once in globals.cpp) 
 extern WasteRecord      wastes[MAX_WASTE];  // extern = declaration only, so every .cpp shares the same array
 extern int              wasteCount;
 extern CollectionRecord collections[MAX_COLLECTIONS];

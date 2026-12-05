@@ -17,7 +17,7 @@ const std::string CYAN    = "\033[96m";
 const std::string WHITE   = "\033[97m";
 const std::string BG_GRAY = "\033[100m";
 
-// Turns on ANSI color support in the Windows 10+ console (no effect elsewhere).
+// Turns on ANSI color support in the Windows 10+ console.
 void enableColors();
 
 #endif
