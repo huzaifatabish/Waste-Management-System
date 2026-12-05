@@ -8,8 +8,9 @@
 #include "facility.h"
 
 const int NUM_TYPES = 4;
-const string FACILITY_TYPES[NUM_TYPES] = { "Recycling", "Composting", "Sorting", "Landfill" };
+const string FACILITY_TYPES[NUM_TYPES] = { "Recycling", "Composting", "Sorting", "Landfill" };  // the only facility types allowed
 
+// Returns the array index of the facility with this ID, or -1 if not found.
 int findFacilityById(int id) {
     for (int i = 0; i < facilityCount; i++) {
         if (facilities[i].id == id) return i;
@@ -17,17 +18,19 @@ int findFacilityById(int id) {
     return -1;
 }
 
+// Builds a short list of accepted categories (first 3 letters each) to fit the table's last column.
 static string supportedList(const Facility& f) {
     string list;
-    for (int c = 0; c < NUM_CATEGORIES; c++) { //NUM_CATEGORIES wasa already 7
+    for (int c = 0; c < NUM_CATEGORIES; c++) { // NUM_CATEGORIES is 7 (the last enum value)
         if (f.supports[c]) {
             if (!list.empty()) list += " ";//if the list already contains a category, add a space before adding the next one.
-            list += categoryColor(c) + categoryName(c).substr(0, 3) + RESET;
+            list += categoryColor(c) + categoryName(c).substr(0, 3) + RESET;  // substr(0, 3) keeps the first 3 letters: "Pla", "Pap"...
         }
     }
     return list;
 }
 
+// Column titles for facility tables.
 void printFacilityHeader() {
     cout << BOLD << WHITE << left << setw(6) << "ID" << setw(26) << "Name" << setw(11) << "Type"
          << setw(12) << "City" << right << setw(9) << "Load" << setw(10) << "Capacity"
@@ -35,8 +38,9 @@ void printFacilityHeader() {
     printLine(100);
 }
 
+// Prints one facility as a row, including how full it is as a percentage of capacity.
 void printFacilityRow(const Facility& f) {
-    double used = (f.capacity > 0) ? f.currentLoad / f.capacity * 100.0 : 0;
+    double used = (f.capacity > 0) ? f.currentLoad / f.capacity * 100.0 : 0;  // ternary avoids dividing by zero
     cout << YELLOW << left << setw(6) << f.id << RESET
          << setw(26) << fit(f.name, 25) << MAGENTA << setw(11) << f.type << RESET
          << setw(12) << fit(f.city, 11) << right << fixed << setprecision(1)
@@ -44,6 +48,8 @@ void printFacilityRow(const Facility& f) {
          << percentColor(used) << setw(7) << used << "%" << RESET << "  " << supportedList(f) << "\n";
 }
 
+// Asks y/n for each category until at least one is accepted. Takes Facility& so the
+// answers are written straight into the caller's facility.
 static void readSupportedCategories(Facility& f) {
     bool any;
     do {
@@ -54,16 +60,19 @@ static void readSupportedCategories(Facility& f) {
             if (f.supports[c]) any = true;
         }
         if (!any) printError("A facility must accept at least one category.");
-    } while (!any);
+    } while (!any);  // ask the whole round again if nothing was picked
 }
 
+// Shows the 4 facility types as a numbered list and returns the chosen type's name.
 static string readFacilityType() {
     cout << "  ";
     for (int t = 0; t < NUM_TYPES; t++) cout << YELLOW << (t + 1) << RESET << "-" << FACILITY_TYPES[t] << "  ";
     cout << "\n";
-    return FACILITY_TYPES[readIntRange("Type (1-4): ", 1, NUM_TYPES) - 1]; //this line is for chooing the type
+    return FACILITY_TYPES[readIntRange("Type (1-4): ", 1, NUM_TYPES) - 1]; // menu is 1-4 but array indexes are 0-3, hence the - 1
 }
 
+// Adds a facility. Landfills automatically accept every category, other types choose theirs.
+// A new facility always starts empty (load 0).
 static void addFacility() {
     printTitle("Add Facility");
     if (facilityCount >= MAX_FACILITIES) { printError("Storage full."); return; }
@@ -97,8 +106,7 @@ static void addFacility() {
 }
 
 
-// Removes a facility from the array and rewrites facilities.txt.
-// Refused while the facility still holds waste or is referenced by collections/batches,
+// Deletes a facility, but only if it is empty and no collection or batch refers to it,
 // so no record is left pointing at a facility that no longer exists.
 static void deleteFacility() {
     printTitle("Delete Facility");
@@ -145,6 +153,7 @@ static void deleteFacility() {
     else printError("Facility removed from memory, but saving facilities.txt failed.");
 }
 
+// Lists all facilities with their load, capacity and accepted categories.
 static void viewFacilities() {
     printTitle("All Facilities (" + toStr(facilityCount) + ")");
     if (facilityCount == 0) { printInfo("No facilities yet."); return; }
@@ -152,6 +161,7 @@ static void viewFacilities() {
     for (int i = 0; i < facilityCount; i++) printFacilityRow(facilities[i]);
 }
 
+// Finds facilities by ID, city or accepted category.
 static void searchFacilities() {
     printTitle("Search Facilities");
     cout << YELLOW << "  1" << RESET << ". By ID   " << YELLOW << "2" << RESET << ". By city   "
@@ -165,7 +175,7 @@ static void searchFacilities() {
 
     int found = 0;
     for (int i = 0; i < facilityCount; i++) {
-        bool match = (type == 1 && facilities[i].id == id) ||
+        bool match = (type == 1 && facilities[i].id == id) ||  // only the chosen search type's condition can be true
                      (type == 2 && containsIgnoreCase(facilities[i].city, city)) ||
                      (type == 3 && facilities[i].supports[cat]);
         if (!match) continue;
@@ -176,6 +186,7 @@ static void searchFacilities() {
     if (found == 0) printWarn("No matching facility.");
 }
 
+// Edits one field of a facility. Capacity can't go below the current load, or it would be overfull.
 static void updateFacility() {
     printTitle("Update Facility");
     int idx = findFacilityById(readInt("Facility ID: "));
@@ -191,7 +202,7 @@ static void updateFacility() {
         case 0: printInfo("No changes made."); return;
         case 1: f.name = readLine("New name: "); break;
         case 2: f.city = readLine("New city: "); break;
-        case 3: {
+        case 3: {  // braces needed because a variable is declared inside this case
             double cap = readPositiveDouble("New capacity (tons): ");
             while (cap < f.currentLoad) {
                 printError("Capacity cannot be below the current load (" + toStr(f.currentLoad) + " t).");
@@ -210,6 +221,7 @@ static void updateFacility() {
     printFacilityRow(f);
 }
 
+// Menu loop for facility management.
 void facilityMenu() {
     int choice;
     do {

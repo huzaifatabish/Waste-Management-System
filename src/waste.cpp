@@ -7,8 +7,10 @@
 #include "storage.h"
 #include "waste.h"
 
-const int PAGE_SIZE = 20;
+const int PAGE_SIZE = 20;  // rows shown before asking to continue
 
+// Linear search for a record by ID; returns its array index, or -1 if not found.
+// Returning the index (not a copy) lets callers edit or delete the record in place.
 int findWasteById(int id) {
     for (int i = 0; i < wasteCount; i++) {
         if (wastes[i].id == id) return i;
@@ -16,6 +18,7 @@ int findWasteById(int id) {
     return -1;
 }
 
+// Suggests the next free ID (highest ID + 1), so the user doesn't have to guess one.
 int nextWasteId() {
     int maxId = 0;
     for (int i = 0; i < wasteCount; i++) {
@@ -24,12 +27,14 @@ int nextWasteId() {
     return maxId + 1;
 }
 
+// Prints the column titles; kept separate so view and search share the same table layout.
 void printWasteHeader() {
-    cout << BOLD << WHITE << left << setw(7) << "ID" << setw(20) << "City" << setw(20) << "Zone/Country"
+    cout << BOLD << WHITE << left << setw(7) << "ID" << setw(20) << "City" << setw(20) << "Zone/Country"  // left + setw(n) pads each column to a fixed width
          << setw(10) << "Category" << right << setw(14) << "Tons" << RESET << "\n";
     printLine(71);
 }
 
+// Prints one record as a table row. Takes a const reference so the struct isn't copied.
 void printWasteRow(const WasteRecord& w) {
     cout << YELLOW << left << setw(7) << w.id << RESET
          << setw(20) << fit(w.city, 19) << setw(20) << fit(w.zone, 19)
@@ -37,18 +42,17 @@ void printWasteRow(const WasteRecord& w) {
          << right << setw(14) << fixed << setprecision(1) << w.quantity << "\n";
 }
 
-// Pagination:  
-//It is the process of dividing content into separate pages
-// Asks after every PAGE_SIZE rows. Returns false if the user wants to stop.
-
+// Pagination: pauses after every PAGE_SIZE rows so 993 records don't scroll off the screen.
+// Returns false if the user types q to stop.
 static bool nextPage(int shown) {
-    if (shown > 0 && shown % PAGE_SIZE == 0) {
+    if (shown > 0 && shown % PAGE_SIZE == 0) {  // % is the remainder, so this is true at 20, 40, 60...
         string answer = readLine("-- Enter for more, q to stop -- ", true);
         if (toLower(answer) == "q") return false;
     }
     return true;
 }
 
+// Lists every waste record page by page, with the total tonnage at the end.
 void viewAllWaste() {
     printTitle("All Waste Records (" + toStr(wasteCount) + ")");
     if (wasteCount == 0) { printInfo("No waste records yet. Add one or import the dataset."); return; }
@@ -63,6 +67,8 @@ void viewAllWaste() {
     cout << BOLD << "Total: " << GREEN << fixed << setprecision(1) << total << " tons" << RESET << "\n";
 }
 
+// Reads a new record, makes sure its ID is unique, and saves the file straight away
+// so nothing is lost if the program is closed unexpectedly.
 static void addWaste() {
     printTitle("Add Waste Record");
     if (wasteCount >= MAX_WASTE) { printError("Storage full (" + toStr(MAX_WASTE) + " records)."); return; }
@@ -80,11 +86,12 @@ static void addWaste() {
     w.category = readCategory();
     w.quantity = readPositiveDouble("Quantity (tons): ");
 
-    wastes[wasteCount++] = w;
+    wastes[wasteCount++] = w;  // store in the next free slot, then increase the count
     saveWastes();
     printOK("Waste record " + toStr(w.id) + " added and saved.");
 }
 
+// Searches by ID, city, zone or category. Text searches match part of a name, ignoring case.
 static void searchWaste() {
     printTitle("Search Waste Records");
     cout << YELLOW << "  1" << RESET << ". By ID   " << YELLOW << "2" << RESET << ". By city   "
@@ -119,6 +126,7 @@ static void searchWaste() {
     else printOK(toStr(found) + " record(s) shown, " + toStr(total) + " tons.");
 }
 
+// Changes one chosen field of an existing record, then saves the file.
 static void updateWaste() {
     printTitle("Update Waste Record");
     int idx = findWasteById(readInt("Waste ID to update: "));
@@ -143,6 +151,8 @@ static void updateWaste() {
     printWasteRow(w);
 }
 
+// Deletes a record after asking for confirmation. Arrays can't remove an element,
+// so the records after it are shifted left to fill the gap.
 static void deleteWaste() {
     printTitle("Delete Waste Record");
     int idx = findWasteById(readInt("Waste ID to delete: "));
@@ -160,6 +170,7 @@ static void deleteWaste() {
     printOK("Record " + toStr(id) + " deleted.");
 }
 
+// Menu loop for the waste module; choosing 0 returns to the main menu.
 void wasteMenu() {
     int choice;
     do {

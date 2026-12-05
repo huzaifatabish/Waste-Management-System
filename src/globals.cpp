@@ -2,7 +2,7 @@
 #include "common.h"
 
 WasteRecord      wastes[MAX_WASTE];
-int              wasteCount = 0;
+int              wasteCount = 0;  // how many slots of wastes[] are actually in use
 
 CollectionRecord collections[MAX_COLLECTIONS];
 int              collectionCount = 0;

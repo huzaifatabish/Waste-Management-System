@@ -4,6 +4,7 @@
 
 #include <string>
 
+// \033 is the ESC character; printing "ESC[<code>m" makes the terminal change color or style.
 const std::string RESET   = "\033[0m";
 const std::string BOLD    = "\033[1m";
 const std::string GRAY    = "\033[90m";

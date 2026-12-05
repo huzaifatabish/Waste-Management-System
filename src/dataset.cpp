@@ -10,12 +10,13 @@
 #include "dataset.h"
 #include "waste.h"
 
-const int DS_FIELDS = 20;
+const int DS_FIELDS = 20;  // max columns read from one CSV line
 
-// ---------- 1. Import waste_generation.csv into the waste records ----------
+// Imports waste_generation.csv into the waste records, added to or replacing the current ones.
+// Bad rows are counted and skipped, so one broken line doesn't stop the whole import.
 void importWasteGeneration() {
     printTitle("Import " + WASTE_DATASET);
-    ifstream in(WASTE_DATASET.c_str());
+    ifstream in(WASTE_DATASET.c_str());  // open the CSV for reading
     if (!in.is_open()) {
         printError("Cannot open " + WASTE_DATASET + " (is_open() failed). Check the file exists "
                    "and run the program from the project folder.");
@@ -27,7 +28,7 @@ void importWasteGeneration() {
              << "  1-Append dataset to them   2-Replace all records   0-Cancel\n";
         int choice = readIntRange("Choice: ", 0, 2);
         if (choice == 0) { printInfo("Import cancelled."); return; }
-        if (choice == 2) wasteCount = 0;
+        if (choice == 2) wasteCount = 0;  // replace: resetting the count lets new rows overwrite the old ones
     }
 
     string line, f[DS_FIELDS];
@@ -64,7 +65,8 @@ void importWasteGeneration() {
     if (noSpace > 0) printWarn(toStr(noSpace) + " rows not imported: storage limit MAX_WASTE reached.");
 }
 
-// ---------- 3. Show the waste composition of a city as colored bars ----------
+// Reads waste_composition.csv on demand and shows a city's waste mix as colored bars.
+// Blank cells show as "not reported" instead of being counted as 0.
 static void viewCityComposition() {
     printTitle("City Waste Composition");
     ifstream in(COMPOSITION_DATASET.c_str());
@@ -104,7 +106,7 @@ static void viewCityComposition() {
     else printOK(toStr(found) + " city record(s) shown.");
 }
 
-// ---------- 4. Show country treatment / recycling statistics ----------
+// Shows how a country handles its waste (recycling, landfill, open dumps...) from recycling_statistics.csv.
 static void viewCountryRecycling() {
     printTitle("Country Recycling Statistics");
     ifstream in(RECYCLING_DATASET.c_str());
@@ -138,7 +140,7 @@ static void viewCountryRecycling() {
     if (found == 0) printWarn("No country matching '" + search + "' in the dataset.");
 }
 
-// ---------- 5. Count rows in each dataset file ----------
+// Counts the data rows in a CSV file (header excluded), or returns -1 if the file is missing.
 static int countDataRows(const string& path) {
     ifstream in(path.c_str());
     if (!in.is_open()) return -1;
@@ -150,6 +152,7 @@ static int countDataRows(const string& path) {
     return rows < 0 ? 0 : rows;
 }
 
+// Lists each dataset file with its row count (or MISSING), so setup problems are easy to spot.
 static void datasetSummary() {
     printTitle("Dataset Files");
     const string files[3] = { WASTE_DATASET, COMPOSITION_DATASET, RECYCLING_DATASET };
@@ -162,7 +165,8 @@ static void datasetSummary() {
     cout << GRAY << "  Source: World Bank, What a Waste 3.0 Global Database (CC BY 4.0)" << RESET << "\n";
 }
 
-// ---------- 6. Clear records/waste_records.txt (the CSV files are never touched) ----------
+// Empties waste_records.txt after confirmation. The CSV files are never touched, so the
+// data can be imported again.
 static void clearWasteRecords() {
     printTitle("Clear Waste Records");
     if (wasteCount == 0) { printInfo("records/waste_records.txt is already empty."); return; }
@@ -174,6 +178,7 @@ static void clearWasteRecords() {
     if (saveWastes()) printOK("Cleared " + toStr(removed) + " waste records. Dataset CSV files untouched.");
 }
 
+// Menu loop for dataset management.
 void datasetMenu() {
     int choice;
     do {

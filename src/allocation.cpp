@@ -12,7 +12,8 @@
 #include "collection.h"
 #include "facility.h"
 
-// Returns the index of the facility used, or -1 if nothing fits.
+// Sends a completed collection to the first facility that accepts its category and has room.
+// Returns that facility's index or -1; verbose=false keeps auto-allocate output short.
 int allocateCollection(int ci, bool verbose) {
     CollectionRecord& c = collections[ci];
     if (!c.completed) {
@@ -29,11 +30,11 @@ int allocateCollection(int ci, bool verbose) {
                       << categoryName(c.category) << RESET << " (" << c.quantity << " t)...\n";
     int chosen = -1;
     // pass 0 = recycling-type facilities, pass 1 = landfills
-    for (int pass = 0; pass < 2 && chosen == -1; pass++) {
+    for (int pass = 0; pass < 2 && chosen == -1; pass++) {  // landfill pass runs only if pass 0 found nothing
         for (int i = 0; i < facilityCount; i++) {
             Facility& f = facilities[i];
             bool isLandfill = (f.type == "Landfill");
-            if ((pass == 0 && isLandfill) || (pass == 1 && !isLandfill)) continue;
+            if ((pass == 0 && isLandfill) || (pass == 1 && !isLandfill)) continue;  // skip facilities not meant for this pass
             if (!f.supports[c.category]) continue;
 
             double freeCap = f.capacity - f.currentLoad;
@@ -43,7 +44,7 @@ int allocateCollection(int ci, bool verbose) {
             }
             if (c.quantity <= freeCap) {
                 if (verbose) cout << GREEN << "  -> OK" << RESET << "\n";
-                chosen = i;
+                chosen = i;  // first fit wins; break stops checking the rest
                 break;
             }
             if (verbose) cout << RED << "  -> " << f.currentLoad << " + " << c.quantity << " = "
@@ -61,7 +62,7 @@ int allocateCollection(int ci, bool verbose) {
     Facility& f = facilities[chosen];
     f.currentLoad += c.quantity;
     c.allocatedFacilityId = f.id;
-    appendAllocation(c.id, f.id, (int)c.category, c.quantity);
+    appendAllocation(c.id, f.id, (int)c.category, c.quantity);  // record it in allocations.txt as history
     if (verbose) {
         printOK(toStr(c.quantity) + " t allocated to facility " + toStr(f.id) + " (" + f.name + "). New load: " +
                 toStr(f.currentLoad) + "/" + toStr(f.capacity));
@@ -70,6 +71,7 @@ int allocateCollection(int ci, bool verbose) {
     return chosen;
 }
 
+// Allocates one collection chosen by ID, and saves both files only if it worked.
 static void allocateOne() {
     printTitle("Allocate a Collection");
     int ci = findCollectionById(readInt("Collection ID to allocate: "));
@@ -80,6 +82,7 @@ static void allocateOne() {
     }
 }
 
+// Tries to allocate every completed, unallocated collection in one go and reports each result.
 static void allocateAll() {
     printTitle("Auto-allocate All Completed Collections");
     int done = 0, failed = 0;
@@ -102,6 +105,7 @@ static void allocateAll() {
     printOK(toStr(done) + " allocated, " + toStr(failed) + " could not be allocated.");
 }
 
+// Lists the facilities that accept a chosen category, so options can be checked before allocating.
 static void showCompatible() {
     printTitle("Compatible Facilities for a Category");
     int cat = readCategory();
@@ -115,9 +119,11 @@ static void showCompatible() {
     if (found == 0) printWarn("No facility accepts " + categoryName(cat) + ".");
 }
 
+// Reads allocations.txt straight from disk and prints it as a table. It is a history log,
+// so it is never loaded into an array.
 static void viewAllocationLog() {
     printTitle("Allocation History");
-    ifstream in(ALLOCATION_FILE.c_str());
+    ifstream in(ALLOCATION_FILE.c_str());  // ifstream opens a file for reading; c_str() gives the char* form it needs
     if (!in.is_open()) { printInfo("No allocations yet."); return; }
     string line, f[10];
     int rows = 0;
@@ -125,7 +131,7 @@ static void viewAllocationLog() {
     while (getline(in, line)) {
         if (trim(line).empty()) continue;
         try {
-            if (splitCSV(line, f, 10) != 4) throw invalid_argument("fields");
+            if (splitCSV(line, f, 10) != 4) throw invalid_argument("fields");  // jumps to the catch below, which skips this line
             int cat = toInt(f[2]);
             double qty = toDouble(f[3]);
             if (rows == 0) {
@@ -146,6 +152,7 @@ static void viewAllocationLog() {
     else printOK(toStr(rows) + " allocation(s), " + toStr(total) + " tons in total.");
 }
 
+// Menu loop for resource allocation.
 void allocationMenu() {
     int choice;
     do {

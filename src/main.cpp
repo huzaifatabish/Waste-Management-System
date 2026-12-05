@@ -13,7 +13,8 @@
 #include "recycling.h"
 #include "reports.h"
 
-static void printBanner() {
+// Prints the title banner once at startup so it's clear which program is running.
+static void printBanner() {  // static: this function is only visible inside this file
     cout << GREEN << BOLD
          << "\n  ==============================================================\n"
          << "     URBAN WASTE COLLECTION & RECYCLING MANAGEMENT SYSTEM\n"
@@ -21,8 +22,8 @@ static void printBanner() {
          << GRAY << "     Data: World Bank, What a Waste 3.0 (CC BY 4.0)\n" << RESET;
 }
 
-//This function displays a short summary of the records currently loaded in the program.
-//For example: Records: 25 waste | 4 collections (2 pending) | 3 facilities | 2 batches
+// Shows a one-line count of every record type above the main menu,
+// so the user can see what is loaded without opening each module.
 static void printStatusBar() {
     int pending = 0;
     for (int i = 0; i < collectionCount; i++) {
@@ -35,13 +36,15 @@ static void printStatusBar() {
          << CYAN << batchCount << RESET << " batches\n";
 }
 
+// Entry point: loads all record files, loops on the main menu until Exit is chosen,
+// then saves everything so no change is lost.
 int main() {
-    enableColors();
+    enableColors();  // must run first, or Windows prints the color codes as raw text
     printBanner();
     loadAll();
 
     int choice;
-    do {
+    do {  // do-while, because the menu has to show at least once
         printTitle("===== WASTE MANAGEMENT SYSTEM =====");
         printStatusBar();
         cout << YELLOW << "  1" << RESET << ". Dataset Management\n"

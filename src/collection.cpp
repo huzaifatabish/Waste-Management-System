@@ -8,6 +8,7 @@
 #include "collection.h"
 #include "waste.h"
 
+// Returns the array index of the collection with this ID, or -1 if there is none.
 int findCollectionById(int id) {
     for (int i = 0; i < collectionCount; i++) {
         if (collections[i].id == id) return i;
@@ -15,6 +16,7 @@ int findCollectionById(int id) {
     return -1;
 }
 
+// Highest existing collection ID + 1, shown to the user as a suggested free ID.
 static int nextCollectionId() {
     int maxId = 0;
     for (int i = 0; i < collectionCount; i++) {
@@ -23,6 +25,7 @@ static int nextCollectionId() {
     return maxId + 1;
 }
 
+// Column titles for collection tables, shared by every list and search screen.
 void printCollectionHeader() {
     cout << BOLD << WHITE << left << setw(6) << "ID" << setw(16) << "City" << setw(14) << "Zone"
          << setw(10) << "Category" << right << setw(10) << "Tons" << "  " << left << setw(8) << "Team"
@@ -30,18 +33,20 @@ void printCollectionHeader() {
     printLine(83);
 }
 
+// Prints one collection as a row, with the status colored (yellow pending, green completed).
 void printCollectionRow(const CollectionRecord& c) {
     cout << YELLOW << left << setw(6) << c.id << RESET
          << setw(16) << fit(c.city, 15) << setw(14) << fit(c.zone, 13)
          << categoryColor(c.category) << setw(10) << categoryName(c.category) << RESET
          << right << setw(10) << fixed << setprecision(1) << c.quantity << "  "
          << left << setw(8) << fit(c.team, 7)
-         << (c.completed ? GREEN : YELLOW) << setw(11) << (c.completed ? "COMPLETED" : "PENDING") << RESET;
-    if (c.allocatedFacilityId == -1) cout << GRAY << "-" << RESET;
+         << (c.completed ? GREEN : YELLOW) << setw(11) << (c.completed ? "COMPLETED" : "PENDING") << RESET;  // ternary ?: picks the color and the text in one go
+    if (c.allocatedFacilityId == -1) cout << GRAY << "-" << RESET;  // -1 = not sent to any facility yet
     else cout << CYAN << c.allocatedFacilityId << RESET;
     cout << "\n";
 }
 
+// Checks there is still room, because the array has a fixed size (MAX_COLLECTIONS).
 static bool canAddCollection() {
     if (collectionCount >= MAX_COLLECTIONS) {
         printError("Storage full (" + toStr(MAX_COLLECTIONS) + " collections).");
@@ -50,6 +55,7 @@ static bool canAddCollection() {
     return true;
 }
 
+// Asks for an ID until it is positive and not already used, so IDs stay unique.
 static int readNewCollectionId() {
     cout << GRAY << "Suggested free ID: " << nextCollectionId() << RESET << "\n";
     int id = readInt("Collection ID: ");
@@ -61,6 +67,7 @@ static int readNewCollectionId() {
     return id;
 }
 
+// Adds a collection typed in by hand. Every new collection starts PENDING and unallocated.
 static void addCollection() {
     printTitle("Add Collection");
     if (!canAddCollection()) return;
@@ -78,13 +85,14 @@ static void addCollection() {
     printOK("Collection " + toStr(c.id) + " added. Status: " + YELLOW + "PENDING" + RESET);
 }
 
-// Creates a collection that picks up (part of) an existing waste record.
+// Creates a collection from an existing waste record, copying its city, zone and category.
+// The quantity can't exceed the record's, since you can't collect more than exists.
 static void addCollectionFromWaste() {
     printTitle("Create Collection from Waste Record");
     if (!canAddCollection()) return;
     int wi = findWasteById(readInt("Waste record ID: "));
     if (wi == -1) { printError("Waste record not found."); return; }
-    const WasteRecord& w = wastes[wi];
+    const WasteRecord& w = wastes[wi];  // const reference: read the record without copying or changing it
     printWasteHeader();
     printWasteRow(w);
 
@@ -106,6 +114,7 @@ static void addCollectionFromWaste() {
     printOK("Collection " + toStr(c.id) + " created for " + w.city + ". Status: " + YELLOW + "PENDING" + RESET);
 }
 
+// Marks a pending collection as completed. This is required before it can be allocated.
 static void markCompleted() {
     printTitle("Mark Collection Completed");
     int idx = findCollectionById(readInt("Collection ID: "));
@@ -116,11 +125,12 @@ static void markCompleted() {
     printOK("Collection " + toStr(collections[idx].id) + " marked " + GREEN + "COMPLETED" + RESET + ".");
 }
 
+// Changes the team of a pending collection. Blocked once completed, so the history stays correct.
 static void assignTeam() {
     printTitle("Assign / Change Team");
     int idx = findCollectionById(readInt("Collection ID: "));
     if (idx == -1) { printError("Collection not found."); return; }
-    CollectionRecord& c = collections[idx];
+    CollectionRecord& c = collections[idx];  // reference: changing c changes the array element itself
     if (c.completed) { printError("Collection is already completed; its team cannot change."); return; }
     cout << "Current team: " << CYAN << c.team << RESET << "\n";
     c.team = readLine("New team: ");
@@ -128,10 +138,11 @@ static void assignTeam() {
     printOK("Team " + c.team + " assigned to collection " + toStr(c.id) + ".");
 }
 
+// Finds collections by city and, optionally, zone (leave zone empty to match all zones).
 static void searchCollections() {
     printTitle("Search Collections");
     string city = readLine("City (or part of it): ");
-    string zone = readLine("Zone (Enter for all zones): ", true);
+    string zone = readLine("Zone (Enter for all zones): ", true);  // true = empty input is allowed here
     int found = 0;
     double total = 0;
     for (int i = 0; i < collectionCount; i++) {
@@ -147,6 +158,7 @@ static void searchCollections() {
     else printOK(toStr(found) + " collection(s), " + toStr(total) + " tons.");
 }
 
+// Lists all, only pending or only completed collections, so one function serves three menu options.
 static void viewCollections(int filter) {   // 0 = all, 1 = pending, 2 = completed
     const string names[3] = { "All Collections", "Pending Collections", "Completed Collections" };
     printTitle(names[filter]);
@@ -162,6 +174,7 @@ static void viewCollections(int filter) {   // 0 = all, 1 = pending, 2 = complet
     if (shown == 0) printInfo("Nothing to show.");
 }
 
+// Menu loop for collection management; 0 goes back to the main menu.
 void collectionMenu() {
     int choice;
     do {

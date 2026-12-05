@@ -6,7 +6,7 @@
 #include "common.h"
 
 // ----- Safe input (all input goes through getline) -----
-string readLine(const string& prompt, bool allowEmpty = false);
+string readLine(const string& prompt, bool allowEmpty = false);  // default argument: callers can leave allowEmpty out
 int    readInt(const string& prompt);
 int    readIntRange(const string& prompt, int low, int high);
 double readPositiveDouble(const string& prompt);      // > 0

@@ -9,10 +9,12 @@
 #include "utils.h"
 #include "storage.h"
 
-const int MAX_FIELDS = 20;
+const int MAX_FIELDS = 20;  // more than the widest line needs (facilities have 13 fields)
 
 // ======================= Loading =======================
 
+// Reads waste_records.txt into wastes[]. Badly formatted lines are skipped and counted
+// instead of crashing the program.
 static void loadWastes() {
     ifstream in(WASTE_FILE.c_str());
     if (!in.is_open()) return;              // first run: file does not exist yet
@@ -22,7 +24,7 @@ static void loadWastes() {
         if (trim(line).empty()) continue;
         if (wasteCount >= MAX_WASTE) { printWarn("Waste storage full, extra lines ignored."); break; }
         try {
-            if (splitCSV(line, f, MAX_FIELDS) != 5)
+            if (splitCSV(line, f, MAX_FIELDS) != 5)  // a waste line must have exactly 5 fields
              throw invalid_argument("wrong field count");
             WasteRecord w;
             w.id = toInt(f[0]);
@@ -30,7 +32,7 @@ static void loadWastes() {
             w.zone = f[2];
             int c = toInt(f[3]);
             if (c < 0 || c >= NUM_CATEGORIES) throw invalid_argument("bad category");
-            w.category = (Category)c;
+            w.category = (Category)c;  // cast the stored number back into the enum
             w.quantity = toDouble(f[4]);
             wastes[wasteCount++] = w;
         } catch (invalid_argument&) {
@@ -40,6 +42,7 @@ static void loadWastes() {
     if (bad > 0) printWarn(toStr(bad) + " bad line(s) skipped in " + WASTE_FILE);
 }
 
+// Reads collection_records.txt into collections[].
 static void loadCollections() {
     ifstream in(COLLECTION_FILE.c_str());
     if (!in.is_open()) return;
@@ -59,7 +62,7 @@ static void loadCollections() {
             c.category = (Category)cat;
             c.quantity = toDouble(f[4]);
             c.team = f[5];
-            c.completed = (toInt(f[6]) == 1);
+            c.completed = (toInt(f[6]) == 1);  // the file stores 1/0; convert it to true/false
             c.allocatedFacilityId = toInt(f[7]);
             collections[collectionCount++] = c;
         } catch (invalid_argument&) {
@@ -69,6 +72,7 @@ static void loadCollections() {
     if (bad > 0) printWarn(toStr(bad) + " bad line(s) skipped in " + COLLECTION_FILE);
 }
 
+// Reads facilities.txt. The last 7 fields are 1/0 flags for the categories a facility accepts.
 static void loadFacilities() {
     ifstream in(FACILITY_FILE.c_str());
     if (!in.is_open()) return;
@@ -78,7 +82,7 @@ static void loadFacilities() {
         if (trim(line).empty()) continue;
         if (facilityCount >= MAX_FACILITIES) break;
         try {
-            if (splitCSV(line, f, MAX_FIELDS) != 6 + NUM_CATEGORIES) throw invalid_argument("wrong field count");
+            if (splitCSV(line, f, MAX_FIELDS) != 6 + NUM_CATEGORIES) throw invalid_argument("wrong field count");  // 6 normal fields + 7 category flags
             Facility fac;
             fac.id = toInt(f[0]);
             fac.name = f[1];
@@ -97,6 +101,7 @@ static void loadFacilities() {
     if (bad > 0) printWarn(toStr(bad) + " bad line(s) skipped in " + FACILITY_FILE);
 }
 
+// Reads recycling_records.txt into batches[].
 static void loadBatches() {
     ifstream in(RECYCLING_FILE.c_str());
     if (!in.is_open()) return;
@@ -124,8 +129,9 @@ static void loadBatches() {
     if (bad > 0) printWarn(toStr(bad) + " bad line(s) skipped in " + RECYCLING_FILE);
 }
 
+// Called once at startup: resets every count, then loads all record files into memory.
 void loadAll() {
-    wasteCount = collectionCount = facilityCount = batchCount = 0;
+    wasteCount = collectionCount = facilityCount = batchCount = 0;  // chained assignment sets all four to 0
     loadWastes();
     loadCollections();
     loadFacilities();
@@ -136,27 +142,31 @@ void loadAll() {
 
 // ======================= Saving =======================
 
+// Opens a file for writing with 2-decimal number format. Prints a clear error if it fails,
+// which usually means the program was started from the wrong folder.
 static bool openForWrite(ofstream& out, const string& path) {
-    out.open(path.c_str());
+    out.open(path.c_str());  // opening for writing wipes the old content first
     if (!out.is_open()) {
         printError("Cannot write " + path + ". Run the program from the project folder "
                    "(the one that contains records/).");
         return false;
     }
-    out << fixed << setprecision(2);
+    out << fixed << setprecision(2);  // every number in the files gets exactly 2 decimals
     return true;
 }
 
+// Rewrites waste_records.txt from the array, one comma-separated line per record.
 bool saveWastes() {
     ofstream out;
     if (!openForWrite(out, WASTE_FILE)) return false;
     for (int i = 0; i < wasteCount; i++) {
         const WasteRecord& w = wastes[i];
-        out << w.id << ',' << w.city << ',' << w.zone << ',' << (int)w.category << ',' << w.quantity << '\n';
+        out << w.id << ',' << w.city << ',' << w.zone << ',' << (int)w.category << ',' << w.quantity << '\n';  // enum written as its number
     }
     return true;
 }
 
+// Rewrites collection_records.txt; completed is written as 1 or 0.
 bool saveCollections() {
     ofstream out;
     if (!openForWrite(out, COLLECTION_FILE)) return false;
@@ -168,6 +178,7 @@ bool saveCollections() {
     return true;
 }
 
+// Rewrites facilities.txt, with the 7 accepted-category flags at the end of each line.
 bool saveFacilities() {
     ofstream out;
     if (!openForWrite(out, FACILITY_FILE)) return false;
@@ -181,6 +192,7 @@ bool saveFacilities() {
     return true;
 }
 
+// Rewrites recycling_records.txt from the batches[] array.
 bool saveBatches() {
     ofstream out;
     if (!openForWrite(out, RECYCLING_FILE)) return false;
@@ -192,17 +204,18 @@ bool saveBatches() {
     return true;
 }
 
+// Saves every file (used on exit). Keeps going if one file fails, and reports overall success.
 bool saveAll() {
     bool ok = saveWastes();
-    ok = saveCollections() && ok;
+    ok = saveCollections() && ok;  // call save first so a failure never skips the remaining saves
     ok = saveFacilities() && ok;
     ok = saveBatches() && ok;
     return ok;
 }
 
-// Allocations are a history log, so new lines are appended (ios::app), never rewritten.
+// Adds one line to allocations.txt. It's a history log, so lines are only ever appended.
 void appendAllocation(int collectionId, int facilityId, int category, double quantity) {
-    ofstream out(ALLOCATION_FILE.c_str(), ios::app);
+    ofstream out(ALLOCATION_FILE.c_str(), ios::app);  // ios::app = append mode, writes at the end of the file
     if (!out.is_open()) {
         printError("Cannot write " + ALLOCATION_FILE);
         return;

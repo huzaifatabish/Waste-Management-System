@@ -9,6 +9,7 @@
 #include "recycling.h"
 #include "facility.h"
 
+// Returns the array index of the batch with this ID, or -1 if not found.
 int findBatchById(int id) {
     for (int i = 0; i < batchCount; i++) {
         if (batches[i].batchId == id) return i;
@@ -16,11 +17,13 @@ int findBatchById(int id) {
     return -1;
 }
 
+// Share of processed waste that was actually recovered: recovered / processed x 100.
 double recoveryRate(const RecyclingBatch& b) {
     if (b.processed == 0) return 0;                  // avoid division by zero
     return b.recovered / b.processed * 100.0;
 }
 
+// Column titles for batch tables.
 static void printBatchHeader() {
     cout << BOLD << WHITE << left << setw(7) << "Batch" << setw(10) << "Facility" << setw(10) << "Category"
          << right << setw(11) << "Received" << setw(11) << "Processed" << setw(11) << "Recovered"
@@ -28,12 +31,14 @@ static void printBatchHeader() {
     printLine(81);
 }
 
+// Green for a good recovery rate (70%+), yellow for average, red for poor.
 static string rateColor(double rate) {
     if (rate >= 70) return GREEN;
     if (rate >= 40) return YELLOW;
     return RED;
 }
 
+// Prints one batch as a row. Remaining (received - processed) is calculated here, not stored.
 static void printBatchRow(const RecyclingBatch& b) {
     double rate = recoveryRate(b);
     cout << YELLOW << left << setw(7) << b.batchId << RESET << CYAN << setw(10) << b.facilityId << RESET
@@ -44,6 +49,8 @@ static void printBatchRow(const RecyclingBatch& b) {
          << rateColor(rate) << setw(8) << setprecision(2) << rate << " %" << RESET << "\n";
 }
 
+// Records a batch, enforcing recovered <= processed <= received <= facility load,
+// then lowers the facility's load because processed waste has left it.
 static void addBatch() {
     printTitle("Record Recycling Batch");
     if (batchCount >= MAX_BATCHES) { printError("Storage full."); return; }
@@ -91,7 +98,7 @@ static void addBatch() {
 
     batches[batchCount++] = b;
     f.currentLoad -= b.processed;                    // processed waste leaves the facility
-    if (f.currentLoad < 0) f.currentLoad = 0;
+    if (f.currentLoad < 0) f.currentLoad = 0;  // safety: decimal rounding must never leave a negative load
     saveBatches();
     saveFacilities();
 
@@ -104,6 +111,7 @@ static void addBatch() {
     cout << "     Facility load: " << f.currentLoad << " / " << f.capacity << " t\n";
 }
 
+// Lists all batches, or one facility's (-1 means all), with totals and the overall rate.
 static void viewBatches(int facilityId) {           // facilityId = -1 means all
     printTitle(facilityId == -1 ? "All Recycling Batches" : "Batches of Facility " + toStr(facilityId));
     int shown = 0;
@@ -125,6 +133,7 @@ static void viewBatches(int facilityId) {           // facilityId = -1 means all
          << rateColor(rate) << setw(8) << setprecision(2) << rate << " %" << RESET << "\n";
 }
 
+// Menu loop for recycling operations.
 void recyclingMenu() {
     int choice;
     do {
