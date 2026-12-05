@@ -97,8 +97,6 @@
 97,Banja Luka,Bosnia and Herzegovina,0,6852.80
 98,Banja Luka,Bosnia and Herzegovina,1,15392.10
 99,Banja Luka,Bosnia and Herzegovina,2,2321.90
-<<<<<<< HEAD
-=======
 100,Banja Luka,Bosnia and Herzegovina,3,4525.00
 101,Banja Luka,Bosnia and Herzegovina,4,18491.90
 102,Sarajevo,Bosnia and Herzegovina,0,28373.40
@@ -993,4 +991,3 @@
 991,Santa Ana,El Salvador,2,5810.30
 992,Santa Ana,El Salvador,3,939.40
 993,Santa Ana,El Salvador,4,43899.30
->>>>>>> e7ccef21bbe900bf56949916d7d2717048977612
