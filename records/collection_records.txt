@@ -4,3 +4,6 @@
 4,Karachi,Clifton,2,80.00,Team-A,1,1
 5,Lahore,Model Town,1,35.25,Team-B,1,-1
 6,Islamabad,G-9,3,25.00,Team-C,0,-1
+123456,utah,salt lake,0,150.00,T-04,1,-1
+3434,rwp,middle,0,1200.00,1,0,-1
+4356,o,j,5,890.00,9,0,-1

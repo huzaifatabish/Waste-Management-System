@@ -1,3 +1,10 @@
 
   RECYCLING TOTALS AND EFFICIENCY BY FACILITY  
-No recycling batches recorded.
+ID    Facility                   Batches   Received  Processed  Recovered      Rate
+-----------------------------------------------------------------------------------
+1     GreenCycle Recycling Hub         2      125.5       80.0       69.0   86.25 %
+2     EcoCompost Plant                 1      120.0       40.0       30.0   75.00 %
+3     Metro Sorting Center             1       18.8        8.0        5.0   62.50 %
+-----------------------------------------------------------------------------------
+All facilities                                264.2      128.0      104.0   81.25 %
+Waste still unprocessed in batches: 136.2 t

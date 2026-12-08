@@ -79,7 +79,10 @@ static void viewCityComposition() {
     int found = 0;
     while (getline(in, line)) {
         int n = splitCSV(line, f, DS_FIELDS);
-        if (n < 12 || !containsIgnoreCase(f[0], search)) continue;
+        if (n < 12 || !containsIgnoreCase(f[0], search))
+         continue;
+         //Ignore case checks the availability of desired entity while ignoring its order.
+         //string::npos indicates that string was not found
         found++;
         cout << "\n" << BOLD << WHITE << f[0] << ", " << f[1] << RESET << GRAY << "  (" << f[2] << ")" << RESET << "\n";
         cout << "  Population: " << YELLOW << (f[3].empty() ? "n/a" : f[3]) << RESET

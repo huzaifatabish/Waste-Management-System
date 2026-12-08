@@ -138,6 +138,39 @@ static void assignTeam() {
     printOK("Team " + c.team + " assigned to collection " + toStr(c.id) + ".");
 }
 
+// Deletes a collection that has not been allocated yet. Allocated collections are blocked,
+// because their tons are already part of a facility's load and listed in allocations.txt.
+static void deleteCollection() {
+    printTitle("Delete Collection");
+    if (collectionCount == 0) { printInfo("No collections yet."); return; }
+
+    int id = readInt("Collection ID: ");
+    int idx = findCollectionById(id);
+    if (idx == -1) { printError("Collection " + toStr(id) + " not found."); return; }
+
+    const CollectionRecord& c = collections[idx];
+    printCollectionHeader();
+    printCollectionRow(c);
+
+    if (c.allocatedFacilityId != -1) {
+        printError("Cannot delete: collection is allocated to facility " + toStr(c.allocatedFacilityId) +
+                   " and its waste is part of that facility's load.");
+        return;
+    }
+    if (!readYesNo(RED + "Delete collection " + toStr(id) + "?" + RESET)) {
+        printInfo("Deletion cancelled.");
+        return;
+    }
+
+    for (int i = idx; i < collectionCount - 1; i++) {  // close the gap in the array
+        collections[i] = collections[i + 1];
+    }
+    collectionCount--;
+
+    if (saveCollections()) printOK("Collection " + toStr(id) + " deleted.");
+    else printError("Collection removed from memory, but saving collection_records.txt failed.");
+}
+
 // Finds collections by city and, optionally, zone (leave zone empty to match all zones).
 static void searchCollections() {
     printTitle("Search Collections");
@@ -187,8 +220,9 @@ void collectionMenu() {
              << YELLOW << "  6" << RESET << ". View all\n"
              << YELLOW << "  7" << RESET << ". View pending only\n"
              << YELLOW << "  8" << RESET << ". View completed only\n"
+             << RED    << "  9" << RESET << ". Delete collection\n"
              << YELLOW << "  0" << RESET << ". Back\n";
-        choice = readIntRange("Enter choice: ", 0, 8);
+        choice = readIntRange("Enter choice: ", 0, 9);
         switch (choice) {
             case 1: addCollection(); break;
             case 2: addCollectionFromWaste(); break;
@@ -198,6 +232,7 @@ void collectionMenu() {
             case 6: viewCollections(0); break;
             case 7: viewCollections(1); break;
             case 8: viewCollections(2); break;
+            case 9: deleteCollection(); break;
         }
     } while (choice != 0);
 }

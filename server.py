@@ -316,6 +316,20 @@ def complete_collection(cid):
     return {"message": "Collection %d marked COMPLETED." % cid}
 
 
+def delete_collection(cid):
+    """Same rule as collection.cpp: allocated collections are part of a facility's load, so they stay."""
+    cs = load_collections()
+    i = find(cs, cid)
+    if i == -1:
+        raise ApiError("Collection %d not found." % cid)
+    if cs[i]["allocatedFacilityId"] != -1:
+        raise ApiError("Cannot delete: collection is allocated to facility %d and its waste is part of "
+                       "that facility's load." % cs[i]["allocatedFacilityId"])
+    cs.pop(i)
+    save_collections(cs)
+    return {"message": "Collection %d deleted." % cid}
+
+
 def add_facility(body):
     fs = load_facilities()
     if len(fs) >= MAX_FACILITIES:
@@ -452,6 +466,7 @@ ROUTES = [
     ("DELETE", r"^/api/waste/(\d+)$",               lambda m, b: delete_waste(int(m.group(1)))),
     ("POST",   r"^/api/collections$",               lambda m, b: add_collection(b)),
     ("POST",   r"^/api/collections/(\d+)/complete$", lambda m, b: complete_collection(int(m.group(1)))),
+    ("DELETE", r"^/api/collections/(\d+)$",         lambda m, b: delete_collection(int(m.group(1)))),
     ("POST",   r"^/api/facilities$",                lambda m, b: add_facility(b)),
     ("DELETE", r"^/api/facilities/(\d+)$",          lambda m, b: delete_facility(int(m.group(1)))),
     ("POST",   r"^/api/allocate$",                  lambda m, b: allocate(b)),

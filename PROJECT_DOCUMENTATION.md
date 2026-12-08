@@ -213,7 +213,7 @@ After every change, the GUI reloads all data from the server, so the screen alwa
 
 - **Dashboard:** five headline figures (waste tracked, cities, collections, facility utilisation, recovery rate), category donut chart, top-10 cities chart, collection pipeline, facility capacity bars, recent recycling batches
 - **Waste Records:** search, category filter, sorting, pagination (25 per page), add/edit/delete
-- **Collections:** status filter tabs with counts, create, mark completed, allocate
+- **Collections:** status filter tabs with counts, create, mark completed, allocate, delete (unallocated only)
 - **Facilities:** cards with utilisation bar, capacity/load/free, accepted categories, add/delete
 - **Allocations:** history table, tons allocated, % diverted from landfill, single or bulk allocation
 - **Recycling:** totals, per-batch recovery rate bars, log a new batch
@@ -232,6 +232,7 @@ These rules are enforced by both the console app and the GUI server:
 | 2 | A new collection always starts as **PENDING** and **unallocated**. |
 | 3 | A collection's team can only be changed while it is **pending**. |
 | 4 | A collection must be **COMPLETED** before allocation, and can be allocated **only once**. |
+| 4a | A collection can be deleted only while it is **unallocated** (pending or completed). |
 | 5 | Allocation picks the **first** facility that accepts the category and where `currentLoad + quantity ≤ capacity`. |
 | 6 | **Recycling, composting and sorting** facilities are tried first; **landfills** are only a last resort. |
 | 7 | Landfills accept **every** category. Other facilities must accept **at least one**. |
@@ -395,6 +396,7 @@ No functions. `common.h` defines the `Category` enum, the four structs (`WasteRe
 | `assignTeam()` *(internal)* | Changes the team of a pending collection. |
 | `searchCollections()` *(internal)* | Finds collections by city and optionally zone. |
 | `viewCollections(filter)` *(internal)* | Lists all, pending-only or completed-only collections. |
+| `deleteCollection()` *(internal)* | Deletes a collection after confirmation; blocked if it is already allocated to a facility. |
 | `collectionMenu()` | Menu loop for collection management. |
 
 ### 8.8 `facility.cpp`: facility management (Module 2)
@@ -467,7 +469,7 @@ No functions. `common.h` defines the `Category` enum, the four structs (`WasteRe
 | `append_allocation` | Appends one line to the allocation log. |
 | `next_id`, `find`, `resolve_id` | Find records, suggest the next free ID, reject duplicate IDs. |
 | `add_waste`, `update_waste`, `delete_waste`, `clear_wastes` | Waste record actions. |
-| `add_collection`, `complete_collection` | Collection actions. |
+| `add_collection`, `complete_collection`, `delete_collection` | Collection actions with the same rules as `collection.cpp`. |
 | `add_facility`, `delete_facility` | Facility actions with the same rules as `facility.cpp`. |
 | `_allocate`, `allocate` | The same two-pass allocation algorithm as `allocation.cpp`, for one or all collections. |
 | `add_batch` | Records a recycling batch with the same checks as `recycling.cpp`. |
@@ -483,7 +485,7 @@ No functions. `common.h` defines the `Category` enum, the four structs (`WasteRe
 | Aggregation | `categoryTotals`, `groupTotals`, `collGroups`, `recycTotals`, `recyclingByFacility` | Calculate totals for the dashboard, pages and reports. |
 | Pages | `renderDashboard`, `filterWaste`, `renderWasteTable`, `renderCollections`, `renderFacilities`, `renderAllocations`, `renderRecycling`, `renderReports`, `renderGroupReport`, `renderDataSources` | Draw each page's figures and tables. |
 | Forms | `openWasteForm`, `openCollectionForm`, `openFacilityForm`, `openAllocateForm`, `openBatchForm`, `openForm`, `confirmDialog` | Add/edit forms with validation, plus confirmation dialogs. |
-| Actions | `deleteWaste`, `clearAllWaste`, `completeCollection`, `allocateCollection`, `deleteFacility` | Send changes to the server. |
+| Actions | `deleteWaste`, `clearAllWaste`, `completeCollection`, `allocateCollection`, `deleteCollection`, `deleteFacility` | Send changes to the server. |
 | Charts | `drawDashboardCharts`, `drawReportChart`, `hBar`, `makeChart` | Build the Chart.js charts. |
 
 ---

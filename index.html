@@ -1145,6 +1145,7 @@ function renderCollections() {
       <td class="r">
         ${r.status === 'PENDING' ? `<button class="btn btn-sm" onclick="completeCollection(${r.id})">Mark completed</button>` : ''}
         ${r.status === 'COMPLETED' ? `<button class="btn btn-sm btn-primary" onclick="allocateCollection(${r.id})">Allocate</button>` : ''}
+        ${r.status !== 'ALLOCATED' ? `<button class="icon-btn danger" title="Delete collection" onclick="deleteCollection(${r.id})">${icon('trash')}</button>` : ''}
       </td>
     </tr>`).join('')
     : emptyRow(8, 'No collections', collFilter ? 'Nothing with this status.' : 'Create one with "New collection".'));
@@ -1169,6 +1170,10 @@ async function completeCollection(id) {
   save('POST', `/api/collections/${id}/complete`);
 }
 function allocateCollection(id) { save('POST', '/api/allocate', { collectionId: id }); }
+async function deleteCollection(id) {
+  if (!await confirmDialog('Delete collection?', `Collection #${id} will be permanently removed.`, 'Delete', true)) return;
+  save('DELETE', '/api/collections/' + id);
+}
 
 // =====================================================================
 //  Facilities
