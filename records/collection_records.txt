@@ -4,3 +4,4 @@
 4,Karachi,Clifton,2,80.00,Team-A,1,1
 5,Lahore,Model Town,1,35.25,Team-B,1,1
 6,Islamabad,G-9,3,25.00,Team-C,1,1
+8,rwp,middle east,3,1230.00,t-7,0,-1
