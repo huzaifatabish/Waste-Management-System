@@ -53,6 +53,14 @@ struct RecyclingBatch {
     double recovered;         // remaining = received - processed (computed, not stored)
 };
 
+// Nested structure: a FacilitySummary holds a whole Facility as one of its fields,
+// plus values worked out from it (used by the facility x category report).
+struct FacilitySummary {
+    Facility facility;     // nested struct (a copy of the facility being summarised)
+    double   usedPercent;  // currentLoad / capacity x 100
+    double   freeSpace;    // capacity - currentLoad, in tons
+};
+
 // Global arrays (defined once in globals.cpp) 
 extern WasteRecord      wastes[MAX_WASTE];  // extern = declaration only, so every .cpp shares the same array
 extern int              wasteCount;

@@ -18,9 +18,10 @@ int findBatchById(int id) {
 }
 
 // Share of processed waste that was actually recovered: recovered / processed x 100.
-double recoveryRate(const RecyclingBatch& b) {
-    if (b.processed == 0) return 0;                  // avoid division by zero
-    return b.recovered / b.processed * 100.0;
+// b = const pointer to the batch (read only).
+double recoveryRate(const RecyclingBatch* b) {
+    if (b->processed == 0) return 0;                 // avoid division by zero
+    return b->recovered / b->processed * 100.0;
 }
 
 // Column titles for batch tables.
@@ -40,7 +41,7 @@ static string rateColor(double rate) {
 
 // Prints one batch as a row. Remaining (received - processed) is calculated here, not stored.
 static void printBatchRow(const RecyclingBatch& b) {
-    double rate = recoveryRate(b);
+    double rate = recoveryRate(&b);
     cout << YELLOW << left << setw(7) << b.batchId << RESET << CYAN << setw(10) << b.facilityId << RESET
          << categoryColor(b.category) << setw(10) << categoryName(b.category) << RESET
          << right << fixed << setprecision(1)
@@ -102,7 +103,7 @@ static void addBatch() {
     saveBatches();
     saveFacilities();
 
-    double rate = recoveryRate(b);
+    double rate = recoveryRate(&b);
     printOK("Batch " + toStr(b.batchId) + " saved.");
     cout << "     Remaining:     " << fixed << setprecision(1) << (b.received - b.processed) << " t   ("
          << b.received << " - " << b.processed << ")\n";

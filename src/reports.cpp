@@ -9,6 +9,7 @@
 #include "utils.h"
 #include "reports.h"
 #include "recycling.h"
+#include "facility.h"
 
 // Returns the color code only when printing to the screen, so the saved .txt reports
 // don't fill up with escape codes.
@@ -235,6 +236,85 @@ static void allReports() {
     runReport("reports/recycling_report.txt", recyclingReportBody);
 }
 
+// Finds the biggest value in a rows x cols table using pointer arithmetic only (no [ ]).
+// m = the table; the position of the biggest value is written back through row and col.
+static void findMaxCell(double** m, int rows, int cols, int* row, int* col) {
+    *row = 0;
+    *col = 0;
+    for (int i = 0; i < rows; i++) {
+        for (int j = 0; j < cols; j++) {
+            if (*(*(m + i) + j) > *(*(m + *row) + *col)) {  // *(*(m + i) + j) means m[i][j]
+                *row = i;
+                *col = j;
+            }
+        }
+    }
+}
+
+// Adds up every value of a rows x cols table, using pointer arithmetic only (no [ ]).
+// m = the table, rows/cols = its size.
+static double matrixTotal(double** m, int rows, int cols) {
+    double total = 0;
+    for (int i = 0; i < rows; i++) {
+        for (int j = 0; j < cols; j++) total += *(*(m + i) + j);
+    }
+    return total;
+}
+
+// Table of tons allocated: one row per facility, one column per category.
+// Shows the total of every row and column and the busiest facility/category pair.
+static void facilityCategoryMatrix() {
+    printTitle("Facility x Category Matrix (tons allocated)");
+    if (facilityCount == 0) { printInfo("No facilities yet."); return; }
+
+    double** m = new double*[facilityCount];          // 2D array sized at run time
+    for (int i = 0; i < facilityCount; i++) m[i] = new double[NUM_CATEGORIES]();  // () sets all to 0
+
+    for (int k = 0; k < collectionCount; k++) {
+        int fi = findFacilityById(collections[k].allocatedFacilityId);  // -1 if not allocated
+        if (fi != -1) m[fi][collections[k].category] += collections[k].quantity;
+    }
+
+    cout << BOLD << left << setw(8) << "Facility";
+    for (int c = 0; c < NUM_CATEGORIES; c++) cout << right << setw(9) << fit(categoryName(c), 8);
+    cout << setw(9) << "Total" << RESET << "\n";
+    double colTotal[NUM_CATEGORIES] = { 0 };
+    for (int i = 0; i < facilityCount; i++) {
+        double rowTotal = 0;
+        cout << YELLOW << left << setw(8) << facilities[i].id << RESET << right << fixed << setprecision(1);
+        for (int c = 0; c < NUM_CATEGORIES; c++) {
+            cout << setw(9) << m[i][c];
+            rowTotal += m[i][c];
+            colTotal[c] += m[i][c];
+        }
+        cout << setw(9) << rowTotal << "\n";
+    }
+    cout << BOLD << left << setw(8) << "Total" << right;
+    for (int c = 0; c < NUM_CATEGORIES; c++) cout << setw(9) << colTotal[c];
+    cout << RESET << "\n";
+    cout << "Grand total: " << matrixTotal(m, facilityCount, NUM_CATEGORIES) << " t\n";
+
+    int row, col;
+    findMaxCell(m, facilityCount, NUM_CATEGORIES, &row, &col);
+    if (m[row][col] > 0) {
+        printInfo("Largest flow: facility " + toStr(facilities[row].id) + " receives " +
+                  toStr(m[row][col]) + " t of " + categoryName(col) + ".");
+    }
+
+    Facility* fullest = findFullestFacility();     // may be nullptr, so check before using it
+    if (fullest != nullptr) {
+        FacilitySummary fs;                          // nested struct: fs.facility is a Facility
+        fs.facility = *fullest;
+        fs.usedPercent = fs.facility.currentLoad / fs.facility.capacity * 100.0;
+        fs.freeSpace = fs.facility.capacity - fs.facility.currentLoad;
+        printInfo("Fullest facility: " + fs.facility.name + " is " + toStr(fs.usedPercent) + "% full, " +
+                  toStr(fs.freeSpace) + " t free.");
+    }
+
+    for (int i = 0; i < facilityCount; i++) delete[] m[i];  // free the rows first,
+    delete[] m;                                              // then the array of row pointers
+}
+
 // Menu loop for reports and analytics.
 void reportsMenu() {
     int choice;
@@ -247,8 +327,9 @@ void reportsMenu() {
              << YELLOW << "  5" << RESET << ". Pending / completed collections\n"
              << YELLOW << "  6" << RESET << ". Recycling totals and efficiency by facility\n"
              << YELLOW << "  7" << RESET << ". Generate and save ALL reports\n"
+             << YELLOW << "  8" << RESET << ". Facility x category matrix\n"
              << YELLOW << "  0" << RESET << ". Back\n";
-        choice = readIntRange("Enter choice: ", 0, 7);
+        choice = readIntRange("Enter choice: ", 0, 8);
         switch (choice) {
             case 1: groupReport(true); break;
             case 2: groupReport(false); break;
@@ -257,6 +338,7 @@ void reportsMenu() {
             case 5: runReport("reports/collection_report.txt", collectionReportBody); break;
             case 6: runReport("reports/recycling_report.txt", recyclingReportBody); break;
             case 7: allReports(); break;
+            case 8: facilityCategoryMatrix(); break;
         }
     } while (choice != 0);
 }

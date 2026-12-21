@@ -26,8 +26,8 @@ static void printBanner() {  // static: this function is only visible inside thi
 // so the user can see what is loaded without opening each module.
 static void printStatusBar() {
     int pending = 0;
-    for (int i = 0; i < collectionCount; i++) {
-        if (!collections[i].completed) pending++; // Accesses the completed field of the current collection record.
+    for (CollectionRecord* p = collections; p < collections + collectionCount; p++) {  // moving pointer
+        if (!p->completed) pending++;  // -> reads the completed field of the record p points to
     }
     cout << GRAY << "  Records: " << RESET
          << CYAN << wasteCount << RESET << " waste | "

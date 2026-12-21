@@ -114,6 +114,27 @@ static void addCollectionFromWaste() {
     printOK("Collection " + toStr(c.id) + " created for " + w.city + ". Status: " + YELLOW + "PENDING" + RESET);
 }
 
+// Returns a pointer to the first pending collection in collections[], or nullptr if there is none.
+CollectionRecord* findFirstPending() {
+    for (CollectionRecord* p = collections; p < collections + collectionCount; p++) {
+        if (!p->completed) return p;
+    }
+    return nullptr;
+}
+
+// Shows the first pending collection and, if the user agrees, marks it completed through the pointer.
+static void completeNextPending() {
+    printTitle("Complete Next Pending Collection");
+    CollectionRecord* p = findFirstPending();
+    if (p == nullptr) { printInfo("No pending collections."); return; }   // always check for nullptr
+    printCollectionHeader();
+    printCollectionRow(*p);
+    if (!readYesNo("Mark this collection completed?")) { printInfo("No changes made."); return; }
+    p->completed = true;
+    saveCollections();
+    printOK("Collection " + toStr(p->id) + " marked COMPLETED.");
+}
+
 // Marks a pending collection as completed. This is required before it can be allocated.
 static void markCompleted() {
     printTitle("Mark Collection Completed");
@@ -221,8 +242,9 @@ void collectionMenu() {
              << YELLOW << "  7" << RESET << ". View pending only\n"
              << YELLOW << "  8" << RESET << ". View completed only\n"
              << RED    << "  9" << RESET << ". Delete collection\n"
+             << YELLOW << " 10" << RESET << ". Complete next pending collection\n"
              << YELLOW << "  0" << RESET << ". Back\n";
-        choice = readIntRange("Enter choice: ", 0, 9);
+        choice = readIntRange("Enter choice: ", 0, 10);
         switch (choice) {
             case 1: addCollection(); break;
             case 2: addCollectionFromWaste(); break;
@@ -233,6 +255,7 @@ void collectionMenu() {
             case 7: viewCollections(1); break;
             case 8: viewCollections(2); break;
             case 9: deleteCollection(); break;
+            case 10: completeNextPending(); break;
         }
     } while (choice != 0);
 }

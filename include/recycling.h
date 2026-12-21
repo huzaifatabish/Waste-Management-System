@@ -7,6 +7,6 @@
 
 void   recyclingMenu();
 int    findBatchById(int id);
-double recoveryRate(const RecyclingBatch& b);
+double recoveryRate(const RecyclingBatch* b);
 
 #endif

@@ -18,6 +18,18 @@ int findFacilityById(int id) {
     return -1;
 }
 
+// Returns a pointer to the facility with the highest usage (load / capacity),
+// or nullptr when there are no facilities. The pointer points into the facilities[] array.
+Facility* findFullestFacility() {
+    Facility* best = nullptr;
+    for (Facility* p = facilities; p < facilities + facilityCount; p++) {  // moving pointer walks the array
+        if (best == nullptr || p->currentLoad / p->capacity > best->currentLoad / best->capacity) {
+            best = p;
+        }
+    }
+    return best;
+}
+
 // Builds a short list of accepted categories (first 3 letters each) to fit the table's last column.
 static string supportedList(const Facility& f) {
     string list;
@@ -48,16 +60,16 @@ void printFacilityRow(const Facility& f) {
          << percentColor(used) << setw(7) << used << "%" << RESET << "  " << supportedList(f) << "\n";
 }
 
-// Asks y/n for each category until at least one is accepted. Takes Facility& so the
-// answers are written straight into the caller's facility.
-static void readSupportedCategories(Facility& f) {
+// Asks y/n for each category until at least one is accepted. f is a pointer to the
+// caller's facility, so the answers are written straight into it.
+static void readSupportedCategories(Facility* f) {
     bool any;
     do {
         any = false;
         cout << "Supported categories:\n";
         for (int c = 0; c < NUM_CATEGORIES; c++) {
-            f.supports[c] = readYesNo("  " + categoryColor(c) + categoryName(c) + RESET);
-            if (f.supports[c]) any = true;
+            f->supports[c] = readYesNo("  " + categoryColor(c) + categoryName(c) + RESET);
+            if (f->supports[c]) any = true;
         }
         if (!any) printError("A facility must accept at least one category.");
     } while (!any);  // ask the whole round again if nothing was picked
@@ -92,7 +104,7 @@ static void addFacility() {
         for (int c = 0; c < NUM_CATEGORIES; c++) f.supports[c] = true;
         printInfo("Landfills accept every category (used only when no recycling option fits).");
     } else {
-        readSupportedCategories(f);
+        readSupportedCategories(&f);
         if (f.type == "Composting" && !f.supports[ORGANIC]) {
             printWarn("A composting facility that does not accept Organic waste is unusual.");
         }
@@ -213,7 +225,7 @@ static void updateFacility() {
         }
         case 4:
             if (f.type == "Landfill") { printInfo("Landfills always accept every category."); return; }
-            readSupportedCategories(f);
+            readSupportedCategories(&f);
             break;
     }
     saveFacilities();

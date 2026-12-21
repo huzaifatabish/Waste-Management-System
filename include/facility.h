@@ -7,6 +7,7 @@
 
 void facilityMenu();
 int  findFacilityById(int id);
+Facility* findFullestFacility();   // pointer to the fullest facility, nullptr if none
 void printFacilityHeader();
 void printFacilityRow(const Facility& f);
 
