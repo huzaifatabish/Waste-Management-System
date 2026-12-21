@@ -991,3 +991,5 @@
 991,Santa Ana,El Salvador,2,5810.30
 992,Santa Ana,El Salvador,3,939.40
 993,Santa Ana,El Salvador,4,43899.30
+1000,rawalpindi,northern,6,122222.00
+9800,raw,eastern,6,56.00
