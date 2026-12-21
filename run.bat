@@ -1,6 +1,10 @@
 @echo off
-REM Runs the program from the project folder so records/, datasets/ and reports/ are found.
+REM Rebuilds (so new code changes are used), then runs the program from the project folder.
 cd /d "%~dp0"
-if not exist wms.exe call build.bat
+call build.bat
+if errorlevel 1 (
+    pause
+    exit /b 1
+)
 wms.exe
 pause
