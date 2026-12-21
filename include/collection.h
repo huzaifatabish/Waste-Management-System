@@ -7,6 +7,7 @@
 
 void collectionMenu();
 int  findCollectionById(int id);
+CollectionRecord* findFirstPending();   // pointer to first pending collection, nullptr if none
 void printCollectionHeader();
 void printCollectionRow(const CollectionRecord& c);
 
