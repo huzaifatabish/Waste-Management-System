@@ -1,4 +1,9 @@
+1,GreenCycle Recycling Hub,Recycling,Karachi,150.00,45.50,1,1,1,1,0,0,0
+2,EcoCompost Plant,Composting,Lahore,150.00,80.00,0,0,0,0,1,0,0
+3,Metro Sorting Center,Sorting,Islamabad,50.00,9.75,0,1,0,1,0,1,1
 1,GreenCycle Recycling Hub,Recycling,Karachi,150.00,105.75,1,1,1,1,0,0,0
 2,EcoCompost Plant,Composting,Lahore,150.00,41.00,0,0,0,0,1,0,0
 3,Metro Sorting Center,Sorting,Islamabad,50.00,10.75,0,1,0,1,0,1,1
 4,Jam Chakro Landfill,Landfill,Karachi,1000.00,0.00,1,1,1,1,1,1,1
+1221,0,Composting,islamabad,120.00,0.00,0,1,1,0,0,0,0
+123321,ali,Composting,isb,100.00,0.00,1,0,0,0,0,1,0
